@@ -1,0 +1,10 @@
+{
+ "fetched": "2026-12-07",
+ "sources": {
+  "PubMed": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils",
+  "OpenAlex": "https://api.openalex.org",
+  "Europe PMC": "https://www.ebi.ac.uk/europepmc/webservices/rest",
+  "Semantic Scholar": "https://api.semanticscholar.org/graph/v1",
+  "Natural Earth via world-atlas": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json"
+ }
+}

@@ -1,0 +1,251 @@
+{
+  "_note": "Source of truth for the publication list. Bibliographic details are fetched from PubMed/OpenAlex/Europe PMC by scripts/fetch_data.py.",
+  "publications": [
+    {
+      "doi": "10.1016/j.biopsych.2004.10.030",
+      "year": 2005,
+      "pdf": null,
+      "europepmc_citations_2026_12_06": 672
+    },
+    {
+      "doi": "10.1016/j.biopsych.2005.08.012",
+      "year": 2006,
+      "pdf": "files/papers/2006_KL_association-between-amygdala-hyperactivity-to-harsh-fac.pdf",
+      "europepmc_citations_2026_12_06": 371
+    },
+    {
+      "doi": "10.1016/j.biopsych.2006.08.024",
+      "year": 2007,
+      "pdf": null,
+      "europepmc_citations_2026_12_06": 369
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2005.11.003",
+      "year": 2006,
+      "pdf": "files/papers/2006_DA_beyond-threat-amygdala-reactivity-across-multiple-expre.pdf",
+      "europepmc_citations_2026_12_06": 314
+    },
+    {
+      "doi": "10.1016/s1053-8119(03)00004-1",
+      "year": 2003,
+      "pdf": "files/papers/2003_S_real-time-fmri-of-temporolimbic-regions-detects-amygda.pdf",
+      "europepmc_citations_2026_12_06": 179
+    },
+    {
+      "doi": "10.1038/npp.2014.53",
+      "year": 2014,
+      "pdf": "files/papers/2014_Dodhia_modulation-of-resting-state-amygdala-frontal-functional.pdf",
+      "europepmc_citations_2026_12_06": 167
+    },
+    {
+      "doi": "10.1002/hbm.23129",
+      "year": 2016,
+      "pdf": "files/papers/2016_M_age-related-changes-in-amygdala-frontal-connectivity-during-.pdf",
+      "europepmc_citations_2026_12_06": 109
+    },
+    {
+      "doi": "10.1038/npp.2014.168",
+      "year": 2015,
+      "pdf": "files/papers/2015_SM_oxytocin-modulation-of-amygdala-functional-connectivity-to-f.pdf",
+      "europepmc_citations_2026_12_06": 107
+    },
+    {
+      "doi": "10.1016/j.pnpbp.2013.05.004",
+      "year": 2013,
+      "pdf": "files/papers/2013_H_neural-predictors-and-mechanisms-of-cognitive-behavioral-the.pdf",
+      "europepmc_citations_2026_12_06": 101
+    },
+    {
+      "doi": "10.1016/j.acra.2004.11.023",
+      "year": 2005,
+      "pdf": "files/papers/2005_KL_neural-correlates-of-telling-lies-a-functional-magneti.pdf",
+      "europepmc_citations_2026_12_06": 98
+    },
+    {
+      "doi": "10.1038/npp.2015.190",
+      "year": 2016,
+      "pdf": "files/papers/2016_A_emotion-regulatory-brain-function-and-ssri-treatment-in-ptsd.pdf",
+      "europepmc_citations_2026_12_06": 73
+    },
+    {
+      "doi": "10.1016/j.pscychresns.2006.05.004",
+      "year": 2007,
+      "pdf": null,
+      "europepmc_citations_2026_12_06": 71
+    },
+    {
+      "doi": "10.1016/j.janxdis.2015.03.004",
+      "year": 2015,
+      "pdf": "files/papers/2015_JR_neurostructural-abnormalities-in-pediatric-anxiety-disorders.pdf",
+      "europepmc_citations_2026_12_06": 71
+    },
+    {
+      "doi": "10.1016/j.neulet.2016.01.010",
+      "year": 2016,
+      "pdf": "files/papers/2016_JA_reduced-default-mode-network-connectivity-following-combat-t.pdf",
+      "europepmc_citations_2026_12_06": 69
+    },
+    {
+      "doi": "10.1097/00001756-200502080-00024",
+      "year": 2005,
+      "pdf": null,
+      "europepmc_citations_2026_12_06": 68
+    },
+    {
+      "doi": "10.1186/2045-5380-3-7",
+      "year": 2013,
+      "pdf": "files/papers/2013_H_anterior-cingulate-cortex-and-insula-response-during-indirec.pdf",
+      "europepmc_citations_2026_12_06": 66
+    },
+    {
+      "doi": "10.1097/wnr.0000000000000144",
+      "year": 2014,
+      "pdf": "files/papers/2014_SA_anterior-insula-responds-to-temporally-unpredictable-aversiv.pdf",
+      "europepmc_citations_2026_12_06": 64
+    },
+    {
+      "doi": "10.1186/s13587-014-0015-4",
+      "year": 2014,
+      "pdf": "files/papers/2014_LL_aberrant-amygdala-functional-connectivity-at-rest-in-pediatr.pdf",
+      "europepmc_citations_2026_12_06": 61
+    },
+    {
+      "doi": "10.1007/s00213-013-3090-0",
+      "year": 2013,
+      "pdf": "files/papers/2013_SM_alcohol-attenuates-amygdala-frontal-connectivity-during-proc.pdf",
+      "europepmc_citations_2026_12_06": 59
+    },
+    {
+      "doi": "10.1017/s0033291714000567",
+      "year": 2014,
+      "pdf": "files/papers/2014_H_neural-response-during-attentional-control-and-emotion-proce.pdf",
+      "europepmc_citations_2026_12_06": 55
+    },
+    {
+      "doi": "10.1016/j.neulet.2004.08.007",
+      "year": 2004,
+      "pdf": "files/papers/2004_DA_neural-correlates-of-internally-generated-disgust-via-.pdf",
+      "europepmc_citations_2026_12_06": 54
+    },
+    {
+      "doi": "10.1186/s13587-014-0014-5",
+      "year": 2014,
+      "pdf": "files/papers/2014_H_resting-state-amygdala-prefrontal-connectivity-predicts-symp.pdf",
+      "europepmc_citations_2026_12_06": 51
+    },
+    {
+      "doi": "10.1016/j.pscychresns.2012.07.010",
+      "year": 2012,
+      "pdf": "files/papers/2012_JF_fronto-limbic-microstructure-and-structural-connectivi.pdf",
+      "europepmc_citations_2026_12_06": 45
+    },
+    {
+      "doi": "10.1016/j.bbr.2014.11.034",
+      "year": 2015,
+      "pdf": "files/papers/2015_BD_prefrontal-engagement-by-cognitive-reappraisal-of-negative-f.pdf",
+      "europepmc_citations_2026_12_06": 44
+    },
+    {
+      "doi": "10.1093/ijnp/pyu104",
+      "year": 2014,
+      "pdf": "files/papers/2014_SM_cannabinoid-modulation-of-amygdala-subregion-functional-conn.pdf",
+      "europepmc_citations_2026_12_06": 37
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2011.02.061",
+      "year": 2011,
+      "pdf": "files/papers/2011_DA_how-mood-challenges-emotional-memory-formation-an-fmri.pdf",
+      "europepmc_citations_2026_12_06": 37
+    },
+    {
+      "doi": "10.1016/j.jad.2014.04.019",
+      "year": 2014,
+      "pdf": "files/papers/2014_SM_neural-response-to-reward-anticipation-in-those-with-depress.pdf",
+      "europepmc_citations_2026_12_06": 34
+    },
+    {
+      "doi": "10.1016/j.neuropsychologia.2010.08.001",
+      "year": 2010,
+      "pdf": "files/papers/2010_CTWM_the-influence-of-mood-on-the-processing-of-syntactic.pdf",
+      "europepmc_citations_2026_12_06": 34
+    },
+    {
+      "doi": "10.1097/00001756-200403010-00029",
+      "year": 2004,
+      "pdf": null,
+      "europepmc_citations_2026_12_06": 33
+    },
+    {
+      "doi": "10.1007/s13365-014-0250-x",
+      "year": 2014,
+      "pdf": "files/papers/2014_VJ_crack-cocaine-use-impairs-anterior-cingulate-and-prefrontal-.pdf",
+      "europepmc_citations_2026_12_06": 31
+    },
+    {
+      "doi": "10.1177/0269881114548436",
+      "year": 2014,
+      "pdf": "files/papers/2014_SM_opioid-modulation-of-resting-state-anterior-cingulate-cortex.pdf",
+      "europepmc_citations_2026_12_06": 29
+    },
+    {
+      "doi": "10.1016/j.biopsycho.2014.06.004",
+      "year": 2014,
+      "pdf": "files/papers/2014_MG_perceptual-load-modulates-anterior-cingulate-cortex-response.pdf",
+      "europepmc_citations_2026_12_06": 28
+    },
+    {
+      "doi": "10.1016/j.bbr.2015.03.035",
+      "year": 2015,
+      "pdf": "files/papers/2015_A_neural-correlates-of-individual-differences-in-fear-learning.pdf",
+      "europepmc_citations_2026_12_06": 28
+    },
+    {
+      "doi": "10.1093/scan/nsv146",
+      "year": 2016,
+      "pdf": "files/papers/2016_H_prefrontal-control-and-predictors-of-cognitive-behavioral-th.pdf",
+      "europepmc_citations_2026_12_06": 27
+    },
+    {
+      "doi": "10.1016/j.bpsc.2015.09.006",
+      "year": 2016,
+      "pdf": null,
+      "europepmc_citations_2026_12_06": 25
+    },
+    {
+      "doi": "10.1371/journal.pone.0068884",
+      "year": 2013,
+      "pdf": "files/papers/2013_MC_the-caudate-signals-bad-reputation-during-trust-decisions.pdf",
+      "europepmc_citations_2026_12_06": 23
+    },
+    {
+      "doi": "10.1016/j.jad.2010.12.011",
+      "year": 2011,
+      "pdf": "files/papers/2011_JF_rose-or-black-coloured-glasses-altered-neural-processi.pdf",
+      "europepmc_citations_2026_12_06": 22
+    },
+    {
+      "doi": "10.1097/wnr.0000000000000210",
+      "year": 2014,
+      "pdf": "files/papers/2014_H_serotonin-transporter-gene-alters-insula-activity-to-threat-.pdf",
+      "europepmc_citations_2026_12_06": 14
+    },
+    {
+      "doi": "10.1007/s00213-014-3592-4",
+      "year": 2014,
+      "pdf": "files/papers/2014_MC_effects-of-oxycodone-on-brain-responses-to-emotional-images.pdf",
+      "europepmc_citations_2026_12_06": 13
+    },
+    {
+      "doi": "10.1037/a0029025",
+      "year": 2012,
+      "pdf": "files/papers/2012_ML_getting-into-the-spirit-alcohol-related-interpretation.pdf",
+      "europepmc_citations_2026_12_06": 13
+    },
+    {
+      "doi": "10.1080/17470910801903530",
+      "year": 2009,
+      "pdf": "files/papers/2009_GT_detection-of-deception-using-fmri-better-than-chance-b.pdf",
+      "europepmc_citations_2026_12_06": 12
+    }
+  ]
+}
