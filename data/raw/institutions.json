@@ -1,0 +1,832 @@
+{
+ "I136199984": {
+  "name": "Harvard University",
+  "type": "education",
+  "ror": "https://ror.org/03vek6s52",
+  "country": "US",
+  "city": "Cambridge",
+  "region": "Massachusetts",
+  "lat": 42.3751,
+  "lon": -71.10561
+ },
+ "I27837315": {
+  "name": "University of Michigan",
+  "type": "education",
+  "ror": "https://ror.org/00jmfr291",
+  "country": "US",
+  "city": "Ann Arbor",
+  "region": "Michigan",
+  "lat": 42.27756,
+  "lon": -83.74088
+ },
+ "I161318765": {
+  "name": "University of California, Los Angeles",
+  "type": "education",
+  "ror": "https://ror.org/046rm7j60",
+  "country": "US",
+  "city": "Los Angeles",
+  "region": "California",
+  "lat": 34.05223,
+  "lon": -118.24368
+ },
+ "I145311948": {
+  "name": "Johns Hopkins University",
+  "type": "education",
+  "ror": "https://ror.org/00za53h95",
+  "country": "US",
+  "city": "Baltimore",
+  "region": "Maryland",
+  "lat": 39.29038,
+  "lon": -76.61219
+ },
+ "I241749": {
+  "name": "University of Cambridge",
+  "type": "education",
+  "ror": "https://ror.org/013meh722",
+  "country": "GB",
+  "city": "Cambridge",
+  "region": "England",
+  "lat": 52.2,
+  "lon": 0.11667
+ },
+ "I36258959": {
+  "name": "University of California San Diego",
+  "type": "education",
+  "ror": "https://ror.org/0168r3w48",
+  "country": "US",
+  "city": "San Diego",
+  "region": "California",
+  "lat": 32.71571,
+  "lon": -117.16472
+ },
+ "I135310074": {
+  "name": "University of Wisconsin–Madison",
+  "type": "education",
+  "ror": "https://ror.org/01y2jtd41",
+  "country": "US",
+  "city": "Madison",
+  "region": "Wisconsin",
+  "lat": 43.07305,
+  "lon": -89.40123
+ },
+ "I170201317": {
+  "name": "University of Pittsburgh",
+  "type": "education",
+  "ror": "https://ror.org/01an3r305",
+  "country": "US",
+  "city": "Pittsburgh",
+  "region": "Pennsylvania",
+  "lat": 40.44062,
+  "lon": -79.99589
+ },
+ "I157725225": {
+  "name": "University of Illinois Urbana-Champaign",
+  "type": "education",
+  "ror": "https://ror.org/047426m28",
+  "country": "US",
+  "city": "Urbana",
+  "region": "Illinois",
+  "lat": 40.11059,
+  "lon": -88.20727
+ },
+ "I130769515": {
+  "name": "Pennsylvania State University",
+  "type": "education",
+  "ror": "https://ror.org/04p491231",
+  "country": "US",
+  "city": "State College",
+  "region": "Pennsylvania",
+  "lat": 40.79339,
+  "lon": -77.86
+ },
+ "I111979921": {
+  "name": "Northwestern University",
+  "type": "education",
+  "ror": "https://ror.org/000e0be47",
+  "country": "US",
+  "city": "Evanston",
+  "region": "Illinois",
+  "lat": 42.04114,
+  "lon": -87.69006
+ },
+ "I138006243": {
+  "name": "University of Arizona",
+  "type": "education",
+  "ror": "https://ror.org/03m2x1q45",
+  "country": "US",
+  "city": "Tucson",
+  "region": "Arizona",
+  "lat": 32.22174,
+  "lon": -110.92648
+ },
+ "I165143802": {
+  "name": "The University of Queensland",
+  "type": "education",
+  "ror": "https://ror.org/00rqy9422",
+  "country": "AU",
+  "city": "Brisbane",
+  "region": "Queensland",
+  "lat": -27.46794,
+  "lon": 153.02809
+ },
+ "I40347166": {
+  "name": "University of Chicago",
+  "type": "education",
+  "ror": "https://ror.org/024mw5h28",
+  "country": "US",
+  "city": "Chicago",
+  "region": "Illinois",
+  "lat": 41.85003,
+  "lon": -87.65005
+ },
+ "I183935753": {
+  "name": "King's College London",
+  "type": "education",
+  "ror": "https://ror.org/0220mzb33",
+  "country": "GB",
+  "city": "London",
+  "region": "England",
+  "lat": 51.50853,
+  "lon": -0.12574
+ },
+ "I4210087915": {
+  "name": "Massachusetts General Hospital",
+  "type": "healthcare",
+  "ror": "https://ror.org/002pd6e78",
+  "country": "US",
+  "city": "Boston",
+  "region": "Massachusetts",
+  "lat": 42.35843,
+  "lon": -71.05977
+ },
+ "I223822909": {
+  "name": "Heidelberg University",
+  "type": "education",
+  "ror": "https://ror.org/038t36y30",
+  "country": "DE",
+  "city": "Heidelberg",
+  "region": "Baden-Wurttemberg",
+  "lat": 49.40768,
+  "lon": 8.69079
+ },
+ "I150468666": {
+  "name": "Emory University",
+  "type": "education",
+  "ror": "https://ror.org/03czfpz43",
+  "country": "US",
+  "city": "Atlanta",
+  "region": "Georgia",
+  "lat": 33.749,
+  "lon": -84.38798
+ },
+ "I39422238": {
+  "name": "University of Illinois Chicago",
+  "type": "education",
+  "ror": "https://ror.org/02mpq6x41",
+  "country": "US",
+  "city": "Chicago",
+  "region": "Illinois",
+  "lat": 41.85003,
+  "lon": -87.65005
+ },
+ "I200719446": {
+  "name": "Vanderbilt University",
+  "type": "education",
+  "ror": "https://ror.org/02vm5rt34",
+  "country": "US",
+  "city": "Nashville",
+  "region": "Tennessee",
+  "lat": 36.16589,
+  "lon": -86.78444
+ },
+ "I185443292": {
+  "name": "Wayne State University",
+  "type": "education",
+  "ror": "https://ror.org/01070mq45",
+  "country": "US",
+  "city": "Detroit",
+  "region": "Michigan",
+  "lat": 42.33143,
+  "lon": -83.04575
+ },
+ "I145872427": {
+  "name": "Radboud University Nijmegen",
+  "type": "education",
+  "ror": "https://ror.org/016xsfp80",
+  "country": "NL",
+  "city": "Nijmegen",
+  "region": "Gelderland",
+  "lat": 51.8425,
+  "lon": 5.85278
+ },
+ "I169521973": {
+  "name": "University of New Mexico",
+  "type": "education",
+  "ror": "https://ror.org/05fs6jp91",
+  "country": "US",
+  "city": "Albuquerque",
+  "region": "New Mexico",
+  "lat": 35.08449,
+  "lon": -106.65114
+ },
+ "I126744593": {
+  "name": "University of Maryland, Baltimore",
+  "type": "education",
+  "ror": "https://ror.org/04rq5mt64",
+  "country": "US",
+  "city": "Baltimore",
+  "region": "Maryland",
+  "lat": 39.29038,
+  "lon": -76.61219
+ },
+ "I155781252": {
+  "name": "University of South Carolina",
+  "type": "education",
+  "ror": "https://ror.org/02b6qw903",
+  "country": "US",
+  "city": "Columbia",
+  "region": "South Carolina",
+  "lat": 34.00071,
+  "lon": -81.03481
+ },
+ "I1286329397": {
+  "name": "United States Geological Survey",
+  "type": "government",
+  "ror": "https://ror.org/035a68863",
+  "country": "US",
+  "city": "Reston",
+  "region": "Virginia",
+  "lat": 38.96872,
+  "lon": -77.3411
+ },
+ "I2799503643": {
+  "name": "Columbia University Irving Medical Center",
+  "type": "healthcare",
+  "ror": "https://ror.org/01esghr10",
+  "country": "US",
+  "city": "New York",
+  "region": "New York",
+  "lat": 40.71427,
+  "lon": -74.00597
+ },
+ "I171892758": {
+  "name": "Forschungszentrum Jülich",
+  "type": "facility",
+  "ror": "https://ror.org/02nv7yv05",
+  "country": "DE",
+  "city": "Jülich",
+  "region": "North Rhine-Westphalia",
+  "lat": 50.92149,
+  "lon": 6.36267
+ },
+ "I2802934949": {
+  "name": "Radboud University Medical Center",
+  "type": "healthcare",
+  "ror": "https://ror.org/05wg1m734",
+  "country": "NL",
+  "city": "Nijmegen",
+  "region": "Gelderland",
+  "lat": 51.842498779296875,
+  "lon": 5.852779865264893
+ },
+ "I162714631": {
+  "name": "George Mason University",
+  "type": "education",
+  "ror": "https://ror.org/02jqj7156",
+  "country": "US",
+  "city": "Fairfax",
+  "region": "Virginia",
+  "lat": 38.84622,
+  "lon": -77.30637
+ },
+ "I39063666": {
+  "name": "University of Catania",
+  "type": "education",
+  "ror": "https://ror.org/03a64bh57",
+  "country": "IT",
+  "city": "Catania",
+  "region": "Sicily",
+  "lat": 37.49223,
+  "lon": 15.07041
+ },
+ "I1322918889": {
+  "name": "United States Department of Veterans Affairs",
+  "type": "government",
+  "ror": "https://ror.org/05rsv9s98",
+  "country": "US",
+  "city": "Washington",
+  "region": "District of Columbia",
+  "lat": 38.89511,
+  "lon": -77.03637
+ },
+ "I153297377": {
+  "name": "Medical University of South Carolina",
+  "type": "education",
+  "ror": "https://ror.org/012jban78",
+  "country": "US",
+  "city": "Charleston",
+  "region": "South Carolina",
+  "lat": 32.77632,
+  "lon": -79.93275
+ },
+ "I1285204247": {
+  "name": "Cincinnati Children's Hospital Medical Center",
+  "type": "healthcare",
+  "ror": "https://ror.org/01hcyya48",
+  "country": "US",
+  "city": "Cincinnati",
+  "region": "Ohio",
+  "lat": 39.12711,
+  "lon": -84.51439
+ },
+ "I1285301757": {
+  "name": "Rush University Medical Center",
+  "type": "healthcare",
+  "ror": "https://ror.org/01j7c0b24",
+  "country": "US",
+  "city": "Chicago",
+  "region": "Illinois",
+  "lat": 41.85003,
+  "lon": -87.65005
+ },
+ "I26538001": {
+  "name": "San Diego State University",
+  "type": "education",
+  "ror": "https://ror.org/0264fdx42",
+  "country": "US",
+  "city": "San Diego",
+  "region": "California",
+  "lat": 32.7157096862793,
+  "lon": -117.16471862792969
+ },
+ "I2802841970": {
+  "name": "The Ohio State University Wexner Medical Center",
+  "type": "healthcare",
+  "ror": "https://ror.org/00c01js51",
+  "country": "US",
+  "city": "Columbus",
+  "region": "Ohio",
+  "lat": 39.96118,
+  "lon": -82.99879
+ },
+ "I1321649718": {
+  "name": "Royal Children's Hospital",
+  "type": "healthcare",
+  "ror": "https://ror.org/02rktxt32",
+  "country": "AU",
+  "city": "Melbourne",
+  "region": "Victoria",
+  "lat": -37.814,
+  "lon": 144.96332
+ },
+ "I1314135232": {
+  "name": "Nationwide Children's Hospital",
+  "type": "healthcare",
+  "ror": "https://ror.org/003rfsp33",
+  "country": "US",
+  "city": "Columbus",
+  "region": "Ohio",
+  "lat": 39.96118,
+  "lon": -82.99879
+ },
+ "I125671874": {
+  "name": "National Health Service",
+  "type": "healthcare",
+  "ror": "https://ror.org/02wnqcb97",
+  "country": "GB",
+  "city": "London",
+  "region": "England",
+  "lat": 51.50853,
+  "lon": -0.12574
+ },
+ "I4210099595": {
+  "name": "VA San Diego Healthcare System",
+  "type": "healthcare",
+  "ror": "https://ror.org/00znqwq11",
+  "country": "US",
+  "city": "San Diego",
+  "region": "California",
+  "lat": 32.71571,
+  "lon": -117.16472
+ },
+ "I125029298": {
+  "name": "Texas A&M Health Science Center",
+  "type": "education",
+  "ror": "https://ror.org/01tx6pn92",
+  "country": "US",
+  "city": "College Station",
+  "region": "Texas",
+  "lat": 30.62798,
+  "lon": -96.33441
+ },
+ "I4210102099": {
+  "name": "VA Ann Arbor Healthcare System",
+  "type": "healthcare",
+  "ror": "https://ror.org/018txrr13",
+  "country": "US",
+  "city": "Ann Arbor",
+  "region": "Michigan",
+  "lat": 42.28639221191406,
+  "lon": -83.71514892578125
+ },
+ "I2802230104": {
+  "name": "Edward Hines, Jr. VA Hospital",
+  "type": "healthcare",
+  "ror": "https://ror.org/02223wv31",
+  "country": "US",
+  "city": "Hines",
+  "region": "Illinois",
+  "lat": 41.853641510009766,
+  "lon": -87.8395004272461
+ },
+ "I102101047": {
+  "name": "Roosevelt University",
+  "type": "education",
+  "ror": "https://ror.org/020vmqv16",
+  "country": "US",
+  "city": "Chicago",
+  "region": "Illinois",
+  "lat": 41.85003,
+  "lon": -87.65005
+ },
+ "I2801579017": {
+  "name": "Advocate Lutheran General Hospital",
+  "type": "healthcare",
+  "ror": "https://ror.org/04c8vnp90",
+  "country": "US",
+  "city": "Park Ridge",
+  "region": "Illinois",
+  "lat": 42.01114,
+  "lon": -87.84062
+ },
+ "I12311892": {
+  "name": "Eugene Applebaum College of Pharmacy and Health Sciences",
+  "type": "education",
+  "ror": "https://ror.org/0222p1e69",
+  "country": "US",
+  "city": "Detroit",
+  "region": "Michigan",
+  "lat": 42.34907531738281,
+  "lon": -83.05579376220703
+ },
+ "I4210094011": {
+  "name": "Trinity Health Oakland Hospital",
+  "type": "healthcare",
+  "ror": "https://ror.org/01g0b5g28",
+  "country": "US",
+  "city": "Pontiac",
+  "region": "Michigan",
+  "lat": 42.638919830322266,
+  "lon": -83.29105377197266
+ },
+ "I127668822": {
+  "name": "Erwin L. Hahn Institute for Magnetic Resonance Imaging",
+  "type": "facility",
+  "ror": "https://ror.org/00ns93f55",
+  "country": "DE",
+  "city": "Essen",
+  "region": "North Rhine-Westphalia",
+  "lat": 51.45571517944336,
+  "lon": 7.001437187194824
+ },
+ "I4210095526": {
+  "name": "Texas Plastic Surgery",
+  "type": "healthcare",
+  "ror": "https://ror.org/00mystw63",
+  "country": "US",
+  "city": "San Antonio",
+  "region": "Texas",
+  "lat": 29.527507781982422,
+  "lon": -98.59259033203125
+ },
+ "I78577930": {
+  "name": "Columbia University",
+  "type": "education",
+  "ror": "https://ror.org/00hj8s172",
+  "country": "US",
+  "city": "New York",
+  "region": "New York",
+  "lat": 40.71427,
+  "lon": -74.00597
+ },
+ "I91045830": {
+  "name": "Texas A&M University",
+  "type": "education",
+  "ror": "https://ror.org/01f5ytq51",
+  "country": "US",
+  "city": "College Station",
+  "region": "Texas",
+  "lat": 30.62798,
+  "lon": -96.33441
+ },
+ "I57206974": {
+  "name": "New York University",
+  "type": "education",
+  "ror": "https://ror.org/0190ak572",
+  "country": "US",
+  "city": "New York",
+  "region": "New York",
+  "lat": 40.71427,
+  "lon": -74.00597
+ },
+ "I56590836": {
+  "name": "Monash University",
+  "type": "education",
+  "ror": "https://ror.org/02bfwt286",
+  "country": "AU",
+  "city": "Melbourne",
+  "region": "Victoria",
+  "lat": -37.814,
+  "lon": 144.96332
+ },
+ "I9360294": {
+  "name": "University of Bologna",
+  "type": "education",
+  "ror": "https://ror.org/01111rn36",
+  "country": "IT",
+  "city": "Bologna",
+  "region": "Emilia-Romagna",
+  "lat": 44.49381,
+  "lon": 11.33875
+ },
+ "I79619799": {
+  "name": "University of Birmingham",
+  "type": "education",
+  "ror": "https://ror.org/03angcq70",
+  "country": "GB",
+  "city": "Birmingham",
+  "region": "England",
+  "lat": 52.48142,
+  "lon": -1.89983
+ },
+ "I887064364": {
+  "name": "University of Amsterdam",
+  "type": "education",
+  "ror": "https://ror.org/04dkp9463",
+  "country": "NL",
+  "city": "Amsterdam",
+  "region": "North Holland",
+  "lat": 52.37403,
+  "lon": 4.88969
+ },
+ "I74656192": {
+  "name": "University of Göttingen",
+  "type": "education",
+  "ror": "https://ror.org/01y9bpm73",
+  "country": "DE",
+  "city": "Göttingen",
+  "region": "Lower Saxony",
+  "lat": 51.53443,
+  "lon": 9.93228
+ },
+ "I74973139": {
+  "name": "Carnegie Mellon University",
+  "type": "education",
+  "ror": "https://ror.org/05x2bcf33",
+  "country": "US",
+  "city": "Pittsburgh",
+  "region": "Pennsylvania",
+  "lat": 40.44062,
+  "lon": -79.99589
+ },
+ "I63135867": {
+  "name": "University of Cincinnati",
+  "type": "education",
+  "ror": "https://ror.org/01e3m7079",
+  "country": "US",
+  "city": "Cincinnati",
+  "region": "Ohio",
+  "lat": 39.12711,
+  "lon": -84.51439
+ },
+ "I59553526": {
+  "name": "Stony Brook University",
+  "type": "education",
+  "ror": "https://ror.org/05qghxh33",
+  "country": "US",
+  "city": "Stony Brook",
+  "region": "New York",
+  "lat": 40.92565,
+  "lon": -73.14094
+ },
+ "I919571938": {
+  "name": "The University of Texas Health Science Center at Houston",
+  "type": "education",
+  "ror": "https://ror.org/03gds6c39",
+  "country": "US",
+  "city": "Houston",
+  "region": "Texas",
+  "lat": 29.76328,
+  "lon": -95.36327
+ },
+ "I4210140884": {
+  "name": "National Cancer Institute",
+  "type": "government",
+  "ror": "https://ror.org/040gcmg81",
+  "country": "US",
+  "city": "Bethesda",
+  "region": "Maryland",
+  "lat": 38.98067092895508,
+  "lon": -77.10025787353516
+ },
+ "I44260953": {
+  "name": "Heinrich Heine University Düsseldorf",
+  "type": "education",
+  "ror": "https://ror.org/024z2rq82",
+  "country": "DE",
+  "city": "Düsseldorf",
+  "region": "North Rhine-Westphalia",
+  "lat": 51.22319,
+  "lon": 6.77927
+ },
+ "I4210114445": {
+  "name": "Michigan Medicine",
+  "type": "healthcare",
+  "ror": "https://ror.org/01zcpa714",
+  "country": "US",
+  "city": "Ann Arbor",
+  "region": "Michigan",
+  "lat": 42.27756,
+  "lon": -83.74088
+ },
+ "I84392919": {
+  "name": "Temple University",
+  "type": "education",
+  "ror": "https://ror.org/00kx1jb78",
+  "country": "US",
+  "city": "Philadelphia",
+  "region": "Pennsylvania",
+  "lat": 39.95238,
+  "lon": -75.16362
+ },
+ "I62318514": {
+  "name": "University of Duisburg-Essen",
+  "type": "education",
+  "ror": "https://ror.org/04mz5ra38",
+  "country": "DE",
+  "city": "Essen",
+  "region": "North Rhine-Westphalia",
+  "lat": 51.45657,
+  "lon": 7.01228
+ },
+ "I57093077": {
+  "name": "Swinburne University of Technology",
+  "type": "education",
+  "ror": "https://ror.org/031rekg67",
+  "country": "AU",
+  "city": "Melbourne",
+  "region": "Victoria",
+  "lat": -37.814,
+  "lon": 144.96332
+ },
+ "I4210150290": {
+  "name": "Murdoch Children's Research Institute",
+  "type": "nonprofit",
+  "ror": "https://ror.org/048fyec77",
+  "country": "AU",
+  "city": "Melbourne",
+  "region": "Victoria",
+  "lat": -37.814,
+  "lon": 144.96332
+ },
+ "I86695891": {
+  "name": "Australian Catholic University",
+  "type": "education",
+  "ror": "https://ror.org/04cxm4j25",
+  "country": "AU",
+  "city": "North Sydney",
+  "region": "New South Wales",
+  "lat": -33.839,
+  "lon": 151.2072
+ },
+ "I49886154": {
+  "name": "Rush University",
+  "type": "education",
+  "ror": "https://ror.org/01k9xac83",
+  "country": "US",
+  "city": "Chicago",
+  "region": "Illinois",
+  "lat": 41.85002899169922,
+  "lon": -87.6500473022461
+ },
+ "I4405261313": {
+  "name": "Donders Institute for Brain, Cognition and Behaviour",
+  "type": "facility",
+  "ror": "https://ror.org/053sba816",
+  "country": "NL",
+  "city": "Nijmegen",
+  "region": "Gelderland",
+  "lat": 51.8425,
+  "lon": 5.85278
+ },
+ "I4210152539": {
+  "name": "Atlanta VA Medical Center",
+  "type": "healthcare",
+  "ror": "https://ror.org/04z89xx32",
+  "country": "US",
+  "city": "Decatur",
+  "region": "Georgia",
+  "lat": 33.80214309692383,
+  "lon": -84.31150817871094
+ },
+ "I4210122509": {
+  "name": "Ann Arbor VA Medical Center",
+  "type": "healthcare",
+  "ror": "https://ror.org/039n0s143",
+  "country": "US",
+  "city": "Ann Arbor",
+  "region": "Michigan",
+  "lat": 42.2867546081543,
+  "lon": -83.71339416503906
+ },
+ "I4210165673": {
+  "name": "Cook County Health and Hospitals System",
+  "type": "healthcare",
+  "ror": "https://ror.org/058gs5s26",
+  "country": "US",
+  "city": "Chicago",
+  "region": "Illinois",
+  "lat": 41.89550018310547,
+  "lon": -87.74620056152344
+ },
+ "I4210135737": {
+  "name": "Jesse Brown VA Medical Center",
+  "type": "healthcare",
+  "ror": "https://ror.org/049qtwc86",
+  "country": "US",
+  "city": "Chicago",
+  "region": "Illinois",
+  "lat": 41.85003,
+  "lon": -87.65005
+ },
+ "I4210130208": {
+  "name": "Scott & White Memorial Hospital",
+  "type": "healthcare",
+  "ror": "https://ror.org/02ge60j37",
+  "country": "US",
+  "city": "Temple",
+  "region": "Texas",
+  "lat": 31.078296661376953,
+  "lon": -97.36402893066406
+ },
+ "I4210154741": {
+  "name": "New Mexico VA Health Care System",
+  "type": "healthcare",
+  "ror": "https://ror.org/04n9z8z70",
+  "country": "US",
+  "city": "Albuquerque",
+  "region": "New Mexico",
+  "lat": 35.055267333984375,
+  "lon": -106.58167266845703
+ },
+ "I4405259014": {
+  "name": "Donders Centre for Cognitive Neuroimaging",
+  "type": "facility",
+  "ror": "https://ror.org/01jdz5g73",
+  "country": "NL",
+  "city": "Nijmegen",
+  "region": "Gelderland",
+  "lat": 51.8425,
+  "lon": 5.85278
+ },
+ "I8645926": {
+  "name": "University of South Carolina Aiken",
+  "type": "education",
+  "ror": "https://ror.org/02d9k9g58",
+  "country": "US",
+  "city": "Aiken",
+  "region": "South Carolina",
+  "lat": 33.573307037353516,
+  "lon": -81.76842498779297
+ },
+ "I4405261551": {
+  "name": "Donders Centre for Cognition",
+  "type": "facility",
+  "ror": "https://ror.org/05ft09q38",
+  "country": "NL",
+  "city": "Nijmegen",
+  "region": "Gelderland",
+  "lat": 51.8425,
+  "lon": 5.85278
+ },
+ "I4210111569": {
+  "name": "VA Capitol Health Care Network",
+  "type": "healthcare",
+  "ror": "https://ror.org/01rybzk66",
+  "country": "US",
+  "city": "Linthicum",
+  "region": "Maryland",
+  "lat": 39.205684661865234,
+  "lon": -76.6729965209961
+ },
+ "I4210129109": {
+  "name": "Museum of New Mexico",
+  "type": "archive",
+  "ror": "https://ror.org/02engqd33",
+  "country": "US",
+  "city": "Santa Fe",
+  "region": "New Mexico",
+  "lat": 35.682315826416016,
+  "lon": -105.94498443603516
+ }
+}

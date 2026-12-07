@@ -1,0 +1,15547 @@
+{
+ "10.1016/j.biopsych.2004.10.030": {
+  "pmid": "15691521",
+  "pmcid": null,
+  "cited_by": 672,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2026,
+    "Acta Psychol (Amst)"
+   ],
+   [
+    2026,
+    "Curr Addict Rep"
+   ],
+   [
+    2026,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2026,
+    "Psychol Med"
+   ],
+   [
+    2026,
+    "Sci Rep"
+   ],
+   [
+    2026,
+    "Neuron"
+   ],
+   [
+    2026,
+    "Neuroimage"
+   ],
+   [
+    2026,
+    "J Affect Disord"
+   ],
+   [
+    2026,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2025,
+    "Cereb Cortex"
+   ],
+   [
+    2025,
+    "eNeuro"
+   ],
+   [
+    2026,
+    "J Affect Disord"
+   ],
+   [
+    2025,
+    "Brain Res"
+   ],
+   [
+    2026,
+    "Cogn Emot"
+   ],
+   [
+    2025,
+    "Transl Psychiatry"
+   ],
+   [
+    2025,
+    "Behav Brain Res"
+   ],
+   [
+    2025,
+    "Psychophysiology"
+   ],
+   [
+    2025,
+    "Res Rep Health Eff Inst"
+   ],
+   [
+    2025,
+    "Cereb Cortex"
+   ],
+   [
+    2025,
+    "J Behav Addict"
+   ],
+   [
+    2025,
+    "Psychol Med"
+   ],
+   [
+    2025,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2026,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2025,
+    "J Clin Psychol"
+   ],
+   [
+    2024,
+    "Dev Psychopathol"
+   ],
+   [
+    2024,
+    "Neuroimage"
+   ],
+   [
+    2024,
+    "Neurosci Insights"
+   ],
+   [
+    2024,
+    "J Affect Disord"
+   ],
+   [
+    2024,
+    "Psychophysiology"
+   ],
+   [
+    2024,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2024,
+    "Addict Behav Rep"
+   ],
+   [
+    2024,
+    "Psychol Med"
+   ],
+   [
+    2024,
+    "Bipolar Disord"
+   ],
+   [
+    2024,
+    "BMC Psychol"
+   ],
+   [
+    2024,
+    "Brain Res"
+   ],
+   [
+    2024,
+    "Schizophr Res"
+   ],
+   [
+    2024,
+    "Brain Stimul"
+   ],
+   [
+    2024,
+    "Neuropsychologia"
+   ],
+   [
+    2024,
+    "Chronic Stress (Thousand Oaks)"
+   ],
+   [
+    2024,
+    "Cereb Cortex"
+   ],
+   [
+    2024,
+    "J Psychopharmacol"
+   ],
+   [
+    2024,
+    "Biol Psychol"
+   ],
+   [
+    2023,
+    "BMC Psychol"
+   ],
+   [
+    2024,
+    "Brain Imaging Behav"
+   ],
+   [
+    2024,
+    "Conscious Cogn"
+   ],
+   [
+    2024,
+    "Int J Psychophysiol"
+   ],
+   [
+    2023,
+    null
+   ],
+   [
+    2023,
+    "Front Neurosci"
+   ],
+   [
+    2024,
+    "Biol Psychiatry Glob Open Sci"
+   ],
+   [
+    2023,
+    "BMC Neurosci"
+   ],
+   [
+    2023,
+    "Obesity (Silver Spring)"
+   ],
+   [
+    2023,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2023,
+    "J Affect Disord"
+   ],
+   [
+    2023,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2023,
+    "Cereb Cortex"
+   ],
+   [
+    2023,
+    null
+   ],
+   [
+    2023,
+    "Neuropsychologia"
+   ],
+   [
+    2023,
+    "J Cogn Neurosci"
+   ],
+   [
+    2023,
+    null
+   ],
+   [
+    2023,
+    "Int J Bipolar Disord"
+   ],
+   [
+    2023,
+    null
+   ],
+   [
+    2023,
+    "Neuroimage Clin"
+   ],
+   [
+    2022,
+    "Front Psychiatry"
+   ],
+   [
+    2023,
+    "Cogn Emot"
+   ],
+   [
+    2023,
+    "Brain Cogn"
+   ],
+   [
+    2022,
+    "Cereb Cortex"
+   ],
+   [
+    2022,
+    "Eur Psychiatry"
+   ],
+   [
+    2022,
+    "Psychiatry Res"
+   ],
+   [
+    2022,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2022,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2022,
+    "Brain Sci"
+   ],
+   [
+    2022,
+    "Sci Rep"
+   ],
+   [
+    2022,
+    "Neuropharmacology"
+   ],
+   [
+    2023,
+    "Psychol Med"
+   ],
+   [
+    2023,
+    "Cogn Neurodyn"
+   ],
+   [
+    2022,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2022,
+    "Front Hum Neurosci"
+   ],
+   [
+    2022,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2022,
+    "Soc Neurosci"
+   ],
+   [
+    2022,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2022,
+    "Scand J Psychol"
+   ],
+   [
+    2022,
+    "Eur Neuropsychopharmacol"
+   ],
+   [
+    2022,
+    "Front Integr Neurosci"
+   ],
+   [
+    2022,
+    "Int J Psychophysiol"
+   ],
+   [
+    2022,
+    "Int J Psychophysiol"
+   ],
+   [
+    2022,
+    "Behav Brain Res"
+   ],
+   [
+    2021,
+    "Front Hum Neurosci"
+   ],
+   [
+    2022,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2022,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2022,
+    "Brain Cogn"
+   ],
+   [
+    2021,
+    "Eur Respir J"
+   ],
+   [
+    2021,
+    "Heliyon"
+   ],
+   [
+    2023,
+    "Psychol Med"
+   ],
+   [
+    2021,
+    "Cells"
+   ],
+   [
+    2022,
+    "Neuroinformatics"
+   ],
+   [
+    2022,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2021,
+    "Eur Psychiatry"
+   ],
+   [
+    2023,
+    "Psychol Med"
+   ],
+   [
+    2021,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2021,
+    "Quant Imaging Med Surg"
+   ],
+   [
+    2021,
+    "Biol Psychol"
+   ],
+   [
+    2021,
+    "Front Psychol"
+   ],
+   [
+    2021,
+    "Scand J Pain"
+   ],
+   [
+    2021,
+    "Front Psychiatry"
+   ],
+   [
+    2021,
+    null
+   ],
+   [
+    2021,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2021,
+    "Oper Neurosurg"
+   ],
+   [
+    2021,
+    "J Neuropsychol"
+   ],
+   [
+    2021,
+    "Transl Psychiatry"
+   ],
+   [
+    2022,
+    "J Interpers Violence"
+   ],
+   [
+    2021,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2021,
+    "Mol Psychiatry"
+   ],
+   [
+    2021,
+    "Cereb Cortex"
+   ],
+   [
+    2022,
+    "Psychol Med"
+   ],
+   [
+    2020,
+    "Front Neurosci"
+   ],
+   [
+    2020,
+    null
+   ],
+   [
+    2020,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2021,
+    "Neuroimage"
+   ],
+   [
+    2020,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2020,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2020,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2020,
+    "J Neurosci"
+   ],
+   [
+    2021,
+    "Cogn Neurosci"
+   ],
+   [
+    2022,
+    "Psychol Med"
+   ],
+   [
+    2021,
+    "Bipolar Disord"
+   ],
+   [
+    2020,
+    "Biol Psychol"
+   ],
+   [
+    2022,
+    "Arch Suicide Res"
+   ],
+   [
+    2020,
+    "Front Psychol"
+   ],
+   [
+    2020,
+    "Front Psychiatry"
+   ],
+   [
+    2020,
+    "Cereb Cortex"
+   ],
+   [
+    2020,
+    "Dev Psychopathol"
+   ],
+   [
+    2021,
+    "Hum Factors"
+   ],
+   [
+    2020,
+    "Behav Res Ther"
+   ],
+   [
+    2020,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2020,
+    "Sci Rep"
+   ],
+   [
+    2020,
+    "Behav Brain Res"
+   ],
+   [
+    2020,
+    "Drug Alcohol Depend"
+   ],
+   [
+    2020,
+    "Drug Alcohol Depend"
+   ],
+   [
+    2020,
+    "J Affect Disord"
+   ],
+   [
+    2020,
+    "Brain Cogn"
+   ],
+   [
+    2022,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2019,
+    null
+   ],
+   [
+    2020,
+    "Drug Alcohol Depend"
+   ],
+   [
+    2020,
+    "Brain Stimul"
+   ],
+   [
+    2019,
+    "Personal Neurosci"
+   ],
+   [
+    2019,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2020,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2019,
+    "Eur Neuropsychopharmacol"
+   ],
+   [
+    2019,
+    "Front Neurosci"
+   ],
+   [
+    2019,
+    "Dev Psychol"
+   ],
+   [
+    2019,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2019,
+    "Transl Psychiatry"
+   ],
+   [
+    2019,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2019,
+    "Neuroimage"
+   ],
+   [
+    2019,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2020,
+    "Psychol Med"
+   ],
+   [
+    2019,
+    "Brain"
+   ],
+   [
+    2019,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2019,
+    "Prog Brain Res"
+   ],
+   [
+    2020,
+    "Child Dev"
+   ],
+   [
+    2019,
+    "Harv Rev Psychiatry"
+   ],
+   [
+    2019,
+    "Int J Psychophysiol"
+   ],
+   [
+    2019,
+    "Behav Neurosci"
+   ],
+   [
+    2019,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2019,
+    "Brain Cogn"
+   ],
+   [
+    2019,
+    "Front Psychol"
+   ],
+   [
+    2019,
+    "Sci Rep"
+   ],
+   [
+    2019,
+    "Neurogastroenterol Motil"
+   ],
+   [
+    2019,
+    "Neuroimage"
+   ],
+   [
+    2019,
+    null
+   ],
+   [
+    2019,
+    "Wiley Interdiscip Rev Cogn Sci"
+   ],
+   [
+    2019,
+    "Depress Anxiety"
+   ],
+   [
+    2018,
+    "Front Psychol"
+   ],
+   [
+    2019,
+    "Clin Neurophysiol"
+   ],
+   [
+    2019,
+    "Neuropsychologia"
+   ],
+   [
+    2018,
+    "BMC Med Educ"
+   ],
+   [
+    2019,
+    "Depress Anxiety"
+   ],
+   [
+    2018,
+    "Indian J Psychol Med"
+   ],
+   [
+    2019,
+    "Psychol Med"
+   ],
+   [
+    2018,
+    "Transl Psychiatry"
+   ],
+   [
+    2018,
+    "Front Hum Neurosci"
+   ],
+   [
+    2018,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2019,
+    "Hum Brain Mapp"
+   ],
+   [
+    2018,
+    "PLoS One"
+   ],
+   [
+    2018,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2018,
+    "Front Hum Neurosci"
+   ],
+   [
+    2018,
+    "Brain Imaging Behav"
+   ],
+   [
+    2018,
+    "Front Neurol"
+   ],
+   [
+    2018,
+    "Neurobiol Learn Mem"
+   ],
+   [
+    2018,
+    "Exp Brain Res"
+   ],
+   [
+    2018,
+    "Hum Brain Mapp"
+   ],
+   [
+    2018,
+    "Depress Anxiety"
+   ],
+   [
+    2018,
+    "BMC Psychiatry"
+   ],
+   [
+    2018,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2018,
+    "Front Neurosci"
+   ],
+   [
+    2018,
+    null
+   ],
+   [
+    2018,
+    "Pharmacol Ther"
+   ],
+   [
+    2018,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2018,
+    "Am J Phys Med Rehabil"
+   ],
+   [
+    2020,
+    "Behav Brain Res"
+   ],
+   [
+    2018,
+    "Bipolar Disord"
+   ],
+   [
+    2020,
+    "Neuropsychologia"
+   ],
+   [
+    2018,
+    "Transl Psychiatry"
+   ],
+   [
+    2018,
+    "Front Hum Neurosci"
+   ],
+   [
+    2018,
+    "Anxiety Stress Coping"
+   ],
+   [
+    2018,
+    "Neuroimage"
+   ],
+   [
+    2017,
+    "Front Psychol"
+   ],
+   [
+    2017,
+    "Front Hum Neurosci"
+   ],
+   [
+    2018,
+    "Cogn Process"
+   ],
+   [
+    2018,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2018,
+    "Hum Brain Mapp"
+   ],
+   [
+    2018,
+    "Neuropsychologia"
+   ],
+   [
+    2017,
+    "Front Hum Neurosci"
+   ],
+   [
+    2018,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2017,
+    "Dev Psychopathol"
+   ],
+   [
+    2017,
+    "Neuropsychologia"
+   ],
+   [
+    2018,
+    "J Psychopathol Behav Assess"
+   ],
+   [
+    2018,
+    "J Cogn Neurosci"
+   ],
+   [
+    2018,
+    "Psychol Rep"
+   ],
+   [
+    2018,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Comput Intell Neurosci"
+   ],
+   [
+    2018,
+    "Hum Brain Mapp"
+   ],
+   [
+    2018,
+    "Behav Brain Res"
+   ],
+   [
+    2018,
+    "J Affect Disord"
+   ],
+   [
+    2017,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2017,
+    "Sci Rep"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2019,
+    "Appl Neuropsychol Adult"
+   ],
+   [
+    2017,
+    "Sci Rep"
+   ],
+   [
+    2018,
+    "J Affect Disord"
+   ],
+   [
+    2018,
+    "J Affect Disord"
+   ],
+   [
+    2017,
+    "Sci Rep"
+   ],
+   [
+    2017,
+    "Exp Psychol"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Front Pharmacol"
+   ],
+   [
+    2018,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2017,
+    "J Affect Disord"
+   ],
+   [
+    2018,
+    "Soc Neurosci"
+   ],
+   [
+    2017,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Brain Imaging Behav"
+   ],
+   [
+    2017,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2017,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2017,
+    "J Affect Disord"
+   ],
+   [
+    2018,
+    "Biol Psychol"
+   ],
+   [
+    2017,
+    "Dev Psychopathol"
+   ],
+   [
+    2017,
+    "Depress Anxiety"
+   ],
+   [
+    2017,
+    "Neuroimage Clin"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Brain Imaging Behav"
+   ],
+   [
+    2017,
+    "Adv Cogn Psychol"
+   ],
+   [
+    2017,
+    "Psychophysiology"
+   ],
+   [
+    2017,
+    "Hum Brain Mapp"
+   ],
+   [
+    2017,
+    "Addiction"
+   ],
+   [
+    2017,
+    "Neuroscience"
+   ],
+   [
+    2017,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2017,
+    "Neuroscience"
+   ],
+   [
+    2018,
+    "Soc Neurosci"
+   ],
+   [
+    2017,
+    "Eur Psychiatry"
+   ],
+   [
+    2017,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2017,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2017,
+    "EBioMedicine"
+   ],
+   [
+    2017,
+    "Neuropsychobiology"
+   ],
+   [
+    2017,
+    "Neurosci Lett"
+   ],
+   [
+    2016,
+    "Behav Sci (Basel)"
+   ],
+   [
+    2017,
+    "Neuropsychologia"
+   ],
+   [
+    2016,
+    "Front Hum Neurosci"
+   ],
+   [
+    2016,
+    "Eur Neuropsychopharmacol"
+   ],
+   [
+    2016,
+    "Neuroimage Clin"
+   ],
+   [
+    2016,
+    "Neuron"
+   ],
+   [
+    2016,
+    "Brain Behav"
+   ],
+   [
+    2017,
+    "Behav Brain Res"
+   ],
+   [
+    2017,
+    "Brain Struct Funct"
+   ],
+   [
+    2017,
+    "Depress Anxiety"
+   ],
+   [
+    2016,
+    "Brain Behav Immun"
+   ],
+   [
+    2016,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2016,
+    "Behav Res Ther"
+   ],
+   [
+    2016,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2016,
+    "Brain Inj"
+   ],
+   [
+    2016,
+    "Neuroimage Clin"
+   ],
+   [
+    2016,
+    "J Affect Disord"
+   ],
+   [
+    2016,
+    "Neuroimage"
+   ],
+   [
+    2016,
+    "Neuroimage"
+   ],
+   [
+    2016,
+    "Hum Brain Mapp"
+   ],
+   [
+    2016,
+    "Neuroscience"
+   ],
+   [
+    2016,
+    "J Cogn Neurosci"
+   ],
+   [
+    2016,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2016,
+    "PLoS One"
+   ],
+   [
+    2016,
+    "J Affect Disord"
+   ],
+   [
+    2016,
+    "Schizophr Bull"
+   ],
+   [
+    2016,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2016,
+    "J Integr Neurosci"
+   ],
+   [
+    2016,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2016,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2016,
+    "Hum Brain Mapp"
+   ],
+   [
+    2015,
+    "PLoS One"
+   ],
+   [
+    2016,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2015,
+    "Transl Psychiatry"
+   ],
+   [
+    2015,
+    "Front Psychol"
+   ],
+   [
+    2016,
+    "Soc Neurosci"
+   ],
+   [
+    2016,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2015,
+    "Psychosom Med"
+   ],
+   [
+    2015,
+    "Front Hum Neurosci"
+   ],
+   [
+    2015,
+    "Front Syst Neurosci"
+   ],
+   [
+    2015,
+    "Psychiatry Clin Neurosci"
+   ],
+   [
+    2015,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2015,
+    "Front Psychol"
+   ],
+   [
+    2015,
+    "Int J Psychophysiol"
+   ],
+   [
+    2015,
+    "Front Behav Neurosci"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2015,
+    "Neuroreport"
+   ],
+   [
+    2015,
+    "Psychol Med"
+   ],
+   [
+    2015,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2015,
+    "Front Psychol"
+   ],
+   [
+    2015,
+    "Pain Med"
+   ],
+   [
+    2015,
+    "Neuroimage"
+   ],
+   [
+    2015,
+    "Front Behav Neurosci"
+   ],
+   [
+    2015,
+    "Neuroimage Clin"
+   ],
+   [
+    2015,
+    "Front Psychol"
+   ],
+   [
+    2015,
+    "PLoS One"
+   ],
+   [
+    2015,
+    "PLoS One"
+   ],
+   [
+    2015,
+    "Cogn Neurodyn"
+   ],
+   [
+    2015,
+    "Brain Cogn"
+   ],
+   [
+    2015,
+    "Eur Psychiatry"
+   ],
+   [
+    2015,
+    "J Psychiatr Res"
+   ],
+   [
+    2014,
+    "Front Syst Neurosci"
+   ],
+   [
+    2015,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2016,
+    "Cereb Cortex"
+   ],
+   [
+    2015,
+    "Eur J Neurosci"
+   ],
+   [
+    2015,
+    "Alcohol Res"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2015,
+    "J Psychiatr Res"
+   ],
+   [
+    2015,
+    "Behav Brain Res"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2015,
+    "Hum Brain Mapp"
+   ],
+   [
+    2014,
+    "Front Hum Neurosci"
+   ],
+   [
+    2014,
+    "Front Syst Neurosci"
+   ],
+   [
+    2015,
+    "Sci China Life Sci"
+   ],
+   [
+    2015,
+    "Cogn Emot"
+   ],
+   [
+    2014,
+    "Neuroimage"
+   ],
+   [
+    2014,
+    "Behav Pharmacol"
+   ],
+   [
+    2016,
+    "Cereb Cortex"
+   ],
+   [
+    2015,
+    "Hum Brain Mapp"
+   ],
+   [
+    2014,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2014,
+    "Evid Based Complement Alternat Med"
+   ],
+   [
+    2014,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2014,
+    "Behav Res Ther"
+   ],
+   [
+    2014,
+    "Psychol Belg"
+   ],
+   [
+    2014,
+    "Pain"
+   ],
+   [
+    2014,
+    "Neuroreport"
+   ],
+   [
+    2014,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2014,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2014,
+    "Int J Dev Neurosci"
+   ],
+   [
+    2014,
+    "Front Hum Neurosci"
+   ],
+   [
+    2015,
+    "Biol Psychiatry"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "Scand J Psychol"
+   ],
+   [
+    2014,
+    "Int J Neuropsychopharmacol"
+   ],
+   [
+    2014,
+    "Front Psychol"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "Psychol Med"
+   ],
+   [
+    2014,
+    "Neuroimage"
+   ],
+   [
+    2014,
+    "J Affect Disord"
+   ],
+   [
+    2014,
+    "Trends Cogn Sci"
+   ],
+   [
+    2014,
+    "J Neurosci"
+   ],
+   [
+    2014,
+    "Depress Anxiety"
+   ],
+   [
+    2014,
+    "Neuroimage Clin"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "J Child Psychol Psychiatry"
+   ],
+   [
+    2014,
+    "Transl Psychiatry"
+   ],
+   [
+    2013,
+    "Am J Psychiatry"
+   ],
+   [
+    2014,
+    "Psychother Res"
+   ],
+   [
+    2014,
+    "Brain Topogr"
+   ],
+   [
+    2014,
+    "Neuroimage"
+   ],
+   [
+    2014,
+    "J Neurosurg"
+   ],
+   [
+    2014,
+    "Neuroimage"
+   ],
+   [
+    2013,
+    "Front Hum Neurosci"
+   ],
+   [
+    2013,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2013,
+    "Psychiatry Res"
+   ],
+   [
+    2014,
+    "Hum Brain Mapp"
+   ],
+   [
+    2013,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "Front Hum Neurosci"
+   ],
+   [
+    2013,
+    "Bipolar Disord"
+   ],
+   [
+    2014,
+    "J Affect Disord"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Neuroimage"
+   ],
+   [
+    2014,
+    "Cereb Cortex"
+   ],
+   [
+    2013,
+    "Eur Neuropsychopharmacol"
+   ],
+   [
+    2013,
+    "Front Behav Neurosci"
+   ],
+   [
+    2014,
+    "Brain Struct Funct"
+   ],
+   [
+    2013,
+    "Drug Alcohol Depend"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Neuroimage Clin"
+   ],
+   [
+    2013,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "Neuropsychologia"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Psychiatr Clin North Am"
+   ],
+   [
+    2013,
+    "J Pers"
+   ],
+   [
+    2014,
+    "Hum Brain Mapp"
+   ],
+   [
+    2013,
+    "Emotion"
+   ],
+   [
+    2012,
+    "Front Psychol"
+   ],
+   [
+    2013,
+    "Neuroimage Clin"
+   ],
+   [
+    2013,
+    "Alcohol Alcohol"
+   ],
+   [
+    2012,
+    "Child Dev Perspect"
+   ],
+   [
+    2012,
+    "Neuroreport"
+   ],
+   [
+    2012,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Addict Biol"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2012,
+    "Neural Regen Res"
+   ],
+   [
+    2013,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2012,
+    "Psychol Med"
+   ],
+   [
+    2012,
+    "Pain"
+   ],
+   [
+    2013,
+    "Biol Psychiatry"
+   ],
+   [
+    2014,
+    "Addict Biol"
+   ],
+   [
+    2013,
+    "Biol Psychiatry"
+   ],
+   [
+    2012,
+    "Arch Gen Psychiatry"
+   ],
+   [
+    2012,
+    "J Stud Alcohol Drugs"
+   ],
+   [
+    2012,
+    "Front Hum Neurosci"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "J Cogn Neurosci"
+   ],
+   [
+    2012,
+    "Biol Psychol"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "Biol Psychiatry"
+   ],
+   [
+    2012,
+    "Neuroimage"
+   ],
+   [
+    2012,
+    "J Psychiatr Pract"
+   ],
+   [
+    2012,
+    "Brain Cogn"
+   ],
+   [
+    2013,
+    "Alcohol Clin Exp Res"
+   ],
+   [
+    2012,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2012,
+    "Child Adolesc Psychiatr Clin N Am"
+   ],
+   [
+    2012,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2013,
+    "Cereb Cortex"
+   ],
+   [
+    2012,
+    "Bipolar Disord"
+   ],
+   [
+    2012,
+    "Behav Brain Res"
+   ],
+   [
+    2012,
+    "Front Psychol"
+   ],
+   [
+    2012,
+    "Neurosci Lett"
+   ],
+   [
+    2012,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2012,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2012,
+    "Eur J Psychotraumatol"
+   ],
+   [
+    2013,
+    "Cereb Cortex"
+   ],
+   [
+    2012,
+    "Biol Psychol"
+   ],
+   [
+    2013,
+    "Hum Brain Mapp"
+   ],
+   [
+    2012,
+    "Neuroimage"
+   ],
+   [
+    2012,
+    "Transl Psychiatry"
+   ],
+   [
+    2012,
+    "J Affect Disord"
+   ],
+   [
+    2012,
+    "Ann N Y Acad Sci"
+   ],
+   [
+    2012,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2012,
+    "Soc Neurosci"
+   ],
+   [
+    2012,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2013,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2012,
+    "Psychophysiology"
+   ],
+   [
+    2012,
+    "Psychiatry Res"
+   ],
+   [
+    2012,
+    "Can J Psychiatry"
+   ],
+   [
+    2012,
+    "Neurophysiol Clin"
+   ],
+   [
+    2012,
+    "Neuroimage"
+   ],
+   [
+    2012,
+    "Soc Neurosci"
+   ],
+   [
+    2012,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2012,
+    "Psychophysiology"
+   ],
+   [
+    2012,
+    "Eur Neurol"
+   ],
+   [
+    2012,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2012,
+    "Psychol Med"
+   ],
+   [
+    2012,
+    "Hum Brain Mapp"
+   ],
+   [
+    2012,
+    "Neuroimage"
+   ],
+   [
+    2012,
+    "Neuroimage"
+   ],
+   [
+    2012,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2011,
+    "Front Psychol"
+   ],
+   [
+    2012,
+    "J Abnorm Psychol"
+   ],
+   [
+    2011,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2012,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Trends Cogn Sci"
+   ],
+   [
+    2011,
+    "Biol Psychol"
+   ],
+   [
+    2012,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2012,
+    "J Cogn Neurosci"
+   ],
+   [
+    2011,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2011,
+    "Neuroscience"
+   ],
+   [
+    2012,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2011,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2011,
+    "Arch Gen Psychiatry"
+   ],
+   [
+    2011,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2011,
+    "Neurobiol Learn Mem"
+   ],
+   [
+    2011,
+    "Open Neuroimag J"
+   ],
+   [
+    2011,
+    "J Int Neuropsychol Soc"
+   ],
+   [
+    2011,
+    "Behav Brain Res"
+   ],
+   [
+    2011,
+    "J Neurosci"
+   ],
+   [
+    2011,
+    "Depress Anxiety"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Biol Psychol"
+   ],
+   [
+    2011,
+    "Neuropsychologia"
+   ],
+   [
+    2011,
+    "PLoS One"
+   ],
+   [
+    2012,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2011,
+    "J Cogn Neurosci"
+   ],
+   [
+    2011,
+    "Front Hum Neurosci"
+   ],
+   [
+    2011,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2010,
+    "Eur J Psychotraumatol"
+   ],
+   [
+    2010,
+    "Acta Neuropsychiatr"
+   ],
+   [
+    2010,
+    "Biol Psychiatry"
+   ],
+   [
+    2010,
+    "Neuroreport"
+   ],
+   [
+    2010,
+    "PLoS One"
+   ],
+   [
+    2011,
+    "Behav Brain Res"
+   ],
+   [
+    2011,
+    "Arch Gen Psychiatry"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2010,
+    "Sleep"
+   ],
+   [
+    2011,
+    "Biol Psychol"
+   ],
+   [
+    2010,
+    "Hum Brain Mapp"
+   ],
+   [
+    2010,
+    "Neuropsychologia"
+   ],
+   [
+    2011,
+    "Depress Anxiety"
+   ],
+   [
+    2010,
+    "Neuron"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2010,
+    "World J Biol Psychiatry"
+   ],
+   [
+    2010,
+    "Behav Brain Res"
+   ],
+   [
+    2010,
+    "Behav Brain Res"
+   ],
+   [
+    2010,
+    "Pain Med"
+   ],
+   [
+    2011,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2010,
+    "Trends Cogn Sci"
+   ],
+   [
+    2010,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2010,
+    "Hum Brain Mapp"
+   ],
+   [
+    2010,
+    "Psychiatry Res"
+   ],
+   [
+    2010,
+    "Gastroenterology"
+   ],
+   [
+    2011,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2010,
+    "Neurosci Lett"
+   ],
+   [
+    2010,
+    "J Child Adolesc Psychopharmacol"
+   ],
+   [
+    2010,
+    "J Exp Psychol Hum Percept Perform"
+   ],
+   [
+    2010,
+    "Biol Psychiatry"
+   ],
+   [
+    2010,
+    "Neuropsychologia"
+   ],
+   [
+    2010,
+    "J Psychopathol Behav Assess"
+   ],
+   [
+    2010,
+    "Brain Imaging Behav"
+   ],
+   [
+    2010,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2010,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2010,
+    "J Cogn Neurosci"
+   ],
+   [
+    2010,
+    "Neurobiol Aging"
+   ],
+   [
+    2010,
+    "Br J Health Psychol"
+   ],
+   [
+    2010,
+    "Neuroimage"
+   ],
+   [
+    2010,
+    "Soc Neurosci"
+   ],
+   [
+    2010,
+    "Dev Neuropsychol"
+   ],
+   [
+    2010,
+    "Arch Gen Psychiatry"
+   ],
+   [
+    2009,
+    "Neuroreport"
+   ],
+   [
+    2010,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2009,
+    "Am J Med Genet B Neuropsychiatr Genet"
+   ],
+   [
+    2009,
+    "Brain"
+   ],
+   [
+    2009,
+    "PLoS One"
+   ],
+   [
+    2010,
+    "Cereb Cortex"
+   ],
+   [
+    2009,
+    "Biol Psychiatry"
+   ],
+   [
+    2009,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2009,
+    "Biol Psychiatry"
+   ],
+   [
+    2009,
+    "Soc Personal Psychol Compass"
+   ],
+   [
+    2009,
+    "Psychother Res"
+   ],
+   [
+    2009,
+    "Soc Neurosci"
+   ],
+   [
+    2009,
+    "Neuropsychologia"
+   ],
+   [
+    2009,
+    "Neuroimage"
+   ],
+   [
+    2009,
+    "Neuroimage"
+   ],
+   [
+    2009,
+    "Neuroimage"
+   ],
+   [
+    2009,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2009,
+    "Behav Brain Funct"
+   ],
+   [
+    2009,
+    "Neurosci Lett"
+   ],
+   [
+    2009,
+    "Neurosci Lett"
+   ],
+   [
+    2009,
+    "Arch Gen Psychiatry"
+   ],
+   [
+    2009,
+    "J Cogn Neurosci"
+   ],
+   [
+    2009,
+    "J Neurosci Methods"
+   ],
+   [
+    2009,
+    "Behav Brain Res"
+   ],
+   [
+    2009,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2009,
+    "Hum Brain Mapp"
+   ],
+   [
+    2009,
+    "Psychiatry Res"
+   ],
+   [
+    2009,
+    "Behav Res Ther"
+   ],
+   [
+    2010,
+    "Fertil Steril"
+   ],
+   [
+    2009,
+    "Arch Gen Psychiatry"
+   ],
+   [
+    2009,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2009,
+    "Patient Educ Couns"
+   ],
+   [
+    2009,
+    "Depress Anxiety"
+   ],
+   [
+    2009,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2009,
+    "Biol Psychiatry"
+   ],
+   [
+    2008,
+    "Bipolar Disord"
+   ],
+   [
+    2008,
+    "J Neurosci"
+   ],
+   [
+    2009,
+    "Biol Psychiatry"
+   ],
+   [
+    2009,
+    "Psychophysiology"
+   ],
+   [
+    2009,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2008,
+    "Aggress Violent Behav"
+   ],
+   [
+    2008,
+    "Ann N Y Acad Sci"
+   ],
+   [
+    2009,
+    "Biol Psychol"
+   ],
+   [
+    2009,
+    "Int J Psychophysiol"
+   ],
+   [
+    2008,
+    "CNS Spectr"
+   ],
+   [
+    2008,
+    "Neuron"
+   ],
+   [
+    2008,
+    "Neuron"
+   ],
+   [
+    2009,
+    "Psychol Med"
+   ],
+   [
+    2009,
+    "Neuroimage"
+   ],
+   [
+    2009,
+    "Cereb Cortex"
+   ],
+   [
+    2008,
+    "Brain Res"
+   ],
+   [
+    2008,
+    "Child Adolesc Psychiatr Clin N Am"
+   ],
+   [
+    2008,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2008,
+    "Mol Psychiatry"
+   ],
+   [
+    2009,
+    "Int J Neuropsychopharmacol"
+   ],
+   [
+    2008,
+    "Eur J Neurosci"
+   ],
+   [
+    2008,
+    "J Cogn Neurosci"
+   ],
+   [
+    2009,
+    "Cereb Cortex"
+   ],
+   [
+    2008,
+    "Psychol Med"
+   ],
+   [
+    2008,
+    "Group Process Intergroup Relat"
+   ],
+   [
+    2008,
+    "Curr Dir Psychol Sci"
+   ],
+   [
+    2008,
+    "CNS Spectr"
+   ],
+   [
+    2008,
+    "Alcohol Clin Exp Res"
+   ],
+   [
+    2008,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2008,
+    "Trends Cogn Sci"
+   ],
+   [
+    2009,
+    "Mol Psychiatry"
+   ],
+   [
+    2008,
+    "Prog Brain Res"
+   ],
+   [
+    2008,
+    "Psychiatry Res"
+   ],
+   [
+    2007,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2008,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2008,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2007,
+    "Neuroreport"
+   ],
+   [
+    2007,
+    "Stress"
+   ],
+   [
+    2007,
+    "J Trauma Stress"
+   ],
+   [
+    2008,
+    "Biol Psychiatry"
+   ],
+   [
+    2008,
+    "Biol Psychiatry"
+   ],
+   [
+    2008,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "J Neurosci"
+   ],
+   [
+    2007,
+    "Psychiatry Res"
+   ],
+   [
+    2007,
+    "Schizophr Bull"
+   ],
+   [
+    2007,
+    "Trends Cogn Sci"
+   ],
+   [
+    2007,
+    "Perspect Psychol Sci"
+   ],
+   [
+    2007,
+    "Neuroscientist"
+   ],
+   [
+    2007,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "Psychol Sci"
+   ],
+   [
+    2007,
+    "Hum Brain Mapp"
+   ],
+   [
+    2007,
+    "Neuropsychologia"
+   ],
+   [
+    2007,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "Addiction"
+   ],
+   [
+    2007,
+    "Brain Res"
+   ],
+   [
+    2007,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2007,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "Neuroreport"
+   ],
+   [
+    2007,
+    "J Affect Disord"
+   ],
+   [
+    2007,
+    "Prog Neurobiol"
+   ],
+   [
+    2007,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "Cereb Cortex"
+   ],
+   [
+    2007,
+    "Drug Alcohol Rev"
+   ],
+   [
+    2007,
+    "J Neurosci"
+   ],
+   [
+    2007,
+    "Annu Rev Psychol"
+   ],
+   [
+    2007,
+    "Biol Psychiatry"
+   ],
+   [
+    2006,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2006,
+    "Ann N Y Acad Sci"
+   ],
+   [
+    2006,
+    "Curr Opin Neurobiol"
+   ],
+   [
+    2007,
+    "J Psychiatr Res"
+   ],
+   [
+    2006,
+    "Biol Psychiatry"
+   ],
+   [
+    2006,
+    "Brain"
+   ],
+   [
+    2006,
+    "J Cogn Neurosci"
+   ],
+   [
+    2006,
+    "Hum Brain Mapp"
+   ],
+   [
+    2006,
+    "Ann N Y Acad Sci"
+   ],
+   [
+    2006,
+    "Ann N Y Acad Sci"
+   ],
+   [
+    2006,
+    "Acta Neuropsychiatr"
+   ],
+   [
+    2006,
+    "Nicotine Tob Res"
+   ],
+   [
+    2007,
+    "Cereb Cortex"
+   ],
+   [
+    2006,
+    "Neuroscience"
+   ],
+   [
+    2006,
+    "Psychophysiology"
+   ],
+   [
+    2006,
+    "Neuroreport"
+   ],
+   [
+    2006,
+    "Psychol Sci"
+   ],
+   [
+    2006,
+    "Clin Auton Res"
+   ],
+   [
+    2006,
+    "J Neurosci"
+   ],
+   [
+    2006,
+    "Neuropsychologia"
+   ],
+   [
+    2006,
+    "Psychiatr Clin North Am"
+   ],
+   [
+    2006,
+    "Neuroimage"
+   ],
+   [
+    2006,
+    "Neuroreport"
+   ],
+   [
+    2006,
+    "Neuroimage"
+   ],
+   [
+    2006,
+    "Prog Brain Res"
+   ],
+   [
+    2005,
+    "J Neurosci"
+   ],
+   [
+    2006,
+    "Neuroimage"
+   ],
+   [
+    2005,
+    "Curr Opin Neurol"
+   ]
+  ]
+ },
+ "10.1016/j.biopsych.2005.08.012": {
+  "pmid": "16256956",
+  "pmcid": null,
+  "cited_by": 371,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2026,
+    "J Clin Exp Neuropsychol"
+   ],
+   [
+    2026,
+    "BME Front"
+   ],
+   [
+    2026,
+    "Int J Psychol"
+   ],
+   [
+    2026,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2025,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2025,
+    "Brain Behav Immun"
+   ],
+   [
+    2025,
+    "Front Psychiatry"
+   ],
+   [
+    2025,
+    "Sichuan Da Xue Xue Bao Yi Xue Ban"
+   ],
+   [
+    2025,
+    "3 Biotech"
+   ],
+   [
+    2025,
+    "J Neurosci"
+   ],
+   [
+    2025,
+    "Sci Data"
+   ],
+   [
+    2025,
+    "Int J Psychophysiol"
+   ],
+   [
+    2025,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2025,
+    "Mol Psychiatry"
+   ],
+   [
+    2025,
+    "Biol Psychiatry"
+   ],
+   [
+    2025,
+    "Acta Psychol (Amst)"
+   ],
+   [
+    2025,
+    "Paediatr Drugs"
+   ],
+   [
+    2025,
+    "Psychophysiology"
+   ],
+   [
+    2025,
+    "Clin Psychopharmacol Neurosci"
+   ],
+   [
+    2024,
+    "Psychiatry Res"
+   ],
+   [
+    2024,
+    "Front Psychiatry"
+   ],
+   [
+    2024,
+    null
+   ],
+   [
+    2024,
+    "Neuroscience"
+   ],
+   [
+    2024,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2023,
+    "Front Neurosci"
+   ],
+   [
+    2023,
+    "Sci Rep"
+   ],
+   [
+    2023,
+    "Front Psychiatry"
+   ],
+   [
+    2023,
+    "Front Psychiatry"
+   ],
+   [
+    2023,
+    "Front Psychol"
+   ],
+   [
+    2023,
+    "Brain Behav"
+   ],
+   [
+    2023,
+    "Psychol Med"
+   ],
+   [
+    2022,
+    "J Chem Neuroanat"
+   ],
+   [
+    2022,
+    "Neurocase"
+   ],
+   [
+    2022,
+    "Int J Mol Sci"
+   ],
+   [
+    2023,
+    "Med Res Rev"
+   ],
+   [
+    2022,
+    "Psychiatry Res Commun"
+   ],
+   [
+    2023,
+    "Biol Psychiatry"
+   ],
+   [
+    2022,
+    "Int J Mol Sci"
+   ],
+   [
+    2022,
+    "Amino Acids"
+   ],
+   [
+    2022,
+    "PLoS One"
+   ],
+   [
+    2022,
+    "J Neurosci"
+   ],
+   [
+    2022,
+    "J Affect Disord"
+   ],
+   [
+    2022,
+    "Neurosci Lett"
+   ],
+   [
+    2022,
+    "Handb Clin Neurol"
+   ],
+   [
+    2022,
+    "Braz J Psychiatry"
+   ],
+   [
+    2022,
+    "Cereb Cortex"
+   ],
+   [
+    2022,
+    "Brain Connect"
+   ],
+   [
+    2022,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2021,
+    "Dev Psychopathol"
+   ],
+   [
+    2021,
+    "Brain Sci"
+   ],
+   [
+    2021,
+    "Psychosom Med"
+   ],
+   [
+    2021,
+    "Front Psychiatry"
+   ],
+   [
+    2023,
+    "Neuroscientist"
+   ],
+   [
+    2021,
+    "J Affect Disord"
+   ],
+   [
+    2021,
+    "Int J Environ Res Public Health"
+   ],
+   [
+    2021,
+    "Neurobiol Aging"
+   ],
+   [
+    2021,
+    "Behav Brain Res"
+   ],
+   [
+    2022,
+    "Clin EEG Neurosci"
+   ],
+   [
+    2021,
+    "FEBS J"
+   ],
+   [
+    2021,
+    "Biol Psychiatry"
+   ],
+   [
+    2020,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2020,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2020,
+    "Alcohol Clin Exp Res"
+   ],
+   [
+    2020,
+    "Psychol Med"
+   ],
+   [
+    2020,
+    "Dev Psychopathol"
+   ],
+   [
+    2020,
+    "Neurochem Int"
+   ],
+   [
+    2022,
+    "Psychol Med"
+   ],
+   [
+    2020,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2020,
+    "Front Psychol"
+   ],
+   [
+    2020,
+    "Mol Autism"
+   ],
+   [
+    2020,
+    "Front Psychiatry"
+   ],
+   [
+    2020,
+    "Neuroimage Clin"
+   ],
+   [
+    2020,
+    "Med Res Rev"
+   ],
+   [
+    2021,
+    "Psychol Res"
+   ],
+   [
+    2020,
+    "J Behav Ther Exp Psychiatry"
+   ],
+   [
+    2019,
+    "Sci Rep"
+   ],
+   [
+    2020,
+    "Behav Ther"
+   ],
+   [
+    2020,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2019,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2019,
+    "Cereb Cortex"
+   ],
+   [
+    2021,
+    "Mol Psychiatry"
+   ],
+   [
+    2019,
+    "J Behav Ther Exp Psychiatry"
+   ],
+   [
+    2019,
+    "Sci Rep"
+   ],
+   [
+    2019,
+    "Clin Psychopharmacol Neurosci"
+   ],
+   [
+    2019,
+    "Autism Res"
+   ],
+   [
+    2018,
+    "Psychosom Med"
+   ],
+   [
+    2018,
+    "Neuropsychologia"
+   ],
+   [
+    2018,
+    "Int J Psychophysiol"
+   ],
+   [
+    2018,
+    "Neuroimage"
+   ],
+   [
+    2018,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2018,
+    "Dev Psychobiol"
+   ],
+   [
+    2019,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2019,
+    "Cogn Emot"
+   ],
+   [
+    2018,
+    "PLoS One"
+   ],
+   [
+    2018,
+    "J Anxiety Disord"
+   ],
+   [
+    2018,
+    "PLoS One"
+   ],
+   [
+    2018,
+    "Biol Psychol"
+   ],
+   [
+    2018,
+    "Neuroscience"
+   ],
+   [
+    2017,
+    "Hum Brain Mapp"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2018,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2017,
+    "JAMA Psychiatry"
+   ],
+   [
+    2017,
+    "Psychiatry J"
+   ],
+   [
+    2017,
+    "J Psychiatr Res"
+   ],
+   [
+    2017,
+    "Saudi J Anaesth"
+   ],
+   [
+    2017,
+    "Neuropsychologia"
+   ],
+   [
+    2017,
+    "Sci Rep"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2017,
+    "Psychiatry Res"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2018,
+    "Personal Disord"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2017,
+    "J Affect Disord"
+   ],
+   [
+    2017,
+    "J Child Psychol Psychiatry"
+   ],
+   [
+    2017,
+    "Depress Anxiety"
+   ],
+   [
+    2017,
+    "Brain Struct Funct"
+   ],
+   [
+    2016,
+    "Sci Rep"
+   ],
+   [
+    2016,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2016,
+    "Psychol Med"
+   ],
+   [
+    2017,
+    "Eur Child Adolesc Psychiatry"
+   ],
+   [
+    2016,
+    "Br J Psychiatry"
+   ],
+   [
+    2016,
+    "BMC Psychiatry"
+   ],
+   [
+    2016,
+    "J Affect Disord"
+   ],
+   [
+    2016,
+    "Neurosci Lett"
+   ],
+   [
+    2016,
+    "Lancet Psychiatry"
+   ],
+   [
+    2016,
+    "J Anxiety Disord"
+   ],
+   [
+    2016,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2017,
+    "Brain Struct Funct"
+   ],
+   [
+    2016,
+    "Neuroimage"
+   ],
+   [
+    2016,
+    "BMC Psychiatry"
+   ],
+   [
+    2016,
+    "J Affect Disord"
+   ],
+   [
+    2016,
+    "Hum Brain Mapp"
+   ],
+   [
+    2016,
+    "J Psychiatr Res"
+   ],
+   [
+    2016,
+    "Curr Opin Psychiatry"
+   ],
+   [
+    2016,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2015,
+    "Transl Psychiatry"
+   ],
+   [
+    2015,
+    "J Abnorm Child Psychol"
+   ],
+   [
+    2016,
+    "Soc Neurosci"
+   ],
+   [
+    2015,
+    "Psychiatry Res"
+   ],
+   [
+    2016,
+    "Exp Biol Med (Maywood)"
+   ],
+   [
+    2015,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2015,
+    "Front Psychol"
+   ],
+   [
+    2015,
+    "Neuroimage"
+   ],
+   [
+    2015,
+    "PLoS One"
+   ],
+   [
+    2015,
+    "Neuroreport"
+   ],
+   [
+    2015,
+    "Neuroimage Clin"
+   ],
+   [
+    2016,
+    "Cogn Emot"
+   ],
+   [
+    2015,
+    "Psychiatry Res"
+   ],
+   [
+    2016,
+    "Cogn Emot"
+   ],
+   [
+    2015,
+    "Psychiatry Res"
+   ],
+   [
+    2015,
+    "Brain Res"
+   ],
+   [
+    2015,
+    "Neuropsychobiology"
+   ],
+   [
+    2015,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2015,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2015,
+    "Neuroimage"
+   ],
+   [
+    2015,
+    "Biol Psychol"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2015,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2014,
+    "Front Behav Neurosci"
+   ],
+   [
+    2014,
+    "J Autism Dev Disord"
+   ],
+   [
+    2014,
+    "Front Behav Neurosci"
+   ],
+   [
+    2014,
+    "Neuropsychologia"
+   ],
+   [
+    2014,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2014,
+    "Front Hum Neurosci"
+   ],
+   [
+    2014,
+    "Transl Psychiatry"
+   ],
+   [
+    2015,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2014,
+    "Biol Psychol"
+   ],
+   [
+    2014,
+    "Front Hum Neurosci"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "Can J Psychiatry"
+   ],
+   [
+    2015,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2014,
+    "J Neurosci"
+   ],
+   [
+    2014,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2015,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2014,
+    "Depress Anxiety"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "Neuroscientist"
+   ],
+   [
+    2015,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2014,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2014,
+    "Biomed Res Int"
+   ],
+   [
+    2014,
+    "Brain Connect"
+   ],
+   [
+    2014,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2013,
+    "Front Hum Neurosci"
+   ],
+   [
+    2014,
+    "Epilepsy Behav"
+   ],
+   [
+    2014,
+    "Biol Psychiatry"
+   ],
+   [
+    2014,
+    "Eur Neuropsychopharmacol"
+   ],
+   [
+    2015,
+    "Cereb Cortex"
+   ],
+   [
+    2014,
+    "J Anxiety Disord"
+   ],
+   [
+    2013,
+    "Transl Psychiatry"
+   ],
+   [
+    2013,
+    "Am J Med Genet B Neuropsychiatr Genet"
+   ],
+   [
+    2013,
+    "Psychiatry Res"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2013,
+    "J Neurosci"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2014,
+    "Depress Anxiety"
+   ],
+   [
+    2013,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2013,
+    "Psychiatry Res"
+   ],
+   [
+    2013,
+    "Biol Psychiatry"
+   ],
+   [
+    2013,
+    "Front Hum Neurosci"
+   ],
+   [
+    2014,
+    "Depress Anxiety"
+   ],
+   [
+    2013,
+    "Neuroscience"
+   ],
+   [
+    2013,
+    "Front Psychol"
+   ],
+   [
+    2013,
+    "Front Psychol"
+   ],
+   [
+    2013,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Front Hum Neurosci"
+   ],
+   [
+    2013,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2013,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2012,
+    "Front Hum Neurosci"
+   ],
+   [
+    2013,
+    "Neurosci Lett"
+   ],
+   [
+    2014,
+    "Am J Geriatr Psychiatry"
+   ],
+   [
+    2013,
+    "JAMA Psychiatry"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Depress Anxiety"
+   ],
+   [
+    2013,
+    "Biol Psychiatry"
+   ],
+   [
+    2013,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2013,
+    "J Cogn Neurosci"
+   ],
+   [
+    2012,
+    "Child Psychiatry Hum Dev"
+   ],
+   [
+    2012,
+    "J Am Acad Child Adolesc Psychiatry"
+   ],
+   [
+    2012,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2012,
+    "Biol Psychol"
+   ],
+   [
+    2012,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2012,
+    "Psychiatry Res"
+   ],
+   [
+    2012,
+    "Biol Psychiatry"
+   ],
+   [
+    2012,
+    "Dev Sci"
+   ],
+   [
+    2012,
+    "Metab Brain Dis"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2012,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2013,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Eur J Radiol"
+   ],
+   [
+    2012,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Perspect Psychol Sci"
+   ],
+   [
+    2012,
+    "Int J Neuropsychopharmacol"
+   ],
+   [
+    2012,
+    "Biochim Biophys Acta"
+   ],
+   [
+    2011,
+    "J Cogn Psychol (Hove)"
+   ],
+   [
+    2012,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Biol Psychol"
+   ],
+   [
+    2012,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2011,
+    "Psychiatry Res"
+   ],
+   [
+    2011,
+    "World J Biol Psychiatry"
+   ],
+   [
+    2012,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Psychol Med"
+   ],
+   [
+    2012,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2011,
+    "Am J Psychiatry"
+   ],
+   [
+    2011,
+    "Psychiatry Res"
+   ],
+   [
+    2011,
+    "Clin Psychol Rev"
+   ],
+   [
+    2011,
+    "Autism Res"
+   ],
+   [
+    2011,
+    "Brain Res"
+   ],
+   [
+    2012,
+    "Neuropharmacology"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "J Psychiatr Res"
+   ],
+   [
+    2011,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2011,
+    "Brain Res"
+   ],
+   [
+    2010,
+    "PLoS One"
+   ],
+   [
+    2011,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2010,
+    "PLoS One"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2010,
+    "Front Syst Neurosci"
+   ],
+   [
+    2011,
+    "Neuropsychologia"
+   ],
+   [
+    2011,
+    "J Anxiety Disord"
+   ],
+   [
+    2011,
+    "J Clin Psychiatry"
+   ],
+   [
+    2011,
+    "Neurosci Res"
+   ],
+   [
+    2010,
+    "Depress Anxiety"
+   ],
+   [
+    2010,
+    "World J Biol Psychiatry"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Neuropsychologia"
+   ],
+   [
+    2011,
+    "J Cogn Neurosci"
+   ],
+   [
+    2010,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2011,
+    "Psychol Med"
+   ],
+   [
+    2011,
+    "J Behav Ther Exp Psychiatry"
+   ],
+   [
+    2010,
+    "Front Hum Neurosci"
+   ],
+   [
+    2010,
+    "Depress Anxiety"
+   ],
+   [
+    2010,
+    "Clin Psychol Rev"
+   ],
+   [
+    2010,
+    "Neuroimage"
+   ],
+   [
+    2010,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2010,
+    "PLoS One"
+   ],
+   [
+    2010,
+    "Neuroscience"
+   ],
+   [
+    2010,
+    "J Anxiety Disord"
+   ],
+   [
+    2010,
+    "Biol Psychol"
+   ],
+   [
+    2010,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2010,
+    "Med Clin North Am"
+   ],
+   [
+    2010,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2010,
+    "Emotion"
+   ],
+   [
+    2010,
+    "Behav Res Ther"
+   ],
+   [
+    2010,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2010,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2010,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2010,
+    "Neuroimage"
+   ],
+   [
+    2010,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2009,
+    "BMC Psychiatry"
+   ],
+   [
+    2009,
+    "Biol Psychiatry"
+   ],
+   [
+    2010,
+    "Neuroimage"
+   ],
+   [
+    2009,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2009,
+    "Int J Psychophysiol"
+   ],
+   [
+    2009,
+    "Psychiatry Res"
+   ],
+   [
+    2009,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2009,
+    "Int Clin Psychopharmacol"
+   ],
+   [
+    2009,
+    "Dev Neurosci"
+   ],
+   [
+    2009,
+    "Biol Psychiatry"
+   ],
+   [
+    2009,
+    "Br J Dev Psychol"
+   ],
+   [
+    2009,
+    "Psychol Sci"
+   ],
+   [
+    2009,
+    "Biol Psychiatry"
+   ],
+   [
+    2009,
+    "Arch Gen Psychiatry"
+   ],
+   [
+    2009,
+    "Brain Res Bull"
+   ],
+   [
+    2009,
+    "Mol Psychiatry"
+   ],
+   [
+    2009,
+    "CNS Spectr"
+   ],
+   [
+    2009,
+    "J Nerv Ment Dis"
+   ],
+   [
+    2009,
+    "Arch Gen Psychiatry"
+   ],
+   [
+    2009,
+    "Psychol Med"
+   ],
+   [
+    2009,
+    "Annu Rev Neurosci"
+   ],
+   [
+    2009,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2009,
+    "Psychol Med"
+   ],
+   [
+    2008,
+    "J Neurosci"
+   ],
+   [
+    2008,
+    "J Neurosci"
+   ],
+   [
+    2008,
+    "Arch Gen Psychiatry"
+   ],
+   [
+    2009,
+    "Biol Psychiatry"
+   ],
+   [
+    2009,
+    "Neuroimage"
+   ],
+   [
+    2008,
+    "Emotion"
+   ],
+   [
+    2008,
+    "Arch Gen Psychiatry"
+   ],
+   [
+    2008,
+    "Neurosci Lett"
+   ],
+   [
+    2008,
+    "Brain Res Bull"
+   ],
+   [
+    2008,
+    "Neuroimage"
+   ],
+   [
+    2008,
+    "Biol Psychiatry"
+   ],
+   [
+    2009,
+    "J Neural Transm (Vienna)"
+   ],
+   [
+    2009,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2009,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2008,
+    "Am J Psychiatry"
+   ],
+   [
+    2008,
+    "Arch Gen Psychiatry"
+   ],
+   [
+    2008,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2008,
+    "Encephale"
+   ],
+   [
+    2008,
+    "Braz J Med Biol Res"
+   ],
+   [
+    2008,
+    "Brain Res"
+   ],
+   [
+    2008,
+    "J Anxiety Disord"
+   ],
+   [
+    2008,
+    "Lancet"
+   ],
+   [
+    2008,
+    "J Neurosci"
+   ],
+   [
+    2008,
+    "Biol Psychol"
+   ],
+   [
+    2008,
+    "Dev Psychopathol"
+   ],
+   [
+    2008,
+    "Depress Anxiety"
+   ],
+   [
+    2008,
+    "J Cogn Neurosci"
+   ],
+   [
+    2008,
+    "Depress Anxiety"
+   ],
+   [
+    2008,
+    "Am J Psychiatry"
+   ],
+   [
+    2007,
+    "CNS Spectr"
+   ],
+   [
+    2008,
+    "Biol Psychiatry"
+   ],
+   [
+    2007,
+    "Am J Psychiatry"
+   ],
+   [
+    2008,
+    "Physiol Behav"
+   ],
+   [
+    2008,
+    "Biol Psychiatry"
+   ],
+   [
+    2007,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "Behav Res Ther"
+   ],
+   [
+    2007,
+    "J Neurosci"
+   ],
+   [
+    2007,
+    "Biol Psychiatry"
+   ],
+   [
+    2007,
+    "J Cogn Neurosci"
+   ],
+   [
+    2007,
+    "Am J Psychiatry"
+   ],
+   [
+    2007,
+    "Soc Neurosci"
+   ],
+   [
+    2007,
+    "Depress Anxiety"
+   ],
+   [
+    2007,
+    "Biol Psychiatry"
+   ],
+   [
+    2007,
+    "Psychiatry Res"
+   ],
+   [
+    2007,
+    "Biol Psychiatry"
+   ],
+   [
+    2006,
+    "Psychiatry Res"
+   ],
+   [
+    2006,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2007,
+    "Biol Psychiatry"
+   ],
+   [
+    2006,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2003,
+    "Harv Mens Health Watch"
+   ]
+  ]
+ },
+ "10.1016/j.biopsych.2006.08.024": {
+  "pmid": "17210136",
+  "pmcid": null,
+  "cited_by": 369,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2026,
+    "Front Pharmacol"
+   ],
+   [
+    2026,
+    "Front Vet Sci"
+   ],
+   [
+    2026,
+    "Neuroimage Rep"
+   ],
+   [
+    2026,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2026,
+    "J Psychopharmacol"
+   ],
+   [
+    2026,
+    "Brain Imaging Behav"
+   ],
+   [
+    2026,
+    "Aggress Violent Behav"
+   ],
+   [
+    2026,
+    "Brain Commun"
+   ],
+   [
+    2026,
+    "Cureus"
+   ],
+   [
+    2026,
+    "Basic Clin Neurosci"
+   ],
+   [
+    2026,
+    "Psychol Sport Exerc"
+   ],
+   [
+    2025,
+    "Schizophrenia (Heidelb)"
+   ],
+   [
+    2025,
+    "Physiol Behav"
+   ],
+   [
+    2025,
+    "J Affect Disord"
+   ],
+   [
+    2025,
+    "Transl Psychiatry"
+   ],
+   [
+    2025,
+    "Neurophysiol Clin"
+   ],
+   [
+    2025,
+    "J Psychiatr Res"
+   ],
+   [
+    2025,
+    "J Psychiatr Res"
+   ],
+   [
+    2025,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2025,
+    "Neurobiol Stress"
+   ],
+   [
+    2025,
+    null
+   ],
+   [
+    2025,
+    "Behav Sci (Basel)"
+   ],
+   [
+    2025,
+    "Psychiatry Res"
+   ],
+   [
+    2025,
+    "Aggress Violent Behav"
+   ],
+   [
+    2025,
+    "Annu Rev Clin Psychol"
+   ],
+   [
+    2025,
+    "Neuropharmacology"
+   ],
+   [
+    2025,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2025,
+    "J Trauma Stress"
+   ],
+   [
+    2025,
+    "Neuroimage Clin"
+   ],
+   [
+    2025,
+    "Behav Brain Res"
+   ],
+   [
+    2024,
+    "Neuroimage"
+   ],
+   [
+    2024,
+    "Neurosci Insights"
+   ],
+   [
+    2024,
+    "Front Neurosci"
+   ],
+   [
+    2024,
+    "Front Neurol"
+   ],
+   [
+    2024,
+    "J Behav Ther Exp Psychiatry"
+   ],
+   [
+    2024,
+    "BMC Psychiatry"
+   ],
+   [
+    2024,
+    "J Neurosci"
+   ],
+   [
+    2024,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2024,
+    "Adv Neurobiol"
+   ],
+   [
+    2024,
+    "Aggress Behav"
+   ],
+   [
+    2024,
+    "Emotion"
+   ],
+   [
+    2023,
+    "Front Behav Neurosci"
+   ],
+   [
+    2023,
+    "Heliyon"
+   ],
+   [
+    2023,
+    null
+   ],
+   [
+    2023,
+    "Hum Brain Mapp"
+   ],
+   [
+    2023,
+    "Behav Res Ther"
+   ],
+   [
+    2023,
+    "Cereb Cortex"
+   ],
+   [
+    2023,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2024,
+    "Eur Arch Psychiatry Clin Neurosci"
+   ],
+   [
+    2023,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2023,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2023,
+    null
+   ],
+   [
+    2023,
+    "J Psychiatr Res"
+   ],
+   [
+    2023,
+    "Handb Clin Neurol"
+   ],
+   [
+    2023,
+    "Handb Clin Neurol"
+   ],
+   [
+    2022,
+    "Front Neurosci"
+   ],
+   [
+    2023,
+    "Biol Psychol"
+   ],
+   [
+    2022,
+    null
+   ],
+   [
+    2022,
+    "Neuroimage Clin"
+   ],
+   [
+    2023,
+    "Emotion"
+   ],
+   [
+    2022,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2022,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2022,
+    "Soc Neurosci"
+   ],
+   [
+    2024,
+    "Child Psychiatry Hum Dev"
+   ],
+   [
+    2022,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2022,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2022,
+    "Clin Psychol Rev"
+   ],
+   [
+    2022,
+    "Brain Sci"
+   ],
+   [
+    2022,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2022,
+    "BMC Psychiatry"
+   ],
+   [
+    2022,
+    "Behav Sci Law"
+   ],
+   [
+    2022,
+    "J Forensic Sci"
+   ],
+   [
+    2022,
+    "Front Neurosci"
+   ],
+   [
+    2022,
+    null
+   ],
+   [
+    2021,
+    "Brain Sci"
+   ],
+   [
+    2022,
+    "Mol Psychiatry"
+   ],
+   [
+    2022,
+    "Compr Psychiatry"
+   ],
+   [
+    2021,
+    "Front Psychol"
+   ],
+   [
+    2021,
+    "Transl Psychiatry"
+   ],
+   [
+    2021,
+    "Biol Psychiatry"
+   ],
+   [
+    2021,
+    "Neurobiol Stress"
+   ],
+   [
+    2021,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2022,
+    "Eur Child Adolesc Psychiatry"
+   ],
+   [
+    2021,
+    "Commun Biol"
+   ],
+   [
+    2021,
+    "Cell Rep"
+   ],
+   [
+    2021,
+    "Front Psychol"
+   ],
+   [
+    2021,
+    "Compr Psychiatry"
+   ],
+   [
+    2022,
+    "Dev Psychopathol"
+   ],
+   [
+    2021,
+    "J Psychiatr Res"
+   ],
+   [
+    2021,
+    "Transl Psychiatry"
+   ],
+   [
+    2021,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2020,
+    "Nat Neurosci"
+   ],
+   [
+    2021,
+    "J Child Psychol Psychiatry"
+   ],
+   [
+    2020,
+    "Front Psychiatry"
+   ],
+   [
+    2020,
+    "eNeuro"
+   ],
+   [
+    2021,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2022,
+    "Psychol Med"
+   ],
+   [
+    2020,
+    "Prog Neurobiol"
+   ],
+   [
+    2020,
+    "Front Psychiatry"
+   ],
+   [
+    2020,
+    "Psychol Sci"
+   ],
+   [
+    2020,
+    "J Psychiatr Res"
+   ],
+   [
+    2021,
+    "Psychol Med"
+   ],
+   [
+    2020,
+    "Eur Arch Psychiatry Clin Neurosci"
+   ],
+   [
+    2020,
+    "Brain Struct Funct"
+   ],
+   [
+    2020,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2021,
+    "Psychol Med"
+   ],
+   [
+    2019,
+    "Adv Clin Chem"
+   ],
+   [
+    2020,
+    "J Am Acad Child Adolesc Psychiatry"
+   ],
+   [
+    2019,
+    "Neurobiol Aging"
+   ],
+   [
+    2019,
+    "Brain Res"
+   ],
+   [
+    2019,
+    "Biol Psychol"
+   ],
+   [
+    2019,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2019,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2019,
+    "Front Neurosci"
+   ],
+   [
+    2019,
+    "Neuroimage Clin"
+   ],
+   [
+    2019,
+    "Brain Imaging Behav"
+   ],
+   [
+    2019,
+    "Brain Behav"
+   ],
+   [
+    2019,
+    "Braz J Psychiatry"
+   ],
+   [
+    2019,
+    "Sci Rep"
+   ],
+   [
+    2018,
+    "Front Psychiatry"
+   ],
+   [
+    2019,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2019,
+    "Aggress Behav"
+   ],
+   [
+    2019,
+    "Psychiatry Res"
+   ],
+   [
+    2018,
+    "Child Psychiatry Hum Dev"
+   ],
+   [
+    2019,
+    "Clin Psychol Sci"
+   ],
+   [
+    2018,
+    "Sci Rep"
+   ],
+   [
+    2019,
+    "Hum Brain Mapp"
+   ],
+   [
+    2019,
+    "Neuropharmacology"
+   ],
+   [
+    2019,
+    "J Psychiatr Res"
+   ],
+   [
+    2019,
+    "J Pers Disord"
+   ],
+   [
+    2019,
+    "Brain Struct Funct"
+   ],
+   [
+    2018,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2018,
+    "J Med Philos"
+   ],
+   [
+    2018,
+    "Cereb Cortex"
+   ],
+   [
+    2018,
+    "Aggress Behav"
+   ],
+   [
+    2018,
+    "Eur J Neurosci"
+   ],
+   [
+    2018,
+    "Aggress Behav"
+   ],
+   [
+    2018,
+    "Depress Anxiety"
+   ],
+   [
+    2018,
+    "Front Behav Neurosci"
+   ],
+   [
+    2018,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2018,
+    "Brain Struct Funct"
+   ],
+   [
+    2019,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2018,
+    "J Mol Neurosci"
+   ],
+   [
+    2018,
+    "Eur Child Adolesc Psychiatry"
+   ],
+   [
+    2018,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2018,
+    "Compr Psychiatry"
+   ],
+   [
+    2018,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2018,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2019,
+    "Dev Psychopathol"
+   ],
+   [
+    2019,
+    "Soc Neurosci"
+   ],
+   [
+    2018,
+    "Int J Neuropsychopharmacol"
+   ],
+   [
+    2018,
+    "Neuropsychologia"
+   ],
+   [
+    2018,
+    "EBioMedicine"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2020,
+    "Eur Neuropsychopharmacol"
+   ],
+   [
+    2018,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2017,
+    "Front Behav Neurosci"
+   ],
+   [
+    2017,
+    "Oncotarget"
+   ],
+   [
+    2018,
+    "Neuroimage"
+   ],
+   [
+    2017,
+    "Front Behav Neurosci"
+   ],
+   [
+    2017,
+    "Cortex"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2018,
+    "Eur Psychiatry"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2018,
+    "Curr Opin Psychol"
+   ],
+   [
+    2017,
+    "Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Aggress Behav"
+   ],
+   [
+    2017,
+    "Sci Rep"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2017,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2017,
+    "Curr Behav Neurosci Rep"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2017,
+    "Front Behav Neurosci"
+   ],
+   [
+    2017,
+    "Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2017,
+    "Clin Exp Pharmacol Physiol"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Am J Psychiatry"
+   ],
+   [
+    2017,
+    "Neuroimage Clin"
+   ],
+   [
+    2017,
+    "PLoS One"
+   ],
+   [
+    2017,
+    "JAMA Psychiatry"
+   ],
+   [
+    2017,
+    "Res Autism Spectr Disord"
+   ],
+   [
+    2017,
+    "Hum Brain Mapp"
+   ],
+   [
+    2017,
+    "Biol Psychol"
+   ],
+   [
+    2016,
+    "Sci Rep"
+   ],
+   [
+    2016,
+    "PLoS One"
+   ],
+   [
+    2016,
+    "Dev Psychopathol"
+   ],
+   [
+    2016,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2016,
+    "Psychol Bull"
+   ],
+   [
+    2016,
+    "Front Behav Neurosci"
+   ],
+   [
+    2016,
+    "Alcohol Clin Exp Res"
+   ],
+   [
+    2016,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2018,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2016,
+    "J Psychiatr Res"
+   ],
+   [
+    2017,
+    "Child Neuropsychol"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2016,
+    "Span J Psychol"
+   ],
+   [
+    2016,
+    "Clin Psychol Sci"
+   ],
+   [
+    2016,
+    "J Affect Disord"
+   ],
+   [
+    2016,
+    "J Psychiatr Res"
+   ],
+   [
+    2016,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Dev Neurorehabil"
+   ],
+   [
+    2016,
+    "Neural Plast"
+   ],
+   [
+    2016,
+    "PLoS One"
+   ],
+   [
+    2016,
+    "J Child Adolesc Psychopharmacol"
+   ],
+   [
+    2016,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2016,
+    "Heliyon"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2016,
+    "Clin Psychol Sci"
+   ],
+   [
+    2016,
+    "Behav Brain Res"
+   ],
+   [
+    2015,
+    "PLoS One"
+   ],
+   [
+    2016,
+    "Int J Psychophysiol"
+   ],
+   [
+    2016,
+    "Eur Neuropsychopharmacol"
+   ],
+   [
+    2016,
+    "Prog Brain Res"
+   ],
+   [
+    2017,
+    "Cogn Emot"
+   ],
+   [
+    2016,
+    "J Child Adolesc Psychopharmacol"
+   ],
+   [
+    2016,
+    "Depress Anxiety"
+   ],
+   [
+    2015,
+    "J Neurosci"
+   ],
+   [
+    2015,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2015,
+    "Transl Psychiatry"
+   ],
+   [
+    2015,
+    "Ann N Y Acad Sci"
+   ],
+   [
+    2015,
+    "J Psychiatr Res"
+   ],
+   [
+    2015,
+    "Front Psychiatry"
+   ],
+   [
+    2016,
+    "Mol Psychiatry"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2015,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2015,
+    "CNS Spectr"
+   ],
+   [
+    2015,
+    "J Child Adolesc Psychopharmacol"
+   ],
+   [
+    2015,
+    "Int J Psychophysiol"
+   ],
+   [
+    2015,
+    "Physiol Behav"
+   ],
+   [
+    2015,
+    "Aggress Behav"
+   ],
+   [
+    2015,
+    "Behav Brain Res"
+   ],
+   [
+    2015,
+    "Aggress Behav"
+   ],
+   [
+    2014,
+    "N Engl J Med"
+   ],
+   [
+    2015,
+    "Neuropharmacology"
+   ],
+   [
+    2015,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2016,
+    "Cereb Cortex"
+   ],
+   [
+    2015,
+    "Am J Geriatr Psychiatry"
+   ],
+   [
+    2015,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2014,
+    "CNS Spectr"
+   ],
+   [
+    2014,
+    "J Neuroendocrinol"
+   ],
+   [
+    2015,
+    "J Child Psychol Psychiatry"
+   ],
+   [
+    2014,
+    "CNS Spectr"
+   ],
+   [
+    2014,
+    "J Psychiatr Res"
+   ],
+   [
+    2014,
+    "J Psychiatr Res"
+   ],
+   [
+    2014,
+    "Transl Psychiatry"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2015,
+    "Psychol Med"
+   ],
+   [
+    2014,
+    "J Psychopharmacol"
+   ],
+   [
+    2015,
+    "Cereb Cortex"
+   ],
+   [
+    2014,
+    "Aggress Behav"
+   ],
+   [
+    2014,
+    "Biomed Res Int"
+   ],
+   [
+    2014,
+    "Psychol Sci"
+   ],
+   [
+    2014,
+    "Horm Behav"
+   ],
+   [
+    2014,
+    "Psychiatry Res"
+   ],
+   [
+    2014,
+    "J Abnorm Psychol"
+   ],
+   [
+    2014,
+    "Biol Psychiatry"
+   ],
+   [
+    2015,
+    "J Intellect Disabil Res"
+   ],
+   [
+    2014,
+    "Aggress Behav"
+   ],
+   [
+    2015,
+    "Cereb Cortex"
+   ],
+   [
+    2014,
+    "Soc Neurosci"
+   ],
+   [
+    2014,
+    "Handb Clin Neurol"
+   ],
+   [
+    2014,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2014,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2014,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2014,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2014,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2013,
+    "Front Neurosci"
+   ],
+   [
+    2014,
+    "Nat Rev Neurosci"
+   ],
+   [
+    2014,
+    "Aggress Behav"
+   ],
+   [
+    2013,
+    "Dev Psychopathol"
+   ],
+   [
+    2013,
+    "Philos Trans R Soc Lond B Biol Sci"
+   ],
+   [
+    2013,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2013,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2013,
+    "Dev Rev"
+   ],
+   [
+    2014,
+    "Eur Arch Psychiatry Clin Neurosci"
+   ],
+   [
+    2014,
+    "Cereb Cortex"
+   ],
+   [
+    2013,
+    "J Can Acad Child Adolesc Psychiatry"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Mol Neurobiol"
+   ],
+   [
+    2013,
+    "Psychiatry Res"
+   ],
+   [
+    2013,
+    "Neuroimage"
+   ],
+   [
+    2014,
+    "Biol Psychiatry"
+   ],
+   [
+    2013,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2013,
+    "Neuroimage"
+   ],
+   [
+    2013,
+    "Psychosom Med"
+   ],
+   [
+    2013,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2013,
+    "Eur Arch Psychiatry Clin Neurosci"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Transl Psychiatry"
+   ],
+   [
+    2013,
+    "Violence Vict"
+   ],
+   [
+    2013,
+    "Psychodyn Psychiatry"
+   ],
+   [
+    2013,
+    "Psychiatry Res"
+   ],
+   [
+    2013,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Soc Neurosci"
+   ],
+   [
+    2012,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2012,
+    "Neuron"
+   ],
+   [
+    2012,
+    "J Clin Psychopharmacol"
+   ],
+   [
+    2012,
+    "Biol Psychol"
+   ],
+   [
+    2012,
+    "Eur Child Adolesc Psychiatry"
+   ],
+   [
+    2012,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2012,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2012,
+    "World J Biol Psychiatry"
+   ],
+   [
+    2012,
+    "Annu Rev Psychol"
+   ],
+   [
+    2012,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2013,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2011,
+    "Perspect Psychol Sci"
+   ],
+   [
+    2012,
+    "J Appl Genet"
+   ],
+   [
+    2011,
+    "Brain Cogn"
+   ],
+   [
+    2012,
+    "Biol Psychiatry"
+   ],
+   [
+    2011,
+    "PLoS One"
+   ],
+   [
+    2011,
+    "Nat Rev Neurosci"
+   ],
+   [
+    2011,
+    "Biol Psychiatry"
+   ],
+   [
+    2012,
+    "Neurol Sci"
+   ],
+   [
+    2011,
+    "Aggress Behav"
+   ],
+   [
+    2011,
+    "Drugs"
+   ],
+   [
+    2011,
+    "Neuroscience"
+   ],
+   [
+    2011,
+    "Psychiatry Res"
+   ],
+   [
+    2011,
+    "Psychiatry Res"
+   ],
+   [
+    2011,
+    "Adv Genet"
+   ],
+   [
+    2011,
+    "Nervenarzt"
+   ],
+   [
+    2012,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2010,
+    "Brain"
+   ],
+   [
+    2011,
+    "Biol Psychiatry"
+   ],
+   [
+    2011,
+    "Arch Gen Psychiatry"
+   ],
+   [
+    2010,
+    "J Cogn Neurosci"
+   ],
+   [
+    2011,
+    "Med Hypotheses"
+   ],
+   [
+    2010,
+    "Psychiatry Res"
+   ],
+   [
+    2010,
+    "Behav Brain Res"
+   ],
+   [
+    2010,
+    "Crim Behav Ment Health"
+   ],
+   [
+    2010,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2010,
+    "Neuroimage"
+   ],
+   [
+    2010,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2010,
+    "J Pers"
+   ],
+   [
+    2010,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2009,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2009,
+    "Hum Brain Mapp"
+   ],
+   [
+    2010,
+    "Neuropsychologia"
+   ],
+   [
+    2009,
+    "Psychiatry Res"
+   ],
+   [
+    2009,
+    "Int J Psychophysiol"
+   ],
+   [
+    2010,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2011,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2010,
+    "J Psychiatr Res"
+   ],
+   [
+    2009,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2009,
+    "Biol Psychiatry"
+   ],
+   [
+    2009,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2010,
+    "Acta Psychiatr Scand"
+   ],
+   [
+    2009,
+    "Psychiatry Res"
+   ],
+   [
+    2009,
+    "Biol Psychiatry"
+   ],
+   [
+    2009,
+    "Neuroimage"
+   ],
+   [
+    2009,
+    "J Am Psychoanal Assoc"
+   ],
+   [
+    2010,
+    "Br J Psychol"
+   ],
+   [
+    2009,
+    "Pharmacol Ther"
+   ],
+   [
+    2009,
+    "Genes Brain Behav"
+   ],
+   [
+    2009,
+    "J Psychiatr Res"
+   ],
+   [
+    2009,
+    "J Abnorm Child Psychol"
+   ],
+   [
+    2009,
+    "Adv Parasitol"
+   ],
+   [
+    2009,
+    "J Neurosci"
+   ],
+   [
+    2009,
+    "Neuropsychologia"
+   ],
+   [
+    2009,
+    "Biol Psychol"
+   ],
+   [
+    2008,
+    "Psychiatr Clin North Am"
+   ],
+   [
+    2008,
+    "Neuroimage"
+   ],
+   [
+    2008,
+    "Philos Trans R Soc Lond B Biol Sci"
+   ],
+   [
+    2009,
+    "Cereb Cortex"
+   ],
+   [
+    2008,
+    "Am J Psychiatry"
+   ],
+   [
+    2008,
+    "J Neurosci"
+   ],
+   [
+    2008,
+    "Trends Neurosci"
+   ],
+   [
+    2008,
+    "Dev Psychopathol"
+   ],
+   [
+    2008,
+    "Neurocase"
+   ],
+   [
+    2007,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2007,
+    "Nat Rev Neurosci"
+   ]
+  ]
+ },
+ "10.1016/j.neuroimage.2005.11.003": {
+  "pmid": "16368249",
+  "pmcid": null,
+  "cited_by": 314,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2026,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2026,
+    "iScience"
+   ],
+   [
+    2026,
+    "Front Neuroanat"
+   ],
+   [
+    2026,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2025,
+    null
+   ],
+   [
+    2024,
+    "Psychedelic Med (New Rochelle)"
+   ],
+   [
+    2024,
+    "Sci Rep"
+   ],
+   [
+    2024,
+    "Brain Stimul"
+   ],
+   [
+    2024,
+    "Biol Psychiatry Glob Open Sci"
+   ],
+   [
+    2024,
+    "Eur J Neurosci"
+   ],
+   [
+    2024,
+    "Brain Sci"
+   ],
+   [
+    2024,
+    "Sci Rep"
+   ],
+   [
+    2024,
+    null
+   ],
+   [
+    2024,
+    "Eur J Neurosci"
+   ],
+   [
+    2024,
+    "J Am Acad Child Adolesc Psychiatry"
+   ],
+   [
+    2023,
+    null
+   ],
+   [
+    2024,
+    "J Ethnopharmacol"
+   ],
+   [
+    2023,
+    "Biol Sex Differ"
+   ],
+   [
+    2025,
+    "Perspect Psychol Sci"
+   ],
+   [
+    2023,
+    "Vision Res"
+   ],
+   [
+    2023,
+    "Addict Behav"
+   ],
+   [
+    2023,
+    "Neuroscience"
+   ],
+   [
+    2022,
+    "Nat Commun"
+   ],
+   [
+    2023,
+    "Biol Psychiatry"
+   ],
+   [
+    2022,
+    null
+   ],
+   [
+    2022,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2022,
+    "Neuroimage"
+   ],
+   [
+    2022,
+    "Biol Psychol"
+   ],
+   [
+    2022,
+    "Front Psychol"
+   ],
+   [
+    2022,
+    "Front Hum Neurosci"
+   ],
+   [
+    2022,
+    "Nat Sci Sleep"
+   ],
+   [
+    2022,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2022,
+    "J Psychiatr Res"
+   ],
+   [
+    2022,
+    null
+   ],
+   [
+    2021,
+    "J Neurosci"
+   ],
+   [
+    2021,
+    null
+   ],
+   [
+    2021,
+    "Sci Rep"
+   ],
+   [
+    2021,
+    "Eur J Neurosci"
+   ],
+   [
+    2021,
+    null
+   ],
+   [
+    2021,
+    "Handb Clin Neurol"
+   ],
+   [
+    2021,
+    "Neuropsychologia"
+   ],
+   [
+    2020,
+    "Front Syst Neurosci"
+   ],
+   [
+    2020,
+    "Cortex"
+   ],
+   [
+    2020,
+    "Neuroimage Clin"
+   ],
+   [
+    2020,
+    "Cereb Cortex"
+   ],
+   [
+    2020,
+    "Sci Rep"
+   ],
+   [
+    2020,
+    "Brain Neurosci Adv"
+   ],
+   [
+    2020,
+    "Neuroimage Clin"
+   ],
+   [
+    2019,
+    "Eur J Neurosci"
+   ],
+   [
+    2019,
+    "Biol Psychol"
+   ],
+   [
+    2019,
+    "Cortex"
+   ],
+   [
+    2019,
+    "Front Hum Neurosci"
+   ],
+   [
+    2019,
+    "J Affect Disord"
+   ],
+   [
+    2019,
+    "Genes Brain Behav"
+   ],
+   [
+    2018,
+    "Dev Psychol"
+   ],
+   [
+    2018,
+    "J Neurosci Methods"
+   ],
+   [
+    2018,
+    "Biol Psychol"
+   ],
+   [
+    2018,
+    "Eur J Neurosci"
+   ],
+   [
+    2018,
+    "Neuroimage Clin"
+   ],
+   [
+    2018,
+    "Front Hum Neurosci"
+   ],
+   [
+    2018,
+    "Neuroimage"
+   ],
+   [
+    2018,
+    "Neuroimage"
+   ],
+   [
+    2018,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2018,
+    "Brain Behav"
+   ],
+   [
+    2020,
+    "Neuropsychologia"
+   ],
+   [
+    2018,
+    "J Psychopharmacol"
+   ],
+   [
+    2018,
+    "J Cogn Neurosci"
+   ],
+   [
+    2018,
+    "Sci Rep"
+   ],
+   [
+    2018,
+    "J Affect Disord"
+   ],
+   [
+    2018,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2018,
+    "Psychophysiology"
+   ],
+   [
+    2017,
+    "J Neurosci"
+   ],
+   [
+    2017,
+    "PLoS One"
+   ],
+   [
+    2017,
+    "Early Child Res Q"
+   ],
+   [
+    2017,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Biol Psychol"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2017,
+    "Int Rev Psychiatry"
+   ],
+   [
+    2017,
+    "Nat Commun"
+   ],
+   [
+    2017,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2018,
+    "Neuroimage"
+   ],
+   [
+    2017,
+    "Int J Psychophysiol"
+   ],
+   [
+    2016,
+    "Front Hum Neurosci"
+   ],
+   [
+    2017,
+    "J Neuroimaging"
+   ],
+   [
+    2016,
+    "Front Neurosci"
+   ],
+   [
+    2016,
+    "Neuroimage"
+   ],
+   [
+    2016,
+    "Front Hum Neurosci"
+   ],
+   [
+    2016,
+    "J Neurosci"
+   ],
+   [
+    2016,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2016,
+    "Hum Brain Mapp"
+   ],
+   [
+    2016,
+    "Neuroimage"
+   ],
+   [
+    2016,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2015,
+    "Transl Psychiatry"
+   ],
+   [
+    2016,
+    "Clin Psychol Sci"
+   ],
+   [
+    2016,
+    "Int J Psychophysiol"
+   ],
+   [
+    2016,
+    "Am J Med Genet B Neuropsychiatr Genet"
+   ],
+   [
+    2016,
+    "Soc Neurosci"
+   ],
+   [
+    2016,
+    "Hum Brain Mapp"
+   ],
+   [
+    2015,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2015,
+    "J Am Acad Child Adolesc Psychiatry"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2016,
+    "Soc Neurosci"
+   ],
+   [
+    2015,
+    "Cortex"
+   ],
+   [
+    2015,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2015,
+    "Front Behav Neurosci"
+   ],
+   [
+    2015,
+    "J Cogn Neurosci"
+   ],
+   [
+    2015,
+    "Trends Neurosci"
+   ],
+   [
+    2015,
+    "Biol Psychol"
+   ],
+   [
+    2015,
+    "Neuropsychologia"
+   ],
+   [
+    2015,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2015,
+    "Behav Brain Res"
+   ],
+   [
+    2014,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2015,
+    "Clin Neurophysiol"
+   ],
+   [
+    2014,
+    "Front Hum Neurosci"
+   ],
+   [
+    2014,
+    "Neuropsychologia"
+   ],
+   [
+    2016,
+    "Cereb Cortex"
+   ],
+   [
+    2014,
+    "BMC Neurosci"
+   ],
+   [
+    2014,
+    "Cogn Neuropsychiatry"
+   ],
+   [
+    2014,
+    "Neuropsychologia"
+   ],
+   [
+    2014,
+    "J Affect Disord"
+   ],
+   [
+    2015,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2014,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2014,
+    "Behav Brain Res"
+   ],
+   [
+    2014,
+    "Gynecol Endocrinol"
+   ],
+   [
+    2014,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2015,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2014,
+    "Handb Clin Neurol"
+   ],
+   [
+    2013,
+    "Front Syst Neurosci"
+   ],
+   [
+    2014,
+    "Neuroimage"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "J Neurosci"
+   ],
+   [
+    2013,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2013,
+    "Front Psychol"
+   ],
+   [
+    2014,
+    "Int J Psychophysiol"
+   ],
+   [
+    2013,
+    "Neurosci Lett"
+   ],
+   [
+    2013,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2013,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2013,
+    "Front Hum Neurosci"
+   ],
+   [
+    2013,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "Neuropsychologia"
+   ],
+   [
+    2013,
+    "Soc Neurosci"
+   ],
+   [
+    2013,
+    "Curr Biol"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "Biol Psychiatry"
+   ],
+   [
+    2012,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2013,
+    "J Cogn Neurosci"
+   ],
+   [
+    2012,
+    "J UOEH"
+   ],
+   [
+    2012,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2012,
+    "Front Integr Neurosci"
+   ],
+   [
+    2012,
+    "Neuropsychol Rev"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2012,
+    "Neuropsychologia"
+   ],
+   [
+    2012,
+    "Front Psychol"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2012,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2013,
+    "Psychol Med"
+   ],
+   [
+    2012,
+    "BMC Neurosci"
+   ],
+   [
+    2012,
+    "Transl Psychiatry"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2012,
+    "Front Psychol"
+   ],
+   [
+    2012,
+    "Schizophr Res"
+   ],
+   [
+    2013,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Cortex"
+   ],
+   [
+    2013,
+    "Hum Brain Mapp"
+   ],
+   [
+    2011,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2012,
+    "Int J Neuropsychopharmacol"
+   ],
+   [
+    2011,
+    "Curr Biol"
+   ],
+   [
+    2012,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2012,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2012,
+    "Motiv Emot"
+   ],
+   [
+    2011,
+    "Br J Psychol"
+   ],
+   [
+    2011,
+    "Soc Neurosci"
+   ],
+   [
+    2012,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Brain Cogn"
+   ],
+   [
+    2011,
+    "Behav Brain Res"
+   ],
+   [
+    2011,
+    "Neuropsychologia"
+   ],
+   [
+    2011,
+    "Neuron"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Psychol Med"
+   ],
+   [
+    2011,
+    "Psychophysiology"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Brain Res"
+   ],
+   [
+    2011,
+    "Eur Neuropsychopharmacol"
+   ],
+   [
+    2011,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2010,
+    "Behav Brain Sci"
+   ],
+   [
+    2010,
+    "J Cogn Neurosci"
+   ],
+   [
+    2012,
+    "J Psychopharmacol"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2010,
+    "Psychiatry Res"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Neuropsychologia"
+   ],
+   [
+    2010,
+    "World J Biol Psychiatry"
+   ],
+   [
+    2010,
+    "Brain Res"
+   ],
+   [
+    2010,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2011,
+    "J Psychiatr Res"
+   ],
+   [
+    2010,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2011,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2010,
+    "Psychiatry Res"
+   ],
+   [
+    2010,
+    "Depress Anxiety"
+   ],
+   [
+    2010,
+    "Depress Anxiety"
+   ],
+   [
+    2010,
+    "Neuroimage"
+   ],
+   [
+    2010,
+    "Psychiatry Res"
+   ],
+   [
+    2011,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2010,
+    "J Exp Psychol Hum Percept Perform"
+   ],
+   [
+    2010,
+    "Hum Brain Mapp"
+   ],
+   [
+    2010,
+    "PLoS One"
+   ],
+   [
+    2010,
+    "Neuropsychologia"
+   ],
+   [
+    2010,
+    "Soc Neurosci"
+   ],
+   [
+    2010,
+    "Ann N Y Acad Sci"
+   ],
+   [
+    2010,
+    "Cogn Neurosci"
+   ],
+   [
+    2010,
+    "Psychol Med"
+   ],
+   [
+    2010,
+    "Neuroimage"
+   ],
+   [
+    2010,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2010,
+    "Am J Psychol"
+   ],
+   [
+    2010,
+    "Soc Neurosci"
+   ],
+   [
+    2010,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2010,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2010,
+    "Neuroimage"
+   ],
+   [
+    2010,
+    "Brain Res"
+   ],
+   [
+    2010,
+    "Am J Psychiatry"
+   ],
+   [
+    2009,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2009,
+    "Hum Brain Mapp"
+   ],
+   [
+    2010,
+    "Brain"
+   ],
+   [
+    2009,
+    "Hum Brain Mapp"
+   ],
+   [
+    2009,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2009,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2009,
+    "Brain Res"
+   ],
+   [
+    2009,
+    "Alcohol Clin Exp Res"
+   ],
+   [
+    2009,
+    "Brain Cogn"
+   ],
+   [
+    2009,
+    "BMC Neurosci"
+   ],
+   [
+    2009,
+    "Bipolar Disord"
+   ],
+   [
+    2009,
+    "Hum Brain Mapp"
+   ],
+   [
+    2009,
+    "J Cogn Neurosci"
+   ],
+   [
+    2009,
+    "Biol Psychiatry"
+   ],
+   [
+    2009,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2010,
+    "Cereb Cortex"
+   ],
+   [
+    2009,
+    "Soc Neurosci"
+   ],
+   [
+    2010,
+    "Eur Arch Psychiatry Clin Neurosci"
+   ],
+   [
+    2009,
+    "Neuroimage"
+   ],
+   [
+    2009,
+    "Behav Brain Res"
+   ],
+   [
+    2009,
+    "J Neurosci Methods"
+   ],
+   [
+    2009,
+    "Am J Psychiatry"
+   ],
+   [
+    2009,
+    "Am J Psychiatry"
+   ],
+   [
+    2009,
+    "Brain Res"
+   ],
+   [
+    2009,
+    "Perception"
+   ],
+   [
+    2009,
+    "Soc Neurosci"
+   ],
+   [
+    2009,
+    "Soc Neurosci"
+   ],
+   [
+    2009,
+    "Neurosci Lett"
+   ],
+   [
+    2008,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2009,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2008,
+    "J Neurosci"
+   ],
+   [
+    2009,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2008,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2008,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2008,
+    "Science"
+   ],
+   [
+    2008,
+    "Psychiatr Clin North Am"
+   ],
+   [
+    2008,
+    "Neuroscience"
+   ],
+   [
+    2008,
+    "PLoS One"
+   ],
+   [
+    2008,
+    "Neuroimage"
+   ],
+   [
+    2008,
+    "Philos Trans R Soc Lond B Biol Sci"
+   ],
+   [
+    2008,
+    "Brain Res Rev"
+   ],
+   [
+    2010,
+    "Neurobiol Aging"
+   ],
+   [
+    2008,
+    "Pediatrics"
+   ],
+   [
+    2008,
+    "Soc Personal Psychol Compass"
+   ],
+   [
+    2008,
+    "Dev Neurobiol"
+   ],
+   [
+    2008,
+    "Neuroimage"
+   ],
+   [
+    2008,
+    "Curr Opin Neurobiol"
+   ],
+   [
+    2008,
+    "J Neurosci"
+   ],
+   [
+    2008,
+    "Psychol Sci"
+   ],
+   [
+    2008,
+    "Braz J Med Biol Res"
+   ],
+   [
+    2008,
+    "J Neurosci"
+   ],
+   [
+    2008,
+    "Neuroimage"
+   ],
+   [
+    2008,
+    "Neuropsychologia"
+   ],
+   [
+    2008,
+    "Neuroimage"
+   ],
+   [
+    2008,
+    "Soc Cogn"
+   ],
+   [
+    2008,
+    "Soc Neurosci"
+   ],
+   [
+    2008,
+    "Soc Neurosci"
+   ],
+   [
+    2008,
+    "Neurocase"
+   ],
+   [
+    2008,
+    "Q J Exp Psychol (Hove)"
+   ],
+   [
+    2008,
+    "Brain Res"
+   ],
+   [
+    2008,
+    "Neuropsychologia"
+   ],
+   [
+    2007,
+    "Neuropsychobiology"
+   ],
+   [
+    2007,
+    "J Neurosci"
+   ],
+   [
+    2008,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2007,
+    "Dev Sci"
+   ],
+   [
+    2007,
+    "Neuroreport"
+   ],
+   [
+    2007,
+    "CNS Spectr"
+   ],
+   [
+    2007,
+    "Brain Res Bull"
+   ],
+   [
+    2007,
+    "Biol Psychiatry"
+   ],
+   [
+    2007,
+    "Neuroreport"
+   ],
+   [
+    2007,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2007,
+    "Neuroimage"
+   ],
+   [
+    2008,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2007,
+    "Emotion"
+   ],
+   [
+    2007,
+    "Curr Biol"
+   ],
+   [
+    2007,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "J Neurosci"
+   ],
+   [
+    2007,
+    "Biol Psychiatry"
+   ],
+   [
+    2007,
+    "Soc Neurosci"
+   ],
+   [
+    2007,
+    "Soc Neurosci"
+   ],
+   [
+    2007,
+    "Neuropsychologia"
+   ],
+   [
+    2007,
+    "Biol Psychiatry"
+   ],
+   [
+    2007,
+    "Psychiatry Res"
+   ],
+   [
+    2007,
+    "J Neurosci Methods"
+   ],
+   [
+    2007,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "Psychiatry Res"
+   ],
+   [
+    2007,
+    "J Neurophysiol"
+   ],
+   [
+    2007,
+    "Neuropsychologia"
+   ],
+   [
+    2006,
+    "Curr Biol"
+   ],
+   [
+    2006,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2006,
+    "Neuron"
+   ]
+  ]
+ },
+ "10.1016/s1053-8119(03)00004-1": {
+  "pmid": "12667853",
+  "pmcid": null,
+  "cited_by": 179,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2025,
+    "J Neuroimaging"
+   ],
+   [
+    2024,
+    "Philos Trans R Soc Lond B Biol Sci"
+   ],
+   [
+    2024,
+    "Neurosci Insights"
+   ],
+   [
+    2024,
+    "Brain Imaging Behav"
+   ],
+   [
+    2024,
+    "J Affect Disord"
+   ],
+   [
+    2022,
+    "Brain Sci"
+   ],
+   [
+    2022,
+    "Neuroimage"
+   ],
+   [
+    2022,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2022,
+    "Annu Rev Clin Psychol"
+   ],
+   [
+    2021,
+    "Neuroimage"
+   ],
+   [
+    2021,
+    "Front Hum Neurosci"
+   ],
+   [
+    2021,
+    "Neural Plast"
+   ],
+   [
+    2021,
+    "Hum Brain Mapp"
+   ],
+   [
+    2020,
+    "Neuroimage"
+   ],
+   [
+    2020,
+    "Hum Brain Mapp"
+   ],
+   [
+    2019,
+    "Front Hum Neurosci"
+   ],
+   [
+    2019,
+    "Neuroimage"
+   ],
+   [
+    2019,
+    "Front Hum Neurosci"
+   ],
+   [
+    2019,
+    "Neuroimage"
+   ],
+   [
+    2019,
+    "Front Hum Neurosci"
+   ],
+   [
+    2019,
+    "Neuroscience"
+   ],
+   [
+    2018,
+    "Front Neurorobot"
+   ],
+   [
+    2018,
+    "Front Hum Neurosci"
+   ],
+   [
+    2018,
+    "IEEE Trans Neural Syst Rehabil Eng"
+   ],
+   [
+    2018,
+    "Psychiatry Clin Neurosci"
+   ],
+   [
+    2018,
+    "Front Hum Neurosci"
+   ],
+   [
+    2019,
+    "Clin Auton Res"
+   ],
+   [
+    2018,
+    "Appl Psychophysiol Biofeedback"
+   ],
+   [
+    2018,
+    "Neuroimage"
+   ],
+   [
+    2017,
+    "Front Psychol"
+   ],
+   [
+    2016,
+    "Front Aging Neurosci"
+   ],
+   [
+    2016,
+    "Sci Rep"
+   ],
+   [
+    2016,
+    "Front Hum Neurosci"
+   ],
+   [
+    2016,
+    "Brain Imaging Behav"
+   ],
+   [
+    2016,
+    "Neuroimage"
+   ],
+   [
+    2016,
+    "J Magn Reson Imaging"
+   ],
+   [
+    2015,
+    "Front Behav Neurosci"
+   ],
+   [
+    2016,
+    "Cortex"
+   ],
+   [
+    2015,
+    "Front Hum Neurosci"
+   ],
+   [
+    2016,
+    "Neuroimage"
+   ],
+   [
+    2015,
+    "J Neural Eng"
+   ],
+   [
+    2016,
+    "Neuroimage"
+   ],
+   [
+    2015,
+    "PLoS One"
+   ],
+   [
+    2015,
+    "Front Hum Neurosci"
+   ],
+   [
+    2015,
+    "PLoS One"
+   ],
+   [
+    2015,
+    "PLoS One"
+   ],
+   [
+    2015,
+    "PLoS One"
+   ],
+   [
+    2015,
+    "J Cogn Neurosci"
+   ],
+   [
+    2014,
+    "Front Hum Neurosci"
+   ],
+   [
+    2014,
+    "Front Behav Neurosci"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "Brain Connect"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "Hum Brain Mapp"
+   ],
+   [
+    2014,
+    "Neuroimage"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "Brain Topogr"
+   ],
+   [
+    2013,
+    "Front Hum Neurosci"
+   ],
+   [
+    2013,
+    "Malays J Med Sci"
+   ],
+   [
+    2013,
+    "Malays J Med Sci"
+   ],
+   [
+    2013,
+    "Neuroimage"
+   ],
+   [
+    2013,
+    "Neuroimage"
+   ],
+   [
+    2013,
+    "J Neurosci Methods"
+   ],
+   [
+    2013,
+    "Neuroimage"
+   ],
+   [
+    2013,
+    "Trends Cogn Sci"
+   ],
+   [
+    2014,
+    "Biol Psychol"
+   ],
+   [
+    2014,
+    "J Neuroimaging"
+   ],
+   [
+    2013,
+    "Neuroimage"
+   ],
+   [
+    2013,
+    "Front Psychiatry"
+   ],
+   [
+    2013,
+    "Front Hum Neurosci"
+   ],
+   [
+    2013,
+    "Neuroimage"
+   ],
+   [
+    2012,
+    "J Neurosci"
+   ],
+   [
+    2012,
+    "Front Hum Neurosci"
+   ],
+   [
+    2012,
+    "J Neural Eng"
+   ],
+   [
+    2012,
+    "Neurosci Lett"
+   ],
+   [
+    2012,
+    "Neuroimage"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "IEEE Trans Neural Syst Rehabil Eng"
+   ],
+   [
+    2012,
+    "Neurosci Res"
+   ],
+   [
+    2012,
+    "Neurophysiol Clin"
+   ],
+   [
+    2013,
+    "Hum Brain Mapp"
+   ],
+   [
+    2012,
+    "Neuroimage"
+   ],
+   [
+    2012,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2011,
+    "J Nerv Ment Dis"
+   ],
+   [
+    2011,
+    "PLoS One"
+   ],
+   [
+    2012,
+    "Cogn Emot"
+   ],
+   [
+    2012,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Psychiatry Res"
+   ],
+   [
+    2011,
+    "Biol Psychiatry"
+   ],
+   [
+    2012,
+    "Neuroscientist"
+   ],
+   [
+    2011,
+    "IEEE Trans Med Imaging"
+   ],
+   [
+    2011,
+    "Ann Behav Med"
+   ],
+   [
+    2011,
+    "Magn Reson Med"
+   ],
+   [
+    2011,
+    "Neurorehabil Neural Repair"
+   ],
+   [
+    2011,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2011,
+    "Appetite"
+   ],
+   [
+    2011,
+    "J Psychiatr Res"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Brain Connect"
+   ],
+   [
+    2011,
+    "Annu Int Conf IEEE Eng Med Biol Soc"
+   ],
+   [
+    2011,
+    "Hum Brain Mapp"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Magn Reson Med"
+   ],
+   [
+    2012,
+    "J Neuroimaging"
+   ],
+   [
+    2010,
+    "Eur Arch Psychiatry Clin Neurosci"
+   ],
+   [
+    2011,
+    "Brain Res Rev"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2010,
+    "Biol Psychiatry"
+   ],
+   [
+    2010,
+    "Braz J Psychiatry"
+   ],
+   [
+    2011,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2010,
+    "Annu Int Conf IEEE Eng Med Biol Soc"
+   ],
+   [
+    2010,
+    "Nervenarzt"
+   ],
+   [
+    2010,
+    "Neuroimage"
+   ],
+   [
+    2009,
+    "Eur Arch Psychiatry Clin Neurosci"
+   ],
+   [
+    2010,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2010,
+    "Brain"
+   ],
+   [
+    2010,
+    "Neuroimage"
+   ],
+   [
+    2009,
+    "Neural Netw"
+   ],
+   [
+    2009,
+    "Int J Law Psychiatry"
+   ],
+   [
+    2009,
+    "Perspect Psychol Sci"
+   ],
+   [
+    2009,
+    "Hum Brain Mapp"
+   ],
+   [
+    2009,
+    "Neuroscience"
+   ],
+   [
+    2009,
+    "Annu Int Conf IEEE Eng Med Biol Soc"
+   ],
+   [
+    2009,
+    "Neurosci Lett"
+   ],
+   [
+    2008,
+    "Nat Rev Neurosci"
+   ],
+   [
+    2008,
+    "J Neurosci Methods"
+   ],
+   [
+    2008,
+    "Int J Imaging Syst Technol"
+   ],
+   [
+    2008,
+    "Psychiatry Res"
+   ],
+   [
+    2008,
+    "Top Magn Reson Imaging"
+   ],
+   [
+    2008,
+    "Biol Psychiatry"
+   ],
+   [
+    2008,
+    "Hum Brain Mapp"
+   ],
+   [
+    2008,
+    "Dev Sci"
+   ],
+   [
+    2007,
+    "Neuroreport"
+   ],
+   [
+    2007,
+    "Trends Cogn Sci"
+   ],
+   [
+    2007,
+    "Hum Brain Mapp"
+   ],
+   [
+    2007,
+    "Hum Brain Mapp"
+   ],
+   [
+    2007,
+    "J Neurosci"
+   ],
+   [
+    2007,
+    "Hum Brain Mapp"
+   ],
+   [
+    2007,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "Magn Reson Imaging"
+   ],
+   [
+    2007,
+    "CNS Spectr"
+   ],
+   [
+    2007,
+    "Int J Neurosci"
+   ],
+   [
+    2007,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "Comput Intell Neurosci"
+   ],
+   [
+    2006,
+    "J Magn Reson Imaging"
+   ],
+   [
+    2006,
+    "Magn Reson Med Sci"
+   ],
+   [
+    2006,
+    "Neuroreport"
+   ],
+   [
+    2006,
+    "J Neurosci Methods"
+   ],
+   [
+    2006,
+    "J Psychiatr Res"
+   ],
+   [
+    2006,
+    "Biol Psychiatry"
+   ],
+   [
+    2006,
+    "Harv Rev Psychiatry"
+   ],
+   [
+    2006,
+    "Neuroimage"
+   ],
+   [
+    2006,
+    "Neuroimage"
+   ],
+   [
+    2005,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2005,
+    "Neuroimage"
+   ],
+   [
+    2005,
+    "Neural Netw"
+   ],
+   [
+    2005,
+    "Emotion"
+   ],
+   [
+    2005,
+    "Acad Radiol"
+   ],
+   [
+    2005,
+    "Prog Brain Res"
+   ],
+   [
+    2005,
+    "Neuropsychologia"
+   ],
+   [
+    2005,
+    "Neuroimage"
+   ],
+   [
+    2004,
+    "Neurosci Lett"
+   ],
+   [
+    2004,
+    "J Physiol Paris"
+   ],
+   [
+    2004,
+    "Neuroreport"
+   ],
+   [
+    2004,
+    "IEEE Trans Biomed Eng"
+   ],
+   [
+    2004,
+    "Brain Res Brain Res Rev"
+   ],
+   [
+    2004,
+    "Neuroimage"
+   ],
+   [
+    2004,
+    "Neuroreport"
+   ],
+   [
+    2004,
+    "Acta Psychiatr Scand Suppl"
+   ],
+   [
+    2004,
+    "Neuroimage"
+   ],
+   [
+    2003,
+    "Trends Cogn Sci"
+   ],
+   [
+    2003,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2003,
+    "Neuroimage"
+   ]
+  ]
+ },
+ "10.1038/npp.2014.53": {
+  "pmid": "24594871",
+  "pmcid": "PMC4104324",
+  "cited_by": 167,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Neuropharmacology"
+   ],
+   [
+    2026,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2026,
+    "Transl Psychiatry"
+   ],
+   [
+    2026,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2025,
+    "Front Endocrinol (Lausanne)"
+   ],
+   [
+    2025,
+    "Commun Biol"
+   ],
+   [
+    2025,
+    null
+   ],
+   [
+    2025,
+    "BMC Pharmacol Toxicol"
+   ],
+   [
+    2025,
+    "J Neurosci"
+   ],
+   [
+    2025,
+    null
+   ],
+   [
+    2025,
+    "Front Psychiatry"
+   ],
+   [
+    2025,
+    "Biol Psychol"
+   ],
+   [
+    2025,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2025,
+    "Front Neuroendocrinol"
+   ],
+   [
+    2024,
+    "Front Pharmacol"
+   ],
+   [
+    2024,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2024,
+    "Transl Psychiatry"
+   ],
+   [
+    2024,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2024,
+    "iScience"
+   ],
+   [
+    2024,
+    "Mol Psychiatry"
+   ],
+   [
+    2024,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2023,
+    "Horm Behav"
+   ],
+   [
+    2023,
+    "Front Oncol"
+   ],
+   [
+    2023,
+    "J Vet Med Sci"
+   ],
+   [
+    2023,
+    "Int J Mol Sci"
+   ],
+   [
+    2023,
+    "Neuroreport"
+   ],
+   [
+    2023,
+    null
+   ],
+   [
+    2023,
+    "J Psychopharmacol"
+   ],
+   [
+    2023,
+    "Contemp Clin Trials"
+   ],
+   [
+    2023,
+    "Biol Psychiatry"
+   ],
+   [
+    2023,
+    "Compr Psychoneuroendocrinol"
+   ],
+   [
+    2022,
+    "PLoS One"
+   ],
+   [
+    2022,
+    "Cells"
+   ],
+   [
+    2022,
+    "Int J Neuropsychopharmacol"
+   ],
+   [
+    2022,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2022,
+    "Front Psychiatry"
+   ],
+   [
+    2022,
+    "iScience"
+   ],
+   [
+    2022,
+    "Compr Psychoneuroendocrinol"
+   ],
+   [
+    2022,
+    "Neuroimage"
+   ],
+   [
+    2022,
+    "PLoS One"
+   ],
+   [
+    2022,
+    "Sleep"
+   ],
+   [
+    2022,
+    "Curr Med Chem"
+   ],
+   [
+    2021,
+    "PLoS One"
+   ],
+   [
+    2021,
+    null
+   ],
+   [
+    2021,
+    "Heliyon"
+   ],
+   [
+    2021,
+    "Int J Mol Sci"
+   ],
+   [
+    2021,
+    "Neuropharmacology"
+   ],
+   [
+    2021,
+    "World J Clin Cases"
+   ],
+   [
+    2022,
+    "Mol Psychiatry"
+   ],
+   [
+    2021,
+    "Int J Mol Sci"
+   ],
+   [
+    2021,
+    "Mol Psychiatry"
+   ],
+   [
+    2021,
+    "Neuroscience"
+   ],
+   [
+    2021,
+    "Handb Clin Neurol"
+   ],
+   [
+    2020,
+    "Neurosci Conscious"
+   ],
+   [
+    2021,
+    "Neuroimage"
+   ],
+   [
+    2020,
+    "Brain Imaging Behav"
+   ],
+   [
+    2020,
+    "Front Psychiatry"
+   ],
+   [
+    2020,
+    null
+   ],
+   [
+    2021,
+    "Nat Neurosci"
+   ],
+   [
+    2021,
+    "Cell Mol Life Sci"
+   ],
+   [
+    2020,
+    "J Neural Transm (Vienna)"
+   ],
+   [
+    2020,
+    null
+   ],
+   [
+    2020,
+    "Peptides"
+   ],
+   [
+    2020,
+    "Schizophr Bull"
+   ],
+   [
+    2020,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2020,
+    "Int J Neuropsychopharmacol"
+   ],
+   [
+    2020,
+    "Sci Rep"
+   ],
+   [
+    2020,
+    "Dokl Biol Sci"
+   ],
+   [
+    2020,
+    "Adv Exp Med Biol"
+   ],
+   [
+    2019,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2020,
+    "Biol Psychiatry"
+   ],
+   [
+    2019,
+    "Pharmacol Ther"
+   ],
+   [
+    2019,
+    "Schizophr Res"
+   ],
+   [
+    2019,
+    "Neuroscience"
+   ],
+   [
+    2019,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2019,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2019,
+    "Eur J Psychotraumatol"
+   ],
+   [
+    2019,
+    "Contemp Clin Trials"
+   ],
+   [
+    2019,
+    "Neuroscience"
+   ],
+   [
+    2019,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2019,
+    "Clin Psychopharmacol Neurosci"
+   ],
+   [
+    2019,
+    "Psychother Psychosom"
+   ],
+   [
+    2019,
+    "Eur Neuropsychopharmacol"
+   ],
+   [
+    2019,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2018,
+    null
+   ],
+   [
+    2018,
+    "Psychiatry Investig"
+   ],
+   [
+    2018,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2018,
+    "Am J Primatol"
+   ],
+   [
+    2018,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2018,
+    "Exp Clin Psychopharmacol"
+   ],
+   [
+    2018,
+    "Physiol Rev"
+   ],
+   [
+    2018,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2018,
+    null
+   ],
+   [
+    2018,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2018,
+    "Neuron"
+   ],
+   [
+    2018,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2018,
+    "Clin Imaging"
+   ],
+   [
+    2018,
+    "Am J Primatol"
+   ],
+   [
+    2018,
+    "Neuroscience"
+   ],
+   [
+    2019,
+    "Int J Psychophysiol"
+   ],
+   [
+    2018,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2018,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2018,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2018,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2017,
+    "Trends Neurosci"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Cochrane Database Syst Rev"
+   ],
+   [
+    2018,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2018,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2018,
+    "Dev Psychopathol"
+   ],
+   [
+    2017,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2017,
+    "Brain Connect"
+   ],
+   [
+    2017,
+    "Clin Psychol Rev"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2017,
+    "Eur J Psychotraumatol"
+   ],
+   [
+    2017,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2017,
+    "J Affect Disord"
+   ],
+   [
+    2017,
+    "Front Neurosci"
+   ],
+   [
+    2017,
+    "J Psychiatr Res"
+   ],
+   [
+    2017,
+    "Hum Brain Mapp"
+   ],
+   [
+    2017,
+    "Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Cereb Cortex"
+   ],
+   [
+    2017,
+    "Neuroimage"
+   ],
+   [
+    2017,
+    "Biol Psychiatry"
+   ],
+   [
+    2016,
+    "Compr Physiol"
+   ],
+   [
+    2016,
+    "Syst Rev"
+   ],
+   [
+    2016,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2016,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2016,
+    "World J Biol Psychiatry"
+   ],
+   [
+    2016,
+    "BMC Psychiatry"
+   ],
+   [
+    2016,
+    "Wiley Interdiscip Rev Cogn Sci"
+   ],
+   [
+    2016,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2016,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2016,
+    "Eur J Neurosci"
+   ],
+   [
+    2016,
+    "Biomed Res Int"
+   ],
+   [
+    2016,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2016,
+    "Am J Psychiatry"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2015,
+    "Brain Imaging Behav"
+   ],
+   [
+    2016,
+    "Trends Cogn Sci"
+   ],
+   [
+    2017,
+    "Biol Rev Camb Philos Soc"
+   ],
+   [
+    2016,
+    "World J Biol Psychiatry"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2016,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2016,
+    "Biol Psychiatry"
+   ],
+   [
+    2015,
+    "Am J Psychiatry"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2015,
+    "Front Behav Neurosci"
+   ],
+   [
+    2015,
+    "Schizophr Res"
+   ],
+   [
+    2015,
+    "Neuroimage"
+   ],
+   [
+    2016,
+    "Biol Psychiatry"
+   ],
+   [
+    2015,
+    "Clin Exp Pharmacol Physiol"
+   ],
+   [
+    2015,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2015,
+    "Front Syst Neurosci"
+   ],
+   [
+    2015,
+    "Eur Psychiatry"
+   ],
+   [
+    2015,
+    "Soc Neurosci"
+   ],
+   [
+    2015,
+    "Ther Clin Risk Manag"
+   ],
+   [
+    2015,
+    "Handb Exp Pharmacol"
+   ],
+   [
+    2014,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2014,
+    "Int J Neuropsychopharmacol"
+   ],
+   [
+    2014,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2015,
+    "Neuropsychopharmacology"
+   ]
+  ]
+ },
+ "10.1002/hbm.23129": {
+  "pmid": "26931629",
+  "pmcid": "PMC4837047",
+  "cited_by": 109,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2027,
+    "J Affect Disord"
+   ],
+   [
+    2026,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2026,
+    "J Child Adolesc Psychopharmacol"
+   ],
+   [
+    2026,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2026,
+    "J Med Internet Res"
+   ],
+   [
+    2026,
+    "Alcohol Clin Exp Res (Hoboken)"
+   ],
+   [
+    2026,
+    "Eur Child Adolesc Psychiatry"
+   ],
+   [
+    2025,
+    "Brain Behav"
+   ],
+   [
+    2025,
+    "Commun Biol"
+   ],
+   [
+    2026,
+    "J Child Psychol Psychiatry"
+   ],
+   [
+    2025,
+    "Commun Biol"
+   ],
+   [
+    2026,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2025,
+    "Psychol Med"
+   ],
+   [
+    2024,
+    null
+   ],
+   [
+    2024,
+    "Front Psychol"
+   ],
+   [
+    2024,
+    "Neuropsychologia"
+   ],
+   [
+    2024,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2024,
+    "Front Neurol"
+   ],
+   [
+    2024,
+    "J Atten Disord"
+   ],
+   [
+    2024,
+    "Neuroimage"
+   ],
+   [
+    2023,
+    "Behav Brain Funct"
+   ],
+   [
+    2023,
+    "Neuronal Signal"
+   ],
+   [
+    2023,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2023,
+    "J Affect Disord Rep"
+   ],
+   [
+    2023,
+    "Nat Neurosci"
+   ],
+   [
+    2023,
+    "Dev Psychobiol"
+   ],
+   [
+    2023,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2023,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2023,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2022,
+    "Sci Rep"
+   ],
+   [
+    2023,
+    "Int J Psychophysiol"
+   ],
+   [
+    2023,
+    "Biol Psychiatry"
+   ],
+   [
+    2023,
+    "J Child Psychol Psychiatry"
+   ],
+   [
+    2022,
+    "Dev Psychobiol"
+   ],
+   [
+    2023,
+    "Biol Psychiatry Glob Open Sci"
+   ],
+   [
+    2022,
+    "J Cogn Neurosci"
+   ],
+   [
+    2022,
+    "Hum Brain Mapp"
+   ],
+   [
+    2022,
+    "Dev Sci"
+   ],
+   [
+    2022,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2021,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2021,
+    "Transl Psychiatry"
+   ],
+   [
+    2021,
+    null
+   ],
+   [
+    2021,
+    "Front Psychiatry"
+   ],
+   [
+    2022,
+    "Bipolar Disord"
+   ],
+   [
+    2021,
+    "Dev Psychobiol"
+   ],
+   [
+    2021,
+    "J Affect Disord"
+   ],
+   [
+    2021,
+    "Neuropsychologia"
+   ],
+   [
+    2021,
+    "Front Psychiatry"
+   ],
+   [
+    2021,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2021,
+    "Brain Sci"
+   ],
+   [
+    2021,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2021,
+    "Proc Biol Sci"
+   ],
+   [
+    2021,
+    "BMC Bioinformatics"
+   ],
+   [
+    2022,
+    "Dev Psychopathol"
+   ],
+   [
+    2021,
+    "Am J Psychiatry"
+   ],
+   [
+    2020,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2020,
+    "Neuroimage Clin"
+   ],
+   [
+    2021,
+    "Biol Psychiatry"
+   ],
+   [
+    2020,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2020,
+    "Psychol Bull"
+   ],
+   [
+    2020,
+    "Dev Med Child Neurol"
+   ],
+   [
+    2020,
+    "Neuroimage"
+   ],
+   [
+    2020,
+    "Dev Psychopathol"
+   ],
+   [
+    2021,
+    "Dev Psychobiol"
+   ],
+   [
+    2021,
+    "J Am Acad Child Adolesc Psychiatry"
+   ],
+   [
+    2020,
+    "J Psychiatr Brain Sci"
+   ],
+   [
+    2020,
+    "J Comp Neurol"
+   ],
+   [
+    2020,
+    "Handb Clin Neurol"
+   ],
+   [
+    2020,
+    "Drug Alcohol Depend"
+   ],
+   [
+    2019,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2019,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2019,
+    "Psychophysiology"
+   ],
+   [
+    2019,
+    "J Neurosci"
+   ],
+   [
+    2020,
+    "Biol Psychiatry"
+   ],
+   [
+    2019,
+    "J Sport Exerc Psychol"
+   ],
+   [
+    2019,
+    "Sci Rep"
+   ],
+   [
+    2019,
+    null
+   ],
+   [
+    2019,
+    "Cortex"
+   ],
+   [
+    2019,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2019,
+    "Sci Rep"
+   ],
+   [
+    2019,
+    "Brain Sci"
+   ],
+   [
+    2020,
+    "Psychol Med"
+   ],
+   [
+    2019,
+    "Chronic Stress (Thousand Oaks)"
+   ],
+   [
+    2019,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2019,
+    "Eur Child Adolesc Psychiatry"
+   ],
+   [
+    2018,
+    "Sci Rep"
+   ],
+   [
+    2018,
+    null
+   ],
+   [
+    2020,
+    "Child Dev"
+   ],
+   [
+    2018,
+    "J Mol Neurosci"
+   ],
+   [
+    2018,
+    "Front Aging Neurosci"
+   ],
+   [
+    2018,
+    null
+   ],
+   [
+    2018,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2019,
+    "Soc Neurosci"
+   ],
+   [
+    2018,
+    "Neuron"
+   ],
+   [
+    2020,
+    "Neuropsychologia"
+   ],
+   [
+    2018,
+    "Biol Psychol"
+   ],
+   [
+    2018,
+    "Clin Psychol Rev"
+   ],
+   [
+    2018,
+    "Hum Brain Mapp"
+   ],
+   [
+    2017,
+    "Neuroimage"
+   ],
+   [
+    2017,
+    "Sci Rep"
+   ],
+   [
+    2017,
+    "Transl Psychiatry"
+   ],
+   [
+    2018,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2017,
+    "Cerebrum"
+   ],
+   [
+    2017,
+    "Curr Opin Psychol"
+   ],
+   [
+    2017,
+    "Trends Neurosci"
+   ],
+   [
+    2017,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2017,
+    "Neuroimage"
+   ],
+   [
+    2018,
+    "Dev Sci"
+   ],
+   [
+    2016,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2017,
+    "Brain Struct Funct"
+   ]
+  ]
+ },
+ "10.1038/npp.2014.168": {
+  "pmid": "24998619",
+  "pmcid": "PMC4443941",
+  "cited_by": 107,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    null
+   ],
+   [
+    2026,
+    "Neuropharmacology"
+   ],
+   [
+    2026,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2026,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2026,
+    "Eur J Appl Physiol"
+   ],
+   [
+    2026,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2025,
+    "BMC Pharmacol Toxicol"
+   ],
+   [
+    2025,
+    "Adv Sci (Weinh)"
+   ],
+   [
+    2025,
+    "Cureus"
+   ],
+   [
+    2025,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2025,
+    "Int J Mol Sci"
+   ],
+   [
+    2025,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2024,
+    "Psychol Med"
+   ],
+   [
+    2024,
+    "Neuropharmacology"
+   ],
+   [
+    2024,
+    null
+   ],
+   [
+    2024,
+    "Front Endocrinol (Lausanne)"
+   ],
+   [
+    2024,
+    null
+   ],
+   [
+    2024,
+    "Peptides"
+   ],
+   [
+    2024,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2023,
+    "Cell Biosci"
+   ],
+   [
+    2023,
+    "Front Oncol"
+   ],
+   [
+    2023,
+    "Neuroimage"
+   ],
+   [
+    2022,
+    "Front Endocrinol (Lausanne)"
+   ],
+   [
+    2023,
+    "J Psychiatr Res"
+   ],
+   [
+    2022,
+    "Cells"
+   ],
+   [
+    2022,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2022,
+    "Behav Brain Res"
+   ],
+   [
+    2022,
+    "Brain Struct Funct"
+   ],
+   [
+    2022,
+    "Curr Med Chem"
+   ],
+   [
+    2021,
+    "Biology (Basel)"
+   ],
+   [
+    2021,
+    "Int J Mol Sci"
+   ],
+   [
+    2021,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2021,
+    "Horm Behav"
+   ],
+   [
+    2021,
+    "Focus (Am Psychiatr Publ)"
+   ],
+   [
+    2021,
+    "J Anim Sci Technol"
+   ],
+   [
+    2021,
+    "Mol Psychiatry"
+   ],
+   [
+    2021,
+    "Handb Clin Neurol"
+   ],
+   [
+    2020,
+    "Front Psychiatry"
+   ],
+   [
+    2021,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2020,
+    "Biol Psychol"
+   ],
+   [
+    2021,
+    "Cell Mol Life Sci"
+   ],
+   [
+    2021,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2020,
+    "Peptides"
+   ],
+   [
+    2020,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2020,
+    "Adv Exp Med Biol"
+   ],
+   [
+    2020,
+    "Adv Exp Med Biol"
+   ],
+   [
+    2020,
+    "Biol Psychiatry"
+   ],
+   [
+    2020,
+    "Subst Use Misuse"
+   ],
+   [
+    2019,
+    "Schizophr Res"
+   ],
+   [
+    2019,
+    "Neuroscience"
+   ],
+   [
+    2019,
+    "Prog Brain Res"
+   ],
+   [
+    2020,
+    "World J Biol Psychiatry"
+   ],
+   [
+    2019,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2020,
+    "Eur Arch Psychiatry Clin Neurosci"
+   ],
+   [
+    2019,
+    "Clin Psychopharmacol Neurosci"
+   ],
+   [
+    2019,
+    "Psychother Psychosom"
+   ],
+   [
+    2019,
+    "Cell Tissue Res"
+   ],
+   [
+    2019,
+    "Psychol Med"
+   ],
+   [
+    2018,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2018,
+    "Am J Primatol"
+   ],
+   [
+    2018,
+    "Front Behav Neurosci"
+   ],
+   [
+    2018,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2019,
+    "Cell Tissue Res"
+   ],
+   [
+    2018,
+    "Physiol Rev"
+   ],
+   [
+    2018,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2018,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2019,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2018,
+    null
+   ],
+   [
+    2018,
+    "Eur Neuropsychopharmacol"
+   ],
+   [
+    2018,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2018,
+    "Am J Primatol"
+   ],
+   [
+    2018,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2018,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2018,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2018,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2018,
+    "Brain Res Bull"
+   ],
+   [
+    2018,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2017,
+    "Trends Neurosci"
+   ],
+   [
+    2017,
+    "Cochrane Database Syst Rev"
+   ],
+   [
+    2018,
+    "Psychophysiology"
+   ],
+   [
+    2017,
+    "Brain Connect"
+   ],
+   [
+    2017,
+    "Behav Pharmacol"
+   ],
+   [
+    2018,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2018,
+    "J Affect Disord"
+   ],
+   [
+    2017,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2018,
+    "Dev Psychopathol"
+   ],
+   [
+    2017,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2017,
+    "Clin Psychol Rev"
+   ],
+   [
+    2017,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2017,
+    "Depress Anxiety"
+   ],
+   [
+    2017,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Horm Behav"
+   ],
+   [
+    2016,
+    "Depress Anxiety"
+   ],
+   [
+    2016,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2016,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2016,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2016,
+    "World J Biol Psychiatry"
+   ],
+   [
+    2016,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2016,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2016,
+    "Horm Behav"
+   ],
+   [
+    2016,
+    "Trends Cogn Sci"
+   ],
+   [
+    2015,
+    "Am J Psychiatry"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2015,
+    "Schizophr Res"
+   ],
+   [
+    2016,
+    "Biol Psychiatry"
+   ],
+   [
+    2016,
+    "Biol Psychiatry"
+   ],
+   [
+    2015,
+    "Soc Neurosci"
+   ],
+   [
+    2015,
+    "Handb Exp Pharmacol"
+   ]
+  ]
+ },
+ "10.1016/j.pnpbp.2013.05.004": {
+  "pmid": "23665375",
+  "pmcid": "PMC3951971",
+  "cited_by": 101,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Transl Psychiatry"
+   ],
+   [
+    2026,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2026,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2025,
+    "Neuroimage"
+   ],
+   [
+    2025,
+    "JAMA Netw Open"
+   ],
+   [
+    2025,
+    "Sichuan Da Xue Xue Bao Yi Xue Ban"
+   ],
+   [
+    2025,
+    null
+   ],
+   [
+    2025,
+    "Int J Eat Disord"
+   ],
+   [
+    2025,
+    "Mol Psychiatry"
+   ],
+   [
+    2025,
+    "Cureus"
+   ],
+   [
+    2024,
+    null
+   ],
+   [
+    2024,
+    "Psychol Med"
+   ],
+   [
+    2024,
+    "Int J Eat Disord"
+   ],
+   [
+    2024,
+    "Psychoradiology"
+   ],
+   [
+    2024,
+    "J Mood Anxiety Disord"
+   ],
+   [
+    2023,
+    "Front Psychiatry"
+   ],
+   [
+    2023,
+    "Nat Commun"
+   ],
+   [
+    2023,
+    "Front Psychol"
+   ],
+   [
+    2023,
+    "J Parkinsons Dis"
+   ],
+   [
+    2022,
+    "Transl Psychiatry"
+   ],
+   [
+    2022,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2022,
+    "Psychophysiology"
+   ],
+   [
+    2022,
+    "Biomark Neuropsychiatry"
+   ],
+   [
+    2022,
+    "Cereb Cortex"
+   ],
+   [
+    2022,
+    "Clin Psychol Psychother"
+   ],
+   [
+    2021,
+    "Front Psychol"
+   ],
+   [
+    2021,
+    "J Med Internet Res"
+   ],
+   [
+    2021,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2021,
+    "J Anxiety Disord"
+   ],
+   [
+    2021,
+    "EBioMedicine"
+   ],
+   [
+    2021,
+    "Child Dev"
+   ],
+   [
+    2021,
+    null
+   ],
+   [
+    2021,
+    "Hum Brain Mapp"
+   ],
+   [
+    2021,
+    "J Affect Disord"
+   ],
+   [
+    2022,
+    "Psychol Med"
+   ],
+   [
+    2020,
+    null
+   ],
+   [
+    2020,
+    "Psychiatry Res"
+   ],
+   [
+    2020,
+    "Biomark Neuropsychiatry"
+   ],
+   [
+    2020,
+    "J Affect Disord"
+   ],
+   [
+    2021,
+    "Psychol Med"
+   ],
+   [
+    2020,
+    "Front Psychiatry"
+   ],
+   [
+    2020,
+    "J Affect Disord"
+   ],
+   [
+    2019,
+    "Brain Sci"
+   ],
+   [
+    2019,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2019,
+    "Clin Psychopharmacol Neurosci"
+   ],
+   [
+    2019,
+    "Headache"
+   ],
+   [
+    2018,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2018,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2019,
+    "J Affect Disord"
+   ],
+   [
+    2018,
+    "Hum Brain Mapp"
+   ],
+   [
+    2018,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2019,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2018,
+    "Brain Neurosci Adv"
+   ],
+   [
+    2018,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2018,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2018,
+    "Contemp Clin Trials"
+   ],
+   [
+    2018,
+    "Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Sci Rep"
+   ],
+   [
+    2017,
+    "Am J Psychiatry"
+   ],
+   [
+    2020,
+    "Neuropsychologia"
+   ],
+   [
+    2017,
+    "Neurosci Lett"
+   ],
+   [
+    2017,
+    "Psychiatry J"
+   ],
+   [
+    2017,
+    "Front Aging Neurosci"
+   ],
+   [
+    2017,
+    "Neuroimage Clin"
+   ],
+   [
+    2017,
+    "J Abnorm Child Psychol"
+   ],
+   [
+    2017,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2016,
+    "Harv Rev Psychiatry"
+   ],
+   [
+    2017,
+    "Biol Psychol"
+   ],
+   [
+    2017,
+    "J Affect Disord"
+   ],
+   [
+    2016,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2016,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2016,
+    "World J Biol Psychiatry"
+   ],
+   [
+    2016,
+    "BMC Psychiatry"
+   ],
+   [
+    2016,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2016,
+    "Transl Psychiatry"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2016,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2015,
+    "Transl Psychiatry"
+   ],
+   [
+    2015,
+    "Front Hum Neurosci"
+   ],
+   [
+    2015,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2015,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2016,
+    "Neuroscientist"
+   ],
+   [
+    2016,
+    "Hum Psychopharmacol"
+   ],
+   [
+    2015,
+    "Transl Psychiatry"
+   ],
+   [
+    2015,
+    "Ther Clin Risk Manag"
+   ],
+   [
+    2015,
+    "Psychiatry Res"
+   ],
+   [
+    2014,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2014,
+    "Depress Anxiety"
+   ],
+   [
+    2015,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2014,
+    "Behav Res Ther"
+   ],
+   [
+    2014,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2014,
+    "Behav Res Ther"
+   ],
+   [
+    2014,
+    "Focus (Am Psychiatr Publ)"
+   ],
+   [
+    2014,
+    "Front Behav Neurosci"
+   ],
+   [
+    2014,
+    "Psychol Med"
+   ],
+   [
+    2014,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2014,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2015,
+    "Psychother Res"
+   ],
+   [
+    2014,
+    "Biol Psychiatry"
+   ],
+   [
+    2013,
+    "Psychiatry Res"
+   ]
+  ]
+ },
+ "10.1016/j.acra.2004.11.023": {
+  "pmid": "15721593",
+  "pmcid": null,
+  "cited_by": 98,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2026,
+    "Ann N Y Acad Sci"
+   ],
+   [
+    2024,
+    "Sci Rep"
+   ],
+   [
+    2022,
+    "Front Hum Neurosci"
+   ],
+   [
+    2022,
+    "Hum Brain Mapp"
+   ],
+   [
+    2022,
+    "IEEE J Biomed Health Inform"
+   ],
+   [
+    2021,
+    "Neuroscience"
+   ],
+   [
+    2020,
+    "PLoS One"
+   ],
+   [
+    2019,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2019,
+    "Sci Rep"
+   ],
+   [
+    2019,
+    "Hum Brain Mapp"
+   ],
+   [
+    2017,
+    "Front Neurosci"
+   ],
+   [
+    2017,
+    "Exp Brain Res"
+   ],
+   [
+    2017,
+    "Transl Psychiatry"
+   ],
+   [
+    2018,
+    "Neurosci Res"
+   ],
+   [
+    2017,
+    "Hum Brain Mapp"
+   ],
+   [
+    2017,
+    "Rev Neurosci"
+   ],
+   [
+    2016,
+    "Sci Rep"
+   ],
+   [
+    2016,
+    "Curr Opin Behav Sci"
+   ],
+   [
+    2016,
+    "Ann N Y Acad Sci"
+   ],
+   [
+    2016,
+    "Brain Cogn"
+   ],
+   [
+    2016,
+    "Psychophysiology"
+   ],
+   [
+    2015,
+    "J Moral Educ"
+   ],
+   [
+    2015,
+    "J Forensic Leg Med"
+   ],
+   [
+    2016,
+    "Soc Neurosci"
+   ],
+   [
+    2015,
+    "Behav Brain Funct"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "Brain Cogn"
+   ],
+   [
+    2014,
+    "Neuropsychologia"
+   ],
+   [
+    2014,
+    "Neuroimage"
+   ],
+   [
+    2015,
+    "Cereb Cortex"
+   ],
+   [
+    2014,
+    "Neuroimage"
+   ],
+   [
+    2013,
+    "Int J Psychophysiol"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "J Pain"
+   ],
+   [
+    2012,
+    "Front Hum Neurosci"
+   ],
+   [
+    2013,
+    "Neuropsychologia"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2012,
+    "Front Hum Neurosci"
+   ],
+   [
+    2012,
+    "Brain Res"
+   ],
+   [
+    2012,
+    "Sci Eng Ethics"
+   ],
+   [
+    2012,
+    "Brain Cogn"
+   ],
+   [
+    2012,
+    "J Neural Eng"
+   ],
+   [
+    2012,
+    "Acad Radiol"
+   ],
+   [
+    2011,
+    "Psychophysiology"
+   ],
+   [
+    2011,
+    "Neuroscientist"
+   ],
+   [
+    2011,
+    "Brain Res"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Neurosci Res"
+   ],
+   [
+    2010,
+    "Behav Brain Funct"
+   ],
+   [
+    2010,
+    "PLoS One"
+   ],
+   [
+    2010,
+    "Neurosci Lett"
+   ],
+   [
+    2010,
+    "Neuroscience"
+   ],
+   [
+    2010,
+    "Behav Brain Funct"
+   ],
+   [
+    2010,
+    "Cereb Cortex"
+   ],
+   [
+    2009,
+    "Neuron"
+   ],
+   [
+    2009,
+    "Curr Opin Neurol"
+   ],
+   [
+    2009,
+    "Brain Res"
+   ],
+   [
+    2009,
+    "Appl Psychophysiol Biofeedback"
+   ],
+   [
+    2009,
+    "Brain"
+   ],
+   [
+    2012,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2009,
+    "Behav Sci Law"
+   ],
+   [
+    2009,
+    "Br J Psychiatry"
+   ],
+   [
+    2009,
+    "Open Forensic Sci J"
+   ],
+   [
+    2009,
+    "Soc Neurosci"
+   ],
+   [
+    2009,
+    "Soc Neurosci"
+   ],
+   [
+    2009,
+    "Soc Neurosci"
+   ],
+   [
+    2009,
+    "Soc Neurosci"
+   ],
+   [
+    2009,
+    "J Forensic Sci"
+   ],
+   [
+    2009,
+    "Comput Methods Programs Biomed"
+   ],
+   [
+    2009,
+    "Cereb Cortex"
+   ],
+   [
+    2009,
+    "Brain Cogn"
+   ],
+   [
+    2009,
+    "Brain Res"
+   ],
+   [
+    2009,
+    "Brain Cogn"
+   ],
+   [
+    2008,
+    "Brain Inj"
+   ],
+   [
+    2008,
+    "Cereb Cortex"
+   ],
+   [
+    2008,
+    "Med Hypotheses"
+   ],
+   [
+    2008,
+    "Neuroimage"
+   ],
+   [
+    2008,
+    "Trends Cogn Sci"
+   ],
+   [
+    2008,
+    "Neurocase"
+   ],
+   [
+    2008,
+    "Neurocase"
+   ],
+   [
+    2007,
+    "Hum Brain Mapp"
+   ],
+   [
+    2007,
+    "Fiziol Cheloveka"
+   ],
+   [
+    2008,
+    "Eur Psychiatry"
+   ],
+   [
+    2007,
+    "Biol Psychol"
+   ],
+   [
+    2008,
+    "Cereb Cortex"
+   ],
+   [
+    2007,
+    "Am J Bioeth"
+   ],
+   [
+    2007,
+    "J Cogn Neurosci"
+   ],
+   [
+    2007,
+    "Br J Psychiatry"
+   ],
+   [
+    2007,
+    "Am J Law Med"
+   ],
+   [
+    2006,
+    "Int J Psychophysiol"
+   ],
+   [
+    2006,
+    "Nat Rev Neurosci"
+   ],
+   [
+    2006,
+    "Curr Opin Neurobiol"
+   ],
+   [
+    2006,
+    "Neuroimage"
+   ],
+   [
+    2006,
+    "Conf Proc IEEE Eng Med Biol Soc"
+   ],
+   [
+    2006,
+    "Radiology"
+   ],
+   [
+    2005,
+    "Biol Psychiatry"
+   ],
+   [
+    2005,
+    "Ultrasound Obstet Gynecol"
+   ]
+  ]
+ },
+ "10.1038/npp.2015.190": {
+  "pmid": "26111649",
+  "pmcid": "PMC5130136",
+  "cited_by": 73,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "J Neural Transm (Vienna)"
+   ],
+   [
+    2026,
+    "Nat Commun"
+   ],
+   [
+    2026,
+    "BMC Psychiatry"
+   ],
+   [
+    2026,
+    "Transl Psychiatry"
+   ],
+   [
+    2026,
+    "Neuroscience"
+   ],
+   [
+    2026,
+    "Transl Psychiatry"
+   ],
+   [
+    2026,
+    "Biochem Biophys Res Commun"
+   ],
+   [
+    2026,
+    "J Affect Disord Rep"
+   ],
+   [
+    2026,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2025,
+    "Prog Brain Res"
+   ],
+   [
+    2025,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2025,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2024,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2024,
+    "J Affect Disord"
+   ],
+   [
+    2024,
+    "Psychophysiology"
+   ],
+   [
+    2024,
+    "Psychol Res Behav Manag"
+   ],
+   [
+    2024,
+    "J Consult Clin Psychol"
+   ],
+   [
+    2023,
+    "Aquat Toxicol"
+   ],
+   [
+    2023,
+    "Front Behav Neurosci"
+   ],
+   [
+    2023,
+    "J Affect Disord Rep"
+   ],
+   [
+    2023,
+    null
+   ],
+   [
+    2024,
+    "Psychother Res"
+   ],
+   [
+    2023,
+    "Int J Mol Sci"
+   ],
+   [
+    2022,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2022,
+    "Neuron"
+   ],
+   [
+    2022,
+    "Int J Psychophysiol"
+   ],
+   [
+    2022,
+    "Lancet Psychiatry"
+   ],
+   [
+    2021,
+    "Clin Psychopharmacol Neurosci"
+   ],
+   [
+    2021,
+    "Psychiatry Res"
+   ],
+   [
+    2021,
+    "J Child Adolesc Psychopharmacol"
+   ],
+   [
+    2021,
+    "Biol Psychiatry"
+   ],
+   [
+    2021,
+    "Depress Anxiety"
+   ],
+   [
+    2021,
+    "J Psychopharmacol"
+   ],
+   [
+    2020,
+    "Front Neurosci"
+   ],
+   [
+    2021,
+    "Cognit Ther Res"
+   ],
+   [
+    2022,
+    "J Interpers Violence"
+   ],
+   [
+    2020,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2020,
+    "BMC Psychiatry"
+   ],
+   [
+    2020,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2020,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2019,
+    "Biol Psychiatry"
+   ],
+   [
+    2019,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2019,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2019,
+    "Depress Anxiety"
+   ],
+   [
+    2018,
+    "Front Psychiatry"
+   ],
+   [
+    2019,
+    "Psychol Med"
+   ],
+   [
+    2018,
+    "Front Psychiatry"
+   ],
+   [
+    2018,
+    "Neurobiol Stress"
+   ],
+   [
+    2018,
+    "Neurobiol Stress"
+   ],
+   [
+    2019,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2018,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2018,
+    "Harv Rev Psychiatry"
+   ],
+   [
+    2018,
+    "Metab Brain Dis"
+   ],
+   [
+    2020,
+    "Neuropsychologia"
+   ],
+   [
+    2018,
+    "Biol Psychiatry"
+   ],
+   [
+    2018,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2018,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2018,
+    "J Neurotrauma"
+   ],
+   [
+    2018,
+    "Contemp Clin Trials"
+   ],
+   [
+    2018,
+    "Behav Brain Res"
+   ],
+   [
+    2020,
+    "Neuropsychologia"
+   ],
+   [
+    2017,
+    "J Affect Disord"
+   ],
+   [
+    2017,
+    "Depress Anxiety"
+   ],
+   [
+    2017,
+    "Neuroimage Clin"
+   ],
+   [
+    2017,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2017,
+    "J Ethnopharmacol"
+   ],
+   [
+    2017,
+    "Expert Rev Clin Pharmacol"
+   ],
+   [
+    2017,
+    "Neurosci Lett"
+   ],
+   [
+    2017,
+    "Biol Psychol"
+   ],
+   [
+    2016,
+    "Neuron"
+   ],
+   [
+    2016,
+    "Exp Neurol"
+   ],
+   [
+    2016,
+    "Metab Brain Dis"
+   ],
+   [
+    2016,
+    "Front Immunol"
+   ]
+  ]
+ },
+ "10.1016/j.pscychresns.2006.05.004": {
+  "pmid": "17097275",
+  "pmcid": null,
+  "cited_by": 71,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2025,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2025,
+    "Healthcare (Basel)"
+   ],
+   [
+    2024,
+    "Front Behav Neurosci"
+   ],
+   [
+    2024,
+    "J Affect Disord"
+   ],
+   [
+    2023,
+    "Neuroimage Clin"
+   ],
+   [
+    2023,
+    "Int J Mol Sci"
+   ],
+   [
+    2022,
+    "Neurocase"
+   ],
+   [
+    2022,
+    "Front Psychol"
+   ],
+   [
+    2022,
+    "J Affect Disord"
+   ],
+   [
+    2022,
+    "Braz J Psychiatry"
+   ],
+   [
+    2021,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2019,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2020,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2019,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2018,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2017,
+    "Brain Imaging Behav"
+   ],
+   [
+    2017,
+    "Psychiatry Res"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2017,
+    "Cogn Emot"
+   ],
+   [
+    2016,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2017,
+    "Brain Struct Funct"
+   ],
+   [
+    2016,
+    "Brain Imaging Behav"
+   ],
+   [
+    2016,
+    "J Anxiety Disord"
+   ],
+   [
+    2015,
+    "Front Psychol"
+   ],
+   [
+    2015,
+    "Psychiatry Res"
+   ],
+   [
+    2016,
+    "Exp Biol Med (Maywood)"
+   ],
+   [
+    2015,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "Int J Neuropsychopharmacol"
+   ],
+   [
+    2015,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2014,
+    "Neuropsychologia"
+   ],
+   [
+    2014,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2014,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2015,
+    "CNS Spectr"
+   ],
+   [
+    2014,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2013,
+    "Front Hum Neurosci"
+   ],
+   [
+    2014,
+    "Epilepsy Behav"
+   ],
+   [
+    2014,
+    "J Anxiety Disord"
+   ],
+   [
+    2013,
+    "Psychiatry Res"
+   ],
+   [
+    2014,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2013,
+    "Front Psychol"
+   ],
+   [
+    2013,
+    "J Psychiatr Res"
+   ],
+   [
+    2012,
+    "Front Hum Neurosci"
+   ],
+   [
+    2013,
+    "Hum Psychopharmacol"
+   ],
+   [
+    2012,
+    "Behav Brain Res"
+   ],
+   [
+    2012,
+    "Biol Psychol"
+   ],
+   [
+    2012,
+    "Neuroimage"
+   ],
+   [
+    2012,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2011,
+    "Am J Psychiatry"
+   ],
+   [
+    2011,
+    "Behav Brain Res"
+   ],
+   [
+    2011,
+    "Brain Connect"
+   ],
+   [
+    2011,
+    "Neuropsychologia"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "J Cogn Neurosci"
+   ],
+   [
+    2010,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2010,
+    "Depress Anxiety"
+   ],
+   [
+    2010,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2010,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2010,
+    "Psychol Rev"
+   ],
+   [
+    2010,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2009,
+    "Biol Psychiatry"
+   ],
+   [
+    2009,
+    "Psychiatry Res"
+   ],
+   [
+    2009,
+    "Arch Gen Psychiatry"
+   ],
+   [
+    2009,
+    "Psychol Med"
+   ],
+   [
+    2009,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2008,
+    "Arch Gen Psychiatry"
+   ],
+   [
+    2009,
+    "J Neural Transm (Vienna)"
+   ],
+   [
+    2008,
+    "Am J Psychiatry"
+   ],
+   [
+    2008,
+    "Biol Psychol"
+   ],
+   [
+    2008,
+    "Depress Anxiety"
+   ]
+  ]
+ },
+ "10.1016/j.janxdis.2015.03.004": {
+  "pmid": "25890287",
+  "pmcid": "PMC4439332",
+  "cited_by": 71,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2026,
+    "J Child Psychol Psychiatry"
+   ],
+   [
+    2025,
+    null
+   ],
+   [
+    2025,
+    "Front Neurosci"
+   ],
+   [
+    2025,
+    "Sci Rep"
+   ],
+   [
+    2025,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2025,
+    "Neurobiol Stress"
+   ],
+   [
+    2024,
+    "Cereb Cortex"
+   ],
+   [
+    2025,
+    "Psychophysiology"
+   ],
+   [
+    2024,
+    "Psychol Med"
+   ],
+   [
+    2024,
+    "J Affect Disord"
+   ],
+   [
+    2024,
+    "BMC Psychiatry"
+   ],
+   [
+    2024,
+    "J Mood Anxiety Disord"
+   ],
+   [
+    2024,
+    "Mol Neurobiol"
+   ],
+   [
+    2024,
+    "Brain Imaging Behav"
+   ],
+   [
+    2023,
+    "J Affect Disord"
+   ],
+   [
+    2023,
+    "Autism Res"
+   ],
+   [
+    2024,
+    "Eur Child Adolesc Psychiatry"
+   ],
+   [
+    2023,
+    "Heliyon"
+   ],
+   [
+    2023,
+    "Biol Psychiatry Glob Open Sci"
+   ],
+   [
+    2023,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2023,
+    "Mol Psychiatry"
+   ],
+   [
+    2022,
+    null
+   ],
+   [
+    2022,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2022,
+    "Depress Anxiety"
+   ],
+   [
+    2022,
+    "Biol Psychiatry"
+   ],
+   [
+    2023,
+    "Dev Psychopathol"
+   ],
+   [
+    2021,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2021,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2021,
+    "J Affect Disord"
+   ],
+   [
+    2021,
+    "J Affect Disord"
+   ],
+   [
+    2020,
+    "Dev Psychopathol"
+   ],
+   [
+    2021,
+    "Dev Psychobiol"
+   ],
+   [
+    2020,
+    "J Child Adolesc Psychopharmacol"
+   ],
+   [
+    2021,
+    "Psychol Med"
+   ],
+   [
+    2021,
+    "J Child Psychol Psychiatry"
+   ],
+   [
+    2020,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2020,
+    "F1000Res"
+   ],
+   [
+    2020,
+    null
+   ],
+   [
+    2021,
+    "Psychol Med"
+   ],
+   [
+    2020,
+    "J Child Adolesc Psychopharmacol"
+   ],
+   [
+    2020,
+    "Eur Neuropsychopharmacol"
+   ],
+   [
+    2020,
+    "PLoS One"
+   ],
+   [
+    2019,
+    "Front Psychiatry"
+   ],
+   [
+    2019,
+    "Sci Rep"
+   ],
+   [
+    2019,
+    "Braz J Psychiatry"
+   ],
+   [
+    2019,
+    "Front Hum Neurosci"
+   ],
+   [
+    2019,
+    "Dev Psychopathol"
+   ],
+   [
+    2020,
+    "J Am Acad Child Adolesc Psychiatry"
+   ],
+   [
+    2019,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2018,
+    "EBioMedicine"
+   ],
+   [
+    2018,
+    "Front Psychiatry"
+   ],
+   [
+    2018,
+    "Neuroimage Clin"
+   ],
+   [
+    2018,
+    null
+   ],
+   [
+    2018,
+    "J Am Acad Child Adolesc Psychiatry"
+   ],
+   [
+    2018,
+    "Clin Psychol Rev"
+   ],
+   [
+    2018,
+    "Dev Psychopathol"
+   ],
+   [
+    2018,
+    "J Clin Child Adolesc Psychol"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2017,
+    "J Affect Disord"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2016,
+    "Eur J Psychotraumatol"
+   ],
+   [
+    2017,
+    "Neurobiol Learn Mem"
+   ],
+   [
+    2016,
+    "J Neurol Sci"
+   ],
+   [
+    2016,
+    "J Am Acad Child Adolesc Psychiatry"
+   ],
+   [
+    2016,
+    "PLoS One"
+   ],
+   [
+    2016,
+    "Paediatr Drugs"
+   ],
+   [
+    2016,
+    "J Child Adolesc Psychopharmacol"
+   ],
+   [
+    2016,
+    "J Am Acad Child Adolesc Psychiatry"
+   ],
+   [
+    2014,
+    "Curr Behav Neurosci Rep"
+   ]
+  ]
+ },
+ "10.1016/j.neulet.2016.01.010": {
+  "pmid": "26797653",
+  "pmcid": "PMC4810776",
+  "cited_by": 69,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2026,
+    "Brain Connect"
+   ],
+   [
+    2026,
+    "Sci Rep"
+   ],
+   [
+    2026,
+    "BMC Psychol"
+   ],
+   [
+    2026,
+    "Mol Psychiatry"
+   ],
+   [
+    2026,
+    "Biol Psychiatry Glob Open Sci"
+   ],
+   [
+    2026,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2026,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2025,
+    "Transl Psychiatry"
+   ],
+   [
+    2025,
+    "Mol Psychiatry"
+   ],
+   [
+    2025,
+    "PLoS One"
+   ],
+   [
+    2026,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2024,
+    "Front Behav Neurosci"
+   ],
+   [
+    2025,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2025,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2024,
+    "NPP Digit Psychiatry Neurosci"
+   ],
+   [
+    2023,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2024,
+    "Biol Psychiatry Glob Open Sci"
+   ],
+   [
+    2023,
+    "Neuroimage Clin"
+   ],
+   [
+    2023,
+    "Brain Commun"
+   ],
+   [
+    2023,
+    "Eur J Psychotraumatol"
+   ],
+   [
+    2022,
+    null
+   ],
+   [
+    2022,
+    null
+   ],
+   [
+    2022,
+    "Front Behav Neurosci"
+   ],
+   [
+    2022,
+    "Behav Brain Funct"
+   ],
+   [
+    2022,
+    "Neuroimage Clin"
+   ],
+   [
+    2022,
+    "Br J Psychiatry"
+   ],
+   [
+    2022,
+    "Brain Behav"
+   ],
+   [
+    2021,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2021,
+    "Neuroimage"
+   ],
+   [
+    2021,
+    "Behav Brain Res"
+   ],
+   [
+    2021,
+    "Neurobiol Stress"
+   ],
+   [
+    2021,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2021,
+    "Depress Anxiety"
+   ],
+   [
+    2021,
+    "Int Rev Neurobiol"
+   ],
+   [
+    2020,
+    "Eur J Psychotraumatol"
+   ],
+   [
+    2021,
+    "Brain Imaging Behav"
+   ],
+   [
+    2020,
+    "Neuroimage Clin"
+   ],
+   [
+    2020,
+    "Neuroimage Clin"
+   ],
+   [
+    2020,
+    "Neuroimage Clin"
+   ],
+   [
+    2020,
+    "Acta Psychiatr Scand"
+   ],
+   [
+    2020,
+    "Am J Psychiatry"
+   ],
+   [
+    2020,
+    "Neuroinformatics"
+   ],
+   [
+    2019,
+    "Neuroimage Clin"
+   ],
+   [
+    2020,
+    "J Magn Reson Imaging"
+   ],
+   [
+    2019,
+    "Depress Anxiety"
+   ],
+   [
+    2019,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2019,
+    "Am J Psychiatry"
+   ],
+   [
+    2019,
+    "Sci Transl Med"
+   ],
+   [
+    2019,
+    null
+   ],
+   [
+    2019,
+    "Chronic Stress (Thousand Oaks)"
+   ],
+   [
+    2019,
+    "Br J Psychiatry"
+   ],
+   [
+    2018,
+    "Front Psychiatry"
+   ],
+   [
+    2019,
+    "Psychol Med"
+   ],
+   [
+    2019,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2019,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2018,
+    "PLoS One"
+   ],
+   [
+    2018,
+    "Neuroimage Clin"
+   ],
+   [
+    2018,
+    "Hum Brain Mapp"
+   ],
+   [
+    2018,
+    "Neurobiol Stress"
+   ],
+   [
+    2018,
+    "Neuroimage"
+   ],
+   [
+    2018,
+    "Neuroimage Clin"
+   ],
+   [
+    2018,
+    "J Neurotrauma"
+   ],
+   [
+    2018,
+    "Chronic Stress (Thousand Oaks)"
+   ],
+   [
+    2017,
+    "Sci Rep"
+   ],
+   [
+    2017,
+    "J Psychiatr Res"
+   ],
+   [
+    2017,
+    "Hum Brain Mapp"
+   ],
+   [
+    2017,
+    "Aust N Z J Psychiatry"
+   ],
+   [
+    2016,
+    "Clin Neurophysiol"
+   ]
+  ]
+ },
+ "10.1097/00001756-200502080-00024": {
+  "pmid": "15671874",
+  "pmcid": null,
+  "cited_by": 68,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2026,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2026,
+    "Front Psychiatry"
+   ],
+   [
+    2026,
+    "Cells"
+   ],
+   [
+    2025,
+    "Mol Psychiatry"
+   ],
+   [
+    2025,
+    "Psychophysiology"
+   ],
+   [
+    2025,
+    "Biol Psychiatry"
+   ],
+   [
+    2025,
+    "BMC Psychiatry"
+   ],
+   [
+    2024,
+    "Metab Brain Dis"
+   ],
+   [
+    2022,
+    "Pharmacol Rev"
+   ],
+   [
+    2023,
+    "World J Biol Psychiatry"
+   ],
+   [
+    2022,
+    "Int J Mol Sci"
+   ],
+   [
+    2020,
+    "Front Psychiatry"
+   ],
+   [
+    2020,
+    "Int J Mol Sci"
+   ],
+   [
+    2020,
+    "Biomark Neuropsychiatry"
+   ],
+   [
+    2020,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2018,
+    "J Neurosci"
+   ],
+   [
+    2018,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2018,
+    "Metab Brain Dis"
+   ],
+   [
+    2018,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2017,
+    "Brain Stimul"
+   ],
+   [
+    2016,
+    "World J Biol Psychiatry"
+   ],
+   [
+    2015,
+    "Front Cell Neurosci"
+   ],
+   [
+    2016,
+    "J Neuropsychiatry Clin Neurosci"
+   ],
+   [
+    2015,
+    "Front Neurosci"
+   ],
+   [
+    2015,
+    "Int J Dev Neurosci"
+   ],
+   [
+    2015,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2015,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2014,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2014,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2014,
+    "J Neural Transm (Vienna)"
+   ],
+   [
+    2015,
+    "CNS Spectr"
+   ],
+   [
+    2014,
+    "Cogn Emot"
+   ],
+   [
+    2013,
+    "Neuropsychobiology"
+   ],
+   [
+    2013,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2012,
+    "J Child Adolesc Psychopharmacol"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "J Magn Reson Imaging"
+   ],
+   [
+    2012,
+    "Behav Brain Res"
+   ],
+   [
+    2012,
+    "J Abnorm Psychol"
+   ],
+   [
+    2012,
+    "NMR Biomed"
+   ],
+   [
+    2012,
+    "Eur Neuropsychopharmacol"
+   ],
+   [
+    2012,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2012,
+    "Pharmacol Biochem Behav"
+   ],
+   [
+    2011,
+    "Bioorg Med Chem Lett"
+   ],
+   [
+    2010,
+    "PLoS One"
+   ],
+   [
+    2011,
+    "ACS Med Chem Lett"
+   ],
+   [
+    2010,
+    "CNS Drugs"
+   ],
+   [
+    2010,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2010,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2010,
+    "Bioorg Med Chem Lett"
+   ],
+   [
+    2009,
+    "Neurosci Lett"
+   ],
+   [
+    2009,
+    "Prim psychiatry"
+   ],
+   [
+    2009,
+    "Am J Med Genet B Neuropsychiatr Genet"
+   ],
+   [
+    2009,
+    "Biol Psychiatry"
+   ],
+   [
+    2009,
+    "Biol Psychiatry"
+   ],
+   [
+    2009,
+    "CNS Spectr"
+   ],
+   [
+    2009,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2008,
+    "Am J Med Genet C Semin Med Genet"
+   ],
+   [
+    2008,
+    "Acta Neuropsychiatr"
+   ],
+   [
+    2008,
+    "Lancet"
+   ],
+   [
+    2007,
+    "J Magn Reson Imaging"
+   ],
+   [
+    2008,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2008,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2007,
+    "CNS Spectr"
+   ],
+   [
+    2008,
+    "Biol Psychiatry"
+   ],
+   [
+    2006,
+    "Subst Abus"
+   ],
+   [
+    2006,
+    "Magn Reson Med"
+   ],
+   [
+    2006,
+    "NeuroRx"
+   ],
+   [
+    2005,
+    "CNS Spectr"
+   ],
+   [
+    2005,
+    "Hum Psychopharmacol"
+   ],
+   [
+    2003,
+    "Harv Mens Health Watch"
+   ]
+  ]
+ },
+ "10.1186/2045-5380-3-7": {
+  "pmid": "23547713",
+  "pmcid": "PMC3632493",
+  "cited_by": 66,
+  "is_open_access": true,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "J Affect Disord"
+   ],
+   [
+    2026,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2025,
+    "Neurosci Res"
+   ],
+   [
+    2025,
+    "Behav Brain Res"
+   ],
+   [
+    2025,
+    "Sci Rep"
+   ],
+   [
+    2025,
+    "J Affect Disord"
+   ],
+   [
+    2025,
+    "Biol Psychol"
+   ],
+   [
+    2026,
+    "Br J Psychiatry"
+   ],
+   [
+    2025,
+    "JAACAP Open"
+   ],
+   [
+    2024,
+    null
+   ],
+   [
+    2024,
+    "Psychol Med"
+   ],
+   [
+    2025,
+    "J Am Acad Child Adolesc Psychiatry"
+   ],
+   [
+    2024,
+    "Early Hum Dev"
+   ],
+   [
+    2023,
+    "Front Psychiatry"
+   ],
+   [
+    2023,
+    "Front Hum Neurosci"
+   ],
+   [
+    2022,
+    "Behav Neurosci"
+   ],
+   [
+    2022,
+    "Neurocase"
+   ],
+   [
+    2022,
+    "Psychiatry Res"
+   ],
+   [
+    2022,
+    "Cereb Cortex"
+   ],
+   [
+    2022,
+    "Neuroimage"
+   ],
+   [
+    2021,
+    "J Affect Disord"
+   ],
+   [
+    2023,
+    "Neuroscientist"
+   ],
+   [
+    2020,
+    "J Ment Health Clin Psychol"
+   ],
+   [
+    2022,
+    "Psychol Med"
+   ],
+   [
+    2020,
+    "Sci Rep"
+   ],
+   [
+    2020,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2020,
+    "Brain Sci"
+   ],
+   [
+    2020,
+    "Transcult Psychiatry"
+   ],
+   [
+    2020,
+    "Adv Exp Med Biol"
+   ],
+   [
+    2020,
+    "Brain Res Bull"
+   ],
+   [
+    2019,
+    "J Affect Disord"
+   ],
+   [
+    2019,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2019,
+    "J Affect Disord"
+   ],
+   [
+    2018,
+    "J Anxiety Disord"
+   ],
+   [
+    2018,
+    "Neuroimage Clin"
+   ],
+   [
+    2018,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Neuroimage"
+   ],
+   [
+    2017,
+    "JAMA Psychiatry"
+   ],
+   [
+    2017,
+    "Depress Anxiety"
+   ],
+   [
+    2017,
+    "Neuroimage Clin"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2017,
+    "J Child Psychol Psychiatry"
+   ],
+   [
+    2016,
+    "Front Hum Neurosci"
+   ],
+   [
+    2017,
+    "Depress Anxiety"
+   ],
+   [
+    2016,
+    "Comput Math Methods Med"
+   ],
+   [
+    2016,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2016,
+    "Lancet Psychiatry"
+   ],
+   [
+    2016,
+    "J Neuropsychiatry Clin Neurosci"
+   ],
+   [
+    2016,
+    "Neuroimage"
+   ],
+   [
+    2016,
+    "Exp Biol Med (Maywood)"
+   ],
+   [
+    2015,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2015,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2015,
+    "Ther Clin Risk Manag"
+   ],
+   [
+    2015,
+    "Soc Neurosci"
+   ],
+   [
+    2015,
+    "Cognit Ther Res"
+   ],
+   [
+    2014,
+    "Neuropsychologia"
+   ],
+   [
+    2014,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2014,
+    "Depress Anxiety"
+   ],
+   [
+    2014,
+    "Biol Psychol"
+   ],
+   [
+    2014,
+    "Dis Model Mech"
+   ],
+   [
+    2014,
+    "BMC Psychiatry"
+   ],
+   [
+    2014,
+    "Psychol Med"
+   ],
+   [
+    2014,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2014,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2014,
+    "Brain Lang"
+   ],
+   [
+    2014,
+    "Neuropsychol Rev"
+   ]
+  ]
+ },
+ "10.1097/wnr.0000000000000144": {
+  "pmid": "24614364",
+  "pmcid": "PMC4008635",
+  "cited_by": 64,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Transl Psychiatry"
+   ],
+   [
+    2026,
+    "Neuroimage Clin"
+   ],
+   [
+    2026,
+    "Mol Psychiatry"
+   ],
+   [
+    2025,
+    "Neuroimage"
+   ],
+   [
+    2025,
+    null
+   ],
+   [
+    2025,
+    "Psychophysiology"
+   ],
+   [
+    2025,
+    "Suicide Life Threat Behav"
+   ],
+   [
+    2025,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2024,
+    "Cereb Cortex"
+   ],
+   [
+    2024,
+    "Nat Commun"
+   ],
+   [
+    2024,
+    "Addict Biol"
+   ],
+   [
+    2023,
+    "Psychiatry Investig"
+   ],
+   [
+    2023,
+    "Front Endocrinol (Lausanne)"
+   ],
+   [
+    2023,
+    "J Psychiatr Res"
+   ],
+   [
+    2023,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2023,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2023,
+    "J Psychiatr Res"
+   ],
+   [
+    2023,
+    "Int J Psychophysiol"
+   ],
+   [
+    2023,
+    "Int J Psychophysiol"
+   ],
+   [
+    2022,
+    "Brain Stimul"
+   ],
+   [
+    2022,
+    "Int J Psychophysiol"
+   ],
+   [
+    2022,
+    "Psychophysiology"
+   ],
+   [
+    2022,
+    "Surg Neurol Int"
+   ],
+   [
+    2022,
+    "Behav Res Ther"
+   ],
+   [
+    2022,
+    "Biol Psychiatry Glob Open Sci"
+   ],
+   [
+    2022,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2022,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2022,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2021,
+    "Neuroimage"
+   ],
+   [
+    2021,
+    "PLoS One"
+   ],
+   [
+    2021,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2020,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2022,
+    "Eur J Neurosci"
+   ],
+   [
+    2021,
+    "Behav Brain Res"
+   ],
+   [
+    2020,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2020,
+    "Int J Psychophysiol"
+   ],
+   [
+    2021,
+    "Dev Psychobiol"
+   ],
+   [
+    2021,
+    "Addict Biol"
+   ],
+   [
+    2020,
+    "Addict Biol"
+   ],
+   [
+    2020,
+    "Laterality"
+   ],
+   [
+    2019,
+    "Child Maltreat"
+   ],
+   [
+    2019,
+    "Neurosci Lett"
+   ],
+   [
+    2019,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2019,
+    "Hum Brain Mapp"
+   ],
+   [
+    2019,
+    "New Ideas Psychol"
+   ],
+   [
+    2018,
+    "Psychophysiology"
+   ],
+   [
+    2018,
+    "Clin Psychol Rev"
+   ],
+   [
+    2018,
+    "Neuroimage"
+   ],
+   [
+    2017,
+    "Drug Alcohol Depend"
+   ],
+   [
+    2017,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2017,
+    "Int J Psychophysiol"
+   ],
+   [
+    2017,
+    "Psychophysiology"
+   ],
+   [
+    2017,
+    "Hum Brain Mapp"
+   ],
+   [
+    2017,
+    "Neuroimage Clin"
+   ],
+   [
+    2017,
+    "J Abnorm Psychol"
+   ],
+   [
+    2017,
+    "Clin Psychol Sci"
+   ],
+   [
+    2016,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2016,
+    "Neuroimage Clin"
+   ],
+   [
+    2016,
+    "Biol Psychol"
+   ],
+   [
+    2016,
+    "Int J Psychophysiol"
+   ],
+   [
+    2016,
+    "Neurogastroenterol Motil"
+   ],
+   [
+    2015,
+    "J Neuropsychiatry Clin Neurosci"
+   ],
+   [
+    2015,
+    "Int J Psychophysiol"
+   ],
+   [
+    2015,
+    "Transl Psychiatry"
+   ],
+   [
+    2015,
+    "Ther Clin Risk Manag"
+   ],
+   [
+    2014,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2015,
+    "Behav Ther"
+   ]
+  ]
+ },
+ "10.1186/s13587-014-0015-4": {
+  "pmid": "25530842",
+  "pmcid": "PMC4272798",
+  "cited_by": 61,
+  "is_open_access": true,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Psychol Med"
+   ],
+   [
+    2026,
+    "J Affect Disord"
+   ],
+   [
+    2026,
+    "Psychiatry Res"
+   ],
+   [
+    2025,
+    "Nat Commun"
+   ],
+   [
+    2025,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2025,
+    "Cureus"
+   ],
+   [
+    2025,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2024,
+    "Front Psychiatry"
+   ],
+   [
+    2024,
+    "J Neurosci Res"
+   ],
+   [
+    2023,
+    "J Anxiety Disord"
+   ],
+   [
+    2024,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2022,
+    "PLoS One"
+   ],
+   [
+    2023,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2022,
+    "Brain Commun"
+   ],
+   [
+    2022,
+    "Brain Commun"
+   ],
+   [
+    2021,
+    null
+   ],
+   [
+    2021,
+    "Front Neurosci"
+   ],
+   [
+    2021,
+    "Neurobiol Stress"
+   ],
+   [
+    2021,
+    "Neuropharmacology"
+   ],
+   [
+    2021,
+    "Front Behav Neurosci"
+   ],
+   [
+    2021,
+    "Pain"
+   ],
+   [
+    2020,
+    null
+   ],
+   [
+    2020,
+    "Cereb Cortex Commun"
+   ],
+   [
+    2020,
+    "Front Hum Neurosci"
+   ],
+   [
+    2020,
+    "Brain Connect"
+   ],
+   [
+    2021,
+    "Biol Psychiatry"
+   ],
+   [
+    2020,
+    "F1000Res"
+   ],
+   [
+    2020,
+    null
+   ],
+   [
+    2020,
+    "Clin Neuropsychiatry"
+   ],
+   [
+    2020,
+    "J Affect Disord"
+   ],
+   [
+    2019,
+    "Front Neurol"
+   ],
+   [
+    2019,
+    "Neuroimage Clin"
+   ],
+   [
+    2019,
+    "J Psychiatr Res"
+   ],
+   [
+    2019,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2019,
+    "Dev Psychopathol"
+   ],
+   [
+    2018,
+    "J Neurodev Disord"
+   ],
+   [
+    2019,
+    "Neuroimage Clin"
+   ],
+   [
+    2019,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2018,
+    "J Zhejiang Univ Sci B"
+   ],
+   [
+    2018,
+    "JAMA Pediatr"
+   ],
+   [
+    2018,
+    "Front Psychiatry"
+   ],
+   [
+    2018,
+    "Clin Psychol Rev"
+   ],
+   [
+    2018,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2018,
+    "Trends Mol Med"
+   ],
+   [
+    2017,
+    "Front Hum Neurosci"
+   ],
+   [
+    2018,
+    "Dev Sci"
+   ],
+   [
+    2017,
+    "Behav Res Ther"
+   ],
+   [
+    2017,
+    "J Child Psychol Psychiatry"
+   ],
+   [
+    2017,
+    "J Am Acad Child Adolesc Psychiatry"
+   ],
+   [
+    2016,
+    "Front Hum Neurosci"
+   ],
+   [
+    2016,
+    "Depress Anxiety"
+   ],
+   [
+    2017,
+    "J Affect Disord"
+   ],
+   [
+    2016,
+    "Behav Res Ther"
+   ],
+   [
+    2016,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2016,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2016,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2016,
+    "Hum Brain Mapp"
+   ],
+   [
+    2016,
+    "Biol Psychiatry"
+   ],
+   [
+    2015,
+    "Learn Mem"
+   ],
+   [
+    2015,
+    "Behav Neurosci"
+   ],
+   [
+    2015,
+    "J Affect Disord"
+   ]
+  ]
+ },
+ "10.1007/s00213-013-3090-0": {
+  "pmid": "23584670",
+  "pmcid": "PMC3740023",
+  "cited_by": 59,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Pharmacol Rep"
+   ],
+   [
+    2026,
+    "J Psychopharmacol"
+   ],
+   [
+    2026,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2026,
+    "Nat Commun"
+   ],
+   [
+    2026,
+    "Pers Soc Psychol Rev"
+   ],
+   [
+    2026,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2025,
+    "Brain Struct Funct"
+   ],
+   [
+    2025,
+    "J Affect Disord"
+   ],
+   [
+    2025,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2025,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2024,
+    "Transl Psychiatry"
+   ],
+   [
+    2024,
+    "Drug Alcohol Depend"
+   ],
+   [
+    2024,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2023,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2023,
+    "J Am Coll Cardiol"
+   ],
+   [
+    2023,
+    "Behav Brain Res"
+   ],
+   [
+    2022,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2022,
+    "Alcohol Clin Exp Res"
+   ],
+   [
+    2022,
+    "Pharmacol Biochem Behav"
+   ],
+   [
+    2022,
+    "Alcohol Clin Exp Res"
+   ],
+   [
+    2021,
+    "J Psychopharmacol"
+   ],
+   [
+    2021,
+    "Subst Use Misuse"
+   ],
+   [
+    2021,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2021,
+    "Neuroreport"
+   ],
+   [
+    2021,
+    "Mol Psychiatry"
+   ],
+   [
+    2020,
+    "Alcohol Clin Exp Res"
+   ],
+   [
+    2020,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2020,
+    "Alcohol Clin Exp Res"
+   ],
+   [
+    2020,
+    "Alcohol Clin Exp Res"
+   ],
+   [
+    2020,
+    "Int J Neuropsychopharmacol"
+   ],
+   [
+    2020,
+    "J Psychiatr Res"
+   ],
+   [
+    2020,
+    "Neurosci Lett"
+   ],
+   [
+    2019,
+    "Neuropsychology"
+   ],
+   [
+    2020,
+    "Am J Drug Alcohol Abuse"
+   ],
+   [
+    2018,
+    "Drug Alcohol Depend"
+   ],
+   [
+    2019,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2018,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2018,
+    "Am J Psychiatry"
+   ],
+   [
+    2018,
+    "Drug Alcohol Depend"
+   ],
+   [
+    2018,
+    "EBioMedicine"
+   ],
+   [
+    2018,
+    "Mol Psychiatry"
+   ],
+   [
+    2018,
+    "Addict Biol"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Front Psychol"
+   ],
+   [
+    2017,
+    "Dev Sci"
+   ],
+   [
+    2016,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2016,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2016,
+    "Brain Imaging Behav"
+   ],
+   [
+    2016,
+    "J Stud Alcohol Drugs"
+   ],
+   [
+    2015,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2015,
+    "ACS Chem Neurosci"
+   ],
+   [
+    2015,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2015,
+    "Alcohol Res"
+   ],
+   [
+    2014,
+    "Int J Neuropsychopharmacol"
+   ],
+   [
+    2015,
+    "Brain"
+   ],
+   [
+    2015,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2014,
+    "J Psychopharmacol"
+   ],
+   [
+    2014,
+    "Front Comput Neurosci"
+   ],
+   [
+    2014,
+    "Addict Behav"
+   ]
+  ]
+ },
+ "10.1017/s0033291714000567": {
+  "pmid": "25066308",
+  "pmcid": "PMC4376309",
+  "cited_by": 55,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Prev Sci"
+   ],
+   [
+    2026,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2026,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2026,
+    "Transl Psychiatry"
+   ],
+   [
+    2026,
+    "J Affect Disord"
+   ],
+   [
+    2026,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2025,
+    "Depress Anxiety"
+   ],
+   [
+    2023,
+    "Neurobiol Stress"
+   ],
+   [
+    2023,
+    "Transl Psychiatry"
+   ],
+   [
+    2023,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2023,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2023,
+    "Front Psychol"
+   ],
+   [
+    2022,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2022,
+    "Brain Sci"
+   ],
+   [
+    2022,
+    null
+   ],
+   [
+    2022,
+    "Biomark Neuropsychiatry"
+   ],
+   [
+    2023,
+    "Psychol Med"
+   ],
+   [
+    2022,
+    "Handb Clin Neurol"
+   ],
+   [
+    2022,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2021,
+    "J Anxiety Disord"
+   ],
+   [
+    2021,
+    "J Affect Disord"
+   ],
+   [
+    2020,
+    "Nat Rev Gastroenterol Hepatol"
+   ],
+   [
+    2020,
+    "Psychosom Med"
+   ],
+   [
+    2020,
+    "J Affect Disord"
+   ],
+   [
+    2020,
+    "Psychol Med"
+   ],
+   [
+    2020,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2020,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2020,
+    "J Affect Disord"
+   ],
+   [
+    2018,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2018,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2019,
+    "J Affect Disord"
+   ],
+   [
+    2018,
+    "Hum Brain Mapp"
+   ],
+   [
+    2018,
+    "Curr Opin Behav Sci"
+   ],
+   [
+    2019,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2018,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2018,
+    "Soc Psychiatry Psychiatr Epidemiol"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Psychiatry J"
+   ],
+   [
+    2017,
+    "Neuroimage Clin"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2017,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2016,
+    "PLoS One"
+   ],
+   [
+    2017,
+    "Behav Res Ther"
+   ],
+   [
+    2017,
+    "J Child Psychol Psychiatry"
+   ],
+   [
+    2016,
+    "Harv Rev Psychiatry"
+   ],
+   [
+    2016,
+    "Front Psychol"
+   ],
+   [
+    2016,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2016,
+    "Curr Opin Psychiatry"
+   ],
+   [
+    2016,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2016,
+    "Hum Psychopharmacol"
+   ],
+   [
+    2015,
+    "Psychiatry Res"
+   ],
+   [
+    2015,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2014,
+    "Biol Mood Anxiety Disord"
+   ],
+   [
+    2014,
+    "Behav Res Ther"
+   ]
+  ]
+ },
+ "10.1016/j.neulet.2004.08.007": {
+  "pmid": "15488301",
+  "pmcid": null,
+  "cited_by": 54,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2026,
+    "Hum Nat"
+   ],
+   [
+    2026,
+    "Hum Brain Mapp"
+   ],
+   [
+    2026,
+    "JID Innov"
+   ],
+   [
+    2026,
+    "Physiol Behav"
+   ],
+   [
+    2025,
+    null
+   ],
+   [
+    2025,
+    "Psychol Med"
+   ],
+   [
+    2023,
+    "Neurosci Lett"
+   ],
+   [
+    2022,
+    "Sci Rep"
+   ],
+   [
+    2020,
+    "Front Psychol"
+   ],
+   [
+    2018,
+    "Brain Cogn"
+   ],
+   [
+    2017,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2017,
+    "Front Psychol"
+   ],
+   [
+    2017,
+    "Behav Res Ther"
+   ],
+   [
+    2016,
+    "Front Hum Neurosci"
+   ],
+   [
+    2016,
+    "Exp Brain Res"
+   ],
+   [
+    2014,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2013,
+    "Front Hum Neurosci"
+   ],
+   [
+    2013,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2013,
+    "Front Hum Neurosci"
+   ],
+   [
+    2013,
+    "Int J Obes (Lond)"
+   ],
+   [
+    2012,
+    "Eur Eat Disord Rev"
+   ],
+   [
+    2012,
+    "Biol Psychiatry"
+   ],
+   [
+    2012,
+    "Psychiatry Res"
+   ],
+   [
+    2013,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2012,
+    "Ann N Y Acad Sci"
+   ],
+   [
+    2011,
+    "Neuroradiol J"
+   ],
+   [
+    2011,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2011,
+    "Int J Psychophysiol"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Philos Trans R Soc Lond B Biol Sci"
+   ],
+   [
+    2010,
+    "J Cogn Neurosci"
+   ],
+   [
+    2010,
+    "Expert Rev Neurother"
+   ],
+   [
+    2010,
+    "Neuroimage"
+   ],
+   [
+    2010,
+    "Int J Neuropsychopharmacol"
+   ],
+   [
+    2010,
+    "Biol Psychiatry"
+   ],
+   [
+    2010,
+    "Psychiatry Res"
+   ],
+   [
+    2010,
+    "Psychol Med"
+   ],
+   [
+    2009,
+    "Neurosci Lett"
+   ],
+   [
+    2009,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2009,
+    "Brain Res"
+   ],
+   [
+    2009,
+    "Neuroimage"
+   ],
+   [
+    2009,
+    "Clin Psychol Rev"
+   ],
+   [
+    2008,
+    "J Cogn Neurosci"
+   ],
+   [
+    2008,
+    "Eur J Neurosci"
+   ],
+   [
+    2008,
+    "Neuroimage"
+   ],
+   [
+    2008,
+    "Neuroreport"
+   ],
+   [
+    2007,
+    "Acta Psychiatr Scand"
+   ],
+   [
+    2007,
+    "PLoS One"
+   ],
+   [
+    2008,
+    "Cereb Cortex"
+   ],
+   [
+    2007,
+    "Neuropsychologia"
+   ],
+   [
+    2007,
+    "Biol Psychiatry"
+   ],
+   [
+    2006,
+    "Eur J Neurosci"
+   ],
+   [
+    2006,
+    "Neuroimage"
+   ],
+   [
+    2006,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2006,
+    "Neuroimage"
+   ]
+  ]
+ },
+ "10.1186/s13587-014-0014-5": {
+  "pmid": "25540682",
+  "pmcid": "PMC4276016",
+  "cited_by": 52,
+  "is_open_access": true,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2024,
+    "Front Behav Neurosci"
+   ],
+   [
+    2024,
+    "Sci Adv"
+   ],
+   [
+    2024,
+    "Am J Psychiatry"
+   ],
+   [
+    2024,
+    "J Psychiatr Res"
+   ],
+   [
+    2023,
+    "Front Psychiatry"
+   ],
+   [
+    2023,
+    null
+   ],
+   [
+    2023,
+    "Transl Psychiatry"
+   ],
+   [
+    2023,
+    "Biology (Basel)"
+   ],
+   [
+    2023,
+    null
+   ],
+   [
+    2023,
+    "Brain Behav"
+   ],
+   [
+    2022,
+    null
+   ],
+   [
+    2023,
+    "Oxf Open Neurosci"
+   ],
+   [
+    2022,
+    "Psychiatry Res Commun"
+   ],
+   [
+    2022,
+    "iScience"
+   ],
+   [
+    2022,
+    "Biomark Neuropsychiatry"
+   ],
+   [
+    2023,
+    "Psychol Med"
+   ],
+   [
+    2022,
+    "Front Syst Neurosci"
+   ],
+   [
+    2022,
+    "Depress Anxiety"
+   ],
+   [
+    2021,
+    "J Affect Disord"
+   ],
+   [
+    2020,
+    "Transl Psychiatry"
+   ],
+   [
+    2021,
+    "Nat Biomed Eng"
+   ],
+   [
+    2020,
+    "Ann Transl Med"
+   ],
+   [
+    2021,
+    "Am J Psychiatry"
+   ],
+   [
+    2020,
+    "Drug Alcohol Depend"
+   ],
+   [
+    2019,
+    "Brain Sci"
+   ],
+   [
+    2019,
+    "Psychother Psychosom"
+   ],
+   [
+    2018,
+    "Depress Anxiety"
+   ],
+   [
+    2018,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2019,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2018,
+    "Curr Opin Behav Sci"
+   ],
+   [
+    2018,
+    null
+   ],
+   [
+    2019,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2018,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2017,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2018,
+    "Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Psychiatry J"
+   ],
+   [
+    2017,
+    "Neuroimage Clin"
+   ],
+   [
+    2017,
+    "J Affect Disord"
+   ],
+   [
+    2017,
+    "Biol Psychol"
+   ],
+   [
+    2016,
+    "World J Biol Psychiatry"
+   ],
+   [
+    2016,
+    "Brain Behav"
+   ],
+   [
+    2016,
+    "BMC Psychiatry"
+   ],
+   [
+    2016,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2016,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2016,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2016,
+    "Aust N Z J Psychiatry"
+   ],
+   [
+    2016,
+    "Curr Opin Psychiatry"
+   ],
+   [
+    2015,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2016,
+    "Mol Psychiatry"
+   ]
+  ]
+ },
+ "10.1016/j.pscychresns.2012.07.010": {
+  "pmid": "23010567",
+  "pmcid": null,
+  "cited_by": 45,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2025,
+    "Neuroimage"
+   ],
+   [
+    2025,
+    "Psychol Med"
+   ],
+   [
+    2025,
+    null
+   ],
+   [
+    2025,
+    null
+   ],
+   [
+    2025,
+    "J Affect Disord"
+   ],
+   [
+    2024,
+    "Neuroimage Clin"
+   ],
+   [
+    2024,
+    "J Affect Disord"
+   ],
+   [
+    2024,
+    "PLoS One"
+   ],
+   [
+    2022,
+    "J Affect Disord"
+   ],
+   [
+    2021,
+    "Neuroimage Clin"
+   ],
+   [
+    2021,
+    "J Affect Disord"
+   ],
+   [
+    2021,
+    "Biochemistry (Mosc)"
+   ],
+   [
+    2021,
+    "Cortex"
+   ],
+   [
+    2021,
+    "Front Psychiatry"
+   ],
+   [
+    2020,
+    "Brain Behav"
+   ],
+   [
+    2020,
+    "Cereb Cortex"
+   ],
+   [
+    2020,
+    "Int J Mol Sci"
+   ],
+   [
+    2020,
+    "Neuroimage"
+   ],
+   [
+    2019,
+    "Brain Imaging Behav"
+   ],
+   [
+    2020,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2019,
+    "J Affect Disord"
+   ],
+   [
+    2019,
+    "Hum Brain Mapp"
+   ],
+   [
+    2019,
+    "Depress Anxiety"
+   ],
+   [
+    2019,
+    "Neuroimage"
+   ],
+   [
+    2018,
+    "Neuropsychiatr Dis Treat"
+   ],
+   [
+    2018,
+    "Neuroimage"
+   ],
+   [
+    2018,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2017,
+    "Front Cell Neurosci"
+   ],
+   [
+    2017,
+    "Hum Brain Mapp"
+   ],
+   [
+    2017,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2017,
+    "Cerebellum"
+   ],
+   [
+    2018,
+    "Eur Arch Psychiatry Clin Neurosci"
+   ],
+   [
+    2017,
+    "Neuroimage Clin"
+   ],
+   [
+    2016,
+    "Front Hum Neurosci"
+   ],
+   [
+    2016,
+    "Neuroimage Clin"
+   ],
+   [
+    2016,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2016,
+    "J Affect Disord"
+   ],
+   [
+    2016,
+    "Biol Psychiatry"
+   ],
+   [
+    2015,
+    "J Affect Disord"
+   ],
+   [
+    2015,
+    "J Affect Disord"
+   ],
+   [
+    2015,
+    "Am J Geriatr Psychiatry"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "Brain Res"
+   ]
+  ]
+ },
+ "10.1016/j.bbr.2014.11.034": {
+  "pmid": "25433095",
+  "pmcid": "PMC4277917",
+  "cited_by": 44,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2026,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2026,
+    "Sci Rep"
+   ],
+   [
+    2026,
+    "J Affect Disord"
+   ],
+   [
+    2026,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2025,
+    "Front Psychiatry"
+   ],
+   [
+    2025,
+    "Front Psychol"
+   ],
+   [
+    2025,
+    "Behav Sci (Basel)"
+   ],
+   [
+    2025,
+    "Neuropsychologia"
+   ],
+   [
+    2025,
+    "Child Abuse Negl"
+   ],
+   [
+    2025,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2025,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2024,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2024,
+    "Psychol Med"
+   ],
+   [
+    2024,
+    "Nat Neurosci"
+   ],
+   [
+    2024,
+    "Sci Rep"
+   ],
+   [
+    2024,
+    "Brain Topogr"
+   ],
+   [
+    2024,
+    "J Neurosci Res"
+   ],
+   [
+    2023,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2023,
+    "J Atten Disord"
+   ],
+   [
+    2022,
+    "Front Psychiatry"
+   ],
+   [
+    2022,
+    "Scand J Psychol"
+   ],
+   [
+    2022,
+    "Psychophysiology"
+   ],
+   [
+    2022,
+    "Int J Psychophysiol"
+   ],
+   [
+    2021,
+    "Front Psychol"
+   ],
+   [
+    2021,
+    "Heliyon"
+   ],
+   [
+    2021,
+    "PeerJ"
+   ],
+   [
+    2021,
+    "J Affect Disord"
+   ],
+   [
+    2020,
+    "J Affect Disord"
+   ],
+   [
+    2019,
+    "Neuroimage"
+   ],
+   [
+    2019,
+    "Brain Cogn"
+   ],
+   [
+    2019,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2018,
+    "Front Neurosci"
+   ],
+   [
+    2019,
+    "Handb Clin Neurol"
+   ],
+   [
+    2019,
+    "Psychol Med"
+   ],
+   [
+    2018,
+    "Brain Imaging Behav"
+   ],
+   [
+    2018,
+    "Behav Brain Res"
+   ],
+   [
+    2017,
+    "J Affect Disord"
+   ],
+   [
+    2017,
+    "Brain Cogn"
+   ],
+   [
+    2017,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2016,
+    "Front Psychol"
+   ],
+   [
+    2017,
+    "Depress Anxiety"
+   ],
+   [
+    2016,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2016,
+    "Technol Health Care"
+   ]
+  ]
+ },
+ "10.1093/ijnp/pyu104": {
+  "pmid": "25548107",
+  "pmcid": "PMC4360235",
+  "cited_by": 37,
+  "is_open_access": true,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Front Psychol"
+   ],
+   [
+    2026,
+    "Neuroimage"
+   ],
+   [
+    2026,
+    "Pain"
+   ],
+   [
+    2025,
+    "Cannabis Cannabinoid Res"
+   ],
+   [
+    2025,
+    "Transl Psychiatry"
+   ],
+   [
+    2025,
+    "Behav Brain Res"
+   ],
+   [
+    2025,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2024,
+    "Rev Neurosci"
+   ],
+   [
+    2023,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2023,
+    "CNS Neurol Disord Drug Targets"
+   ],
+   [
+    2022,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2024,
+    "Cannabis Cannabinoid Res"
+   ],
+   [
+    2022,
+    "Philos Trans R Soc Lond B Biol Sci"
+   ],
+   [
+    2022,
+    "Front Psychiatry"
+   ],
+   [
+    2022,
+    "Behav Sci Law"
+   ],
+   [
+    2022,
+    "J Affect Disord"
+   ],
+   [
+    2021,
+    "Peptides"
+   ],
+   [
+    2021,
+    "Front Psychol"
+   ],
+   [
+    2021,
+    "Transl Psychiatry"
+   ],
+   [
+    2021,
+    "Curr Addict Rep"
+   ],
+   [
+    2021,
+    "Int Rev Neurobiol"
+   ],
+   [
+    2021,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2021,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2020,
+    "BMC Psychiatry"
+   ],
+   [
+    2020,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2020,
+    "J Dual Diagn"
+   ],
+   [
+    2019,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2018,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Front Pharmacol"
+   ],
+   [
+    2017,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2017,
+    "Trends Neurosci"
+   ],
+   [
+    2017,
+    "Vitam Horm"
+   ],
+   [
+    2016,
+    "J Basic Clin Physiol Pharmacol"
+   ],
+   [
+    2016,
+    "Curr Addict Rep"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2016,
+    "Neuropsychopharmacology"
+   ]
+  ]
+ },
+ "10.1016/j.neuroimage.2011.02.061": {
+  "pmid": "21371560",
+  "pmcid": null,
+  "cited_by": 37,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2026,
+    "Child Adolesc Psychiatry Ment Health"
+   ],
+   [
+    2025,
+    "Biol Psychiatry Glob Open Sci"
+   ],
+   [
+    2025,
+    "Front Psychol"
+   ],
+   [
+    2025,
+    "Cogn Emot"
+   ],
+   [
+    2024,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2024,
+    "J Neurosci"
+   ],
+   [
+    2023,
+    "Front Hum Neurosci"
+   ],
+   [
+    2023,
+    "Psychol Psychother"
+   ],
+   [
+    2023,
+    "Cereb Cortex"
+   ],
+   [
+    2023,
+    "Psychol Rev"
+   ],
+   [
+    2022,
+    "Cogn Neurodyn"
+   ],
+   [
+    2021,
+    "Front Biosci (Landmark Ed)"
+   ],
+   [
+    2021,
+    "Brain Sci"
+   ],
+   [
+    2021,
+    "Front Behav Neurosci"
+   ],
+   [
+    2022,
+    "Eur J Neurosci"
+   ],
+   [
+    2021,
+    "Neuropsychologia"
+   ],
+   [
+    2020,
+    "Cereb Cortex"
+   ],
+   [
+    2020,
+    "Dev Sci"
+   ],
+   [
+    2020,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2019,
+    "Sci Rep"
+   ],
+   [
+    2018,
+    "Front Hum Neurosci"
+   ],
+   [
+    2018,
+    "PLoS One"
+   ],
+   [
+    2017,
+    "Front Psychol"
+   ],
+   [
+    2018,
+    "Child Dev"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2016,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2016,
+    "Cognit Ther Res"
+   ],
+   [
+    2015,
+    "Acta Psychol (Amst)"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "Genes Brain Behav"
+   ],
+   [
+    2014,
+    "Biol Psychol"
+   ],
+   [
+    2014,
+    "Psychiatry Res"
+   ],
+   [
+    2014,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "Front Behav Neurosci"
+   ],
+   [
+    2012,
+    "Brain Lang"
+   ],
+   [
+    2012,
+    "Brain Behav"
+   ],
+   [
+    2011,
+    "Neuropsychopharmacology"
+   ]
+  ]
+ },
+ "10.1016/j.jad.2014.04.019": {
+  "pmid": "24856553",
+  "pmcid": "PMC4043996",
+  "cited_by": 34,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2026,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2025,
+    "J Pers Med"
+   ],
+   [
+    2024,
+    "Transl Psychiatry"
+   ],
+   [
+    2024,
+    "Clin Psychol Eur"
+   ],
+   [
+    2024,
+    "Psychophysiology"
+   ],
+   [
+    2023,
+    "Biomedicines"
+   ],
+   [
+    2024,
+    "Psychol Med"
+   ],
+   [
+    2023,
+    "Cancers (Basel)"
+   ],
+   [
+    2023,
+    "J Psychiatr Res"
+   ],
+   [
+    2022,
+    null
+   ],
+   [
+    2023,
+    "Psychol Res"
+   ],
+   [
+    2023,
+    "Int J Psychophysiol"
+   ],
+   [
+    2022,
+    "Transl Psychiatry"
+   ],
+   [
+    2021,
+    "Clin Psychol Eur"
+   ],
+   [
+    2021,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2022,
+    "J Pers"
+   ],
+   [
+    2020,
+    "J Clin Med"
+   ],
+   [
+    2020,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2020,
+    "J Affect Disord"
+   ],
+   [
+    2019,
+    "Behav Res Ther"
+   ],
+   [
+    2018,
+    "Nat Rev Neurosci"
+   ],
+   [
+    2018,
+    "Am J Psychiatry"
+   ],
+   [
+    2017,
+    "Clin Neurophysiol"
+   ],
+   [
+    2016,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2016,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2016,
+    "Brain Imaging Behav"
+   ],
+   [
+    2016,
+    "Depress Anxiety"
+   ],
+   [
+    2016,
+    "J Psychiatr Pract"
+   ],
+   [
+    2016,
+    "Curr Opin Psychiatry"
+   ],
+   [
+    2016,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2015,
+    "Biol Psychol"
+   ],
+   [
+    2015,
+    "J Affect Disord"
+   ],
+   [
+    2015,
+    "J Affect Disord"
+   ]
+  ]
+ },
+ "10.1016/j.neuropsychologia.2010.08.001": {
+  "pmid": "20696180",
+  "pmcid": null,
+  "cited_by": 34,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2026,
+    "J Affect Disord"
+   ],
+   [
+    2026,
+    "Psychol Res"
+   ],
+   [
+    2025,
+    "Behav Sci (Basel)"
+   ],
+   [
+    2025,
+    "Neuropsychologia"
+   ],
+   [
+    2024,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2023,
+    "Cogn Behav Ther"
+   ],
+   [
+    2022,
+    "Front Hum Neurosci"
+   ],
+   [
+    2022,
+    "Front Psychol"
+   ],
+   [
+    2022,
+    "Front Psychol"
+   ],
+   [
+    2021,
+    "Front Hum Neurosci"
+   ],
+   [
+    2021,
+    "Front Hum Neurosci"
+   ],
+   [
+    2021,
+    "Front Psychol"
+   ],
+   [
+    2020,
+    "Brain Res"
+   ],
+   [
+    2020,
+    "Exp Brain Res"
+   ],
+   [
+    2019,
+    "Front Hum Neurosci"
+   ],
+   [
+    2018,
+    "PLoS One"
+   ],
+   [
+    2018,
+    "Front Psychol"
+   ],
+   [
+    2018,
+    "J Psycholinguist Res"
+   ],
+   [
+    2017,
+    "Biol Psychol"
+   ],
+   [
+    2017,
+    "Front Hum Neurosci"
+   ],
+   [
+    2017,
+    "Neuropsychologia"
+   ],
+   [
+    2016,
+    "Sci Rep"
+   ],
+   [
+    2016,
+    "J Affect Disord"
+   ],
+   [
+    2015,
+    "Front Psychol"
+   ],
+   [
+    2015,
+    "Behav Brain Sci"
+   ],
+   [
+    2014,
+    "Biol Psychol"
+   ],
+   [
+    2013,
+    "Front Psychol"
+   ],
+   [
+    2013,
+    "PLoS One"
+   ],
+   [
+    2014,
+    "Clin Neurophysiol"
+   ],
+   [
+    2013,
+    "Neuropsychologia"
+   ],
+   [
+    2012,
+    "Neuropsychologia"
+   ],
+   [
+    2012,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2012,
+    "Brain Lang"
+   ]
+  ]
+ },
+ "10.1097/00001756-200403010-00029": {
+  "pmid": "15094517",
+  "pmcid": null,
+  "cited_by": 33,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2023,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2023,
+    "Neurobiol Stress"
+   ],
+   [
+    2019,
+    "Nat Hum Behav"
+   ],
+   [
+    2018,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2017,
+    "Schizophr Bull"
+   ],
+   [
+    2016,
+    "PLoS One"
+   ],
+   [
+    2015,
+    "Comput Math Methods Med"
+   ],
+   [
+    2015,
+    "Eur J Pharmacol"
+   ],
+   [
+    2014,
+    "PLoS One"
+   ],
+   [
+    2015,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2013,
+    "PLoS One"
+   ],
+   [
+    2013,
+    "Neuroinformatics"
+   ],
+   [
+    2013,
+    "Neuroimage"
+   ],
+   [
+    2013,
+    "Psychol Addict Behav"
+   ],
+   [
+    2012,
+    "J Cogn Neurosci"
+   ],
+   [
+    2011,
+    "Neurosurg Clin N Am"
+   ],
+   [
+    2011,
+    "Magn Reson Med"
+   ],
+   [
+    2010,
+    "Exp Clin Psychopharmacol"
+   ],
+   [
+    2010,
+    "Int J Psychophysiol"
+   ],
+   [
+    2010,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2009,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2009,
+    "Mol Pain"
+   ],
+   [
+    2009,
+    "Neuron"
+   ],
+   [
+    2008,
+    "Nat Rev Neurosci"
+   ],
+   [
+    2008,
+    "Neuroimage"
+   ],
+   [
+    2007,
+    "Trends Cogn Sci"
+   ],
+   [
+    2007,
+    "Comput Intell Neurosci"
+   ],
+   [
+    2006,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2006,
+    "Neuroimage"
+   ],
+   [
+    2005,
+    "Acad Radiol"
+   ],
+   [
+    2005,
+    "Neuroimage"
+   ],
+   [
+    2004,
+    "Neurosci Lett"
+   ],
+   [
+    2004,
+    "J Physiol Paris"
+   ]
+  ]
+ },
+ "10.1007/s13365-014-0250-x": {
+  "pmid": "24760360",
+  "pmcid": "PMC4090256",
+  "cited_by": 31,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Curr Opin HIV AIDS"
+   ],
+   [
+    2026,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2023,
+    "Brain Sci"
+   ],
+   [
+    2023,
+    "Psychosom Med"
+   ],
+   [
+    2023,
+    "J Infect Dis"
+   ],
+   [
+    2022,
+    "Cell Rep"
+   ],
+   [
+    2021,
+    "Front Cell Neurosci"
+   ],
+   [
+    2021,
+    "J Neurovirol"
+   ],
+   [
+    2021,
+    "Front Neurol"
+   ],
+   [
+    2021,
+    "Curr Top Behav Neurosci"
+   ],
+   [
+    2020,
+    "J Neurovirol"
+   ],
+   [
+    2020,
+    "J Neuroimmune Pharmacol"
+   ],
+   [
+    2019,
+    "J Acquir Immune Defic Syndr"
+   ],
+   [
+    2018,
+    "Front Pharmacol"
+   ],
+   [
+    2019,
+    "Addict Biol"
+   ],
+   [
+    2018,
+    "AIDS"
+   ],
+   [
+    2018,
+    "Curr HIV Res"
+   ],
+   [
+    2017,
+    "Front Neurol"
+   ],
+   [
+    2017,
+    "J Neurovirol"
+   ],
+   [
+    2017,
+    "Drug Alcohol Depend"
+   ],
+   [
+    2017,
+    "Neurobiol Dis"
+   ],
+   [
+    2016,
+    "Curr HIV/AIDS Rep"
+   ],
+   [
+    2017,
+    "J Clin Exp Neuropsychol"
+   ],
+   [
+    2016,
+    "J Neurovirol"
+   ],
+   [
+    2016,
+    "Neurobiol Dis"
+   ],
+   [
+    2016,
+    "J Clin Exp Neuropsychol"
+   ],
+   [
+    2016,
+    "Neurobiol Dis"
+   ],
+   [
+    2015,
+    "Rev Gaucha Enferm"
+   ],
+   [
+    2015,
+    "Curr HIV Res"
+   ],
+   [
+    2014,
+    "Curr Addict Rep"
+   ]
+  ]
+ },
+ "10.1177/0269881114548436": {
+  "pmid": "25237122",
+  "pmcid": "PMC5613932",
+  "cited_by": 29,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    null
+   ],
+   [
+    2025,
+    "CNS Neurosci Ther"
+   ],
+   [
+    2024,
+    "Psychopharmacology (Berl)"
+   ],
+   [
+    2024,
+    "Biomedicines"
+   ],
+   [
+    2024,
+    "Trends Neurosci"
+   ],
+   [
+    2023,
+    "J Neuroendocrinol"
+   ],
+   [
+    2023,
+    "Neuroimage Clin"
+   ],
+   [
+    2022,
+    "Exp Neurol"
+   ],
+   [
+    2022,
+    null
+   ],
+   [
+    2022,
+    "Brain Imaging Behav"
+   ],
+   [
+    2022,
+    "Br J Clin Pharmacol"
+   ],
+   [
+    2021,
+    "J Psychiatry Neurosci"
+   ],
+   [
+    2021,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2021,
+    "J Neuroimaging"
+   ],
+   [
+    2021,
+    "Fac Rev"
+   ],
+   [
+    2021,
+    "Cell Mol Neurobiol"
+   ],
+   [
+    2020,
+    "Drug Saf"
+   ],
+   [
+    2019,
+    "J Gen Intern Med"
+   ],
+   [
+    2019,
+    "ACS Pharmacol Transl Sci"
+   ],
+   [
+    2019,
+    "Neuroscience"
+   ],
+   [
+    2019,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2018,
+    "CNS Neurosci Ther"
+   ],
+   [
+    2017,
+    "Clin J Pain"
+   ],
+   [
+    2018,
+    "Addict Biol"
+   ],
+   [
+    2017,
+    "Clin Transl Gastroenterol"
+   ],
+   [
+    2016,
+    "Front Neurosci"
+   ],
+   [
+    2016,
+    "Sci Rep"
+   ],
+   [
+    2015,
+    "Drug Des Devel Ther"
+   ]
+  ]
+ },
+ "10.1016/j.biopsycho.2014.06.004": {
+  "pmid": "24978315",
+  "pmcid": "PMC4361061",
+  "cited_by": 28,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2023,
+    "Brain Sci"
+   ],
+   [
+    2023,
+    "Cogn Emot"
+   ],
+   [
+    2022,
+    "Cogn Emot"
+   ],
+   [
+    2021,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2023,
+    "Neuroscientist"
+   ],
+   [
+    2021,
+    "Behav Res Ther"
+   ],
+   [
+    2021,
+    "Int J Environ Res Public Health"
+   ],
+   [
+    2021,
+    "Biol Psychol"
+   ],
+   [
+    2021,
+    "Neuroimage"
+   ],
+   [
+    2021,
+    "Neuropsychologia"
+   ],
+   [
+    2021,
+    "Neuroimage"
+   ],
+   [
+    2018,
+    "Biol Psychol"
+   ],
+   [
+    2018,
+    "J Abnorm Child Psychol"
+   ],
+   [
+    2018,
+    "J Psychiatr Res"
+   ],
+   [
+    2018,
+    "Biol Psychol"
+   ],
+   [
+    2018,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2020,
+    "Neuropsychologia"
+   ],
+   [
+    2017,
+    "Trends Neurosci"
+   ],
+   [
+    2017,
+    "Bipolar Disord"
+   ],
+   [
+    2017,
+    "Biol Psychol"
+   ],
+   [
+    2017,
+    "Neuroimage Clin"
+   ],
+   [
+    2017,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2017,
+    "Eur Child Adolesc Psychiatry"
+   ],
+   [
+    2016,
+    "Psychiatry Res"
+   ],
+   [
+    2016,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2016,
+    "Exp Biol Med (Maywood)"
+   ],
+   [
+    2015,
+    "Brain Connect"
+   ]
+  ]
+ },
+ "10.1016/j.bbr.2015.03.035": {
+  "pmid": "25819422",
+  "pmcid": "PMC4424059",
+  "cited_by": 28,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2024,
+    "Commun Biol"
+   ],
+   [
+    2023,
+    "J Physiol Sci"
+   ],
+   [
+    2023,
+    "Biol Psychiatry Glob Open Sci"
+   ],
+   [
+    2022,
+    "Elife"
+   ],
+   [
+    2022,
+    "J Affect Disord"
+   ],
+   [
+    2021,
+    "Neuroimage"
+   ],
+   [
+    2022,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2021,
+    null
+   ],
+   [
+    2021,
+    "Transl Psychiatry"
+   ],
+   [
+    2021,
+    "Cogn Affect Behav Neurosci"
+   ],
+   [
+    2021,
+    "Behav Brain Res"
+   ],
+   [
+    2020,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2020,
+    "Sci Rep"
+   ],
+   [
+    2020,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2020,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2019,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2020,
+    "Psychophysiology"
+   ],
+   [
+    2018,
+    "Neuroimage"
+   ],
+   [
+    2018,
+    "Trends Cogn Sci"
+   ],
+   [
+    2017,
+    null
+   ],
+   [
+    2018,
+    "Psychophysiology"
+   ],
+   [
+    2017,
+    "Neurosci Lett"
+   ],
+   [
+    2017,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2017,
+    "Psychophysiology"
+   ],
+   [
+    2017,
+    "Front Hum Neurosci"
+   ],
+   [
+    2016,
+    "PLoS One"
+   ],
+   [
+    2016,
+    "J Pharmacol Exp Ther"
+   ],
+   [
+    2015,
+    "Psychiatry Res"
+   ]
+  ]
+ },
+ "10.1093/scan/nsv146": {
+  "pmid": "26634281",
+  "pmcid": "PMC4814792",
+  "cited_by": 27,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Dialogues Clin Neurosci"
+   ],
+   [
+    2026,
+    "Transl Psychiatry"
+   ],
+   [
+    2025,
+    "Depress Anxiety"
+   ],
+   [
+    2025,
+    "Int J Psychophysiol"
+   ],
+   [
+    2024,
+    "Front Neurol"
+   ],
+   [
+    2023,
+    "Thorax"
+   ],
+   [
+    2022,
+    "Biomark Neuropsychiatry"
+   ],
+   [
+    2023,
+    "Psychol Med"
+   ],
+   [
+    2022,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2022,
+    "Psychol Med"
+   ],
+   [
+    2020,
+    "F1000Res"
+   ],
+   [
+    2020,
+    null
+   ],
+   [
+    2020,
+    "J Affect Disord"
+   ],
+   [
+    2019,
+    "J Behav Ther Exp Psychiatry"
+   ],
+   [
+    2019,
+    "Curr Opin Psychiatry"
+   ],
+   [
+    2018,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2018,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2018,
+    "J Abnorm Child Psychol"
+   ],
+   [
+    2019,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2018,
+    "J Psychiatr Res"
+   ],
+   [
+    2018,
+    "Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Neuroimage Clin"
+   ],
+   [
+    2017,
+    "Biol Psychol"
+   ],
+   [
+    2017,
+    "Neuroimage Clin"
+   ],
+   [
+    2017,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Prog Neuropsychopharmacol Biol Psychiatry"
+   ],
+   [
+    2017,
+    "Eur Child Adolesc Psychiatry"
+   ]
+  ]
+ },
+ "10.1016/j.bpsc.2015.09.006": {
+  "pmid": "29560894",
+  "pmcid": null,
+  "cited_by": 25,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2026,
+    "Child Psychiatry Hum Dev"
+   ],
+   [
+    2026,
+    "Brain Imaging Behav"
+   ],
+   [
+    2025,
+    "Discov Ment Health"
+   ],
+   [
+    2025,
+    "Brain Sci"
+   ],
+   [
+    2024,
+    "Brain Sci"
+   ],
+   [
+    2023,
+    "Imaging Neurosci (Camb)"
+   ],
+   [
+    2023,
+    "Transl Psychiatry"
+   ],
+   [
+    2023,
+    "Psychoneuroendocrinology"
+   ],
+   [
+    2023,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2022,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2023,
+    "Cerebellum"
+   ],
+   [
+    2021,
+    "Front Psychol"
+   ],
+   [
+    2021,
+    "Psychiatry Res"
+   ],
+   [
+    2021,
+    "Brain Sci"
+   ],
+   [
+    2021,
+    "J Psychiatr Res"
+   ],
+   [
+    2020,
+    "Curr Psychiatry Rep"
+   ],
+   [
+    2020,
+    "Front Psychiatry"
+   ],
+   [
+    2020,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2020,
+    "Psychol Med"
+   ],
+   [
+    2019,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2019,
+    "Neuropharmacology"
+   ],
+   [
+    2018,
+    "J Neuropsychiatry Clin Neurosci"
+   ],
+   [
+    2018,
+    "Int J Neuropsychopharmacol"
+   ],
+   [
+    2017,
+    "Curr Behav Neurosci Rep"
+   ]
+  ]
+ },
+ "10.1371/journal.pone.0068884": {
+  "pmid": "23922638",
+  "pmcid": "PMC3688684",
+  "cited_by": 23,
+  "is_open_access": true,
+  "in_epmc": true,
+  "citations": [
+   [
+    2026,
+    "Neuroimage"
+   ],
+   [
+    2025,
+    "Healthcare (Basel)"
+   ],
+   [
+    2023,
+    "Psychol Belg"
+   ],
+   [
+    2023,
+    "Cereb Cortex"
+   ],
+   [
+    2023,
+    "Br J Psychol"
+   ],
+   [
+    2022,
+    "Brain Connect"
+   ],
+   [
+    2021,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2021,
+    "Brain Topogr"
+   ],
+   [
+    2021,
+    "Brain Cogn"
+   ],
+   [
+    2020,
+    null
+   ],
+   [
+    2021,
+    "Sci China Life Sci"
+   ],
+   [
+    2020,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2019,
+    "Psychiatry Res Neuroimaging"
+   ],
+   [
+    2018,
+    "Eur J Neurosci"
+   ],
+   [
+    2018,
+    "Soc Neurosci"
+   ],
+   [
+    2018,
+    "Front Hum Neurosci"
+   ],
+   [
+    2017,
+    "Front Hum Neurosci"
+   ],
+   [
+    2017,
+    "PLoS One"
+   ],
+   [
+    2017,
+    "Exp Brain Res"
+   ],
+   [
+    2017,
+    "Hum Brain Mapp"
+   ],
+   [
+    2016,
+    "Soc Cogn Affect Neurosci"
+   ],
+   [
+    2015,
+    "Neuropsychologia"
+   ],
+   [
+    2013,
+    "Front Neurosci"
+   ]
+  ]
+ },
+ "10.1016/j.jad.2010.12.011": {
+  "pmid": "21256599",
+  "pmcid": null,
+  "cited_by": 22,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2026,
+    null
+   ],
+   [
+    2021,
+    "Psychol Bull"
+   ],
+   [
+    2021,
+    "Brain Sci"
+   ],
+   [
+    2020,
+    "Brain Sci"
+   ],
+   [
+    2020,
+    "Cereb Cortex"
+   ],
+   [
+    2020,
+    "Psychiatry Res"
+   ],
+   [
+    2019,
+    "BMC Psychiatry"
+   ],
+   [
+    2020,
+    "Psychol Med"
+   ],
+   [
+    2017,
+    "Epilepsy Behav"
+   ],
+   [
+    2018,
+    "Psychol Res"
+   ],
+   [
+    2016,
+    "Cognit Ther Res"
+   ],
+   [
+    2016,
+    "Dev Cogn Neurosci"
+   ],
+   [
+    2015,
+    "Psychiatry Res"
+   ],
+   [
+    2015,
+    "Front Psychol"
+   ],
+   [
+    2015,
+    "Psychol Med"
+   ],
+   [
+    2015,
+    "Curr Opin Neurobiol"
+   ],
+   [
+    2015,
+    "Cogn Neurodyn"
+   ],
+   [
+    2014,
+    "Cogn Neurodyn"
+   ],
+   [
+    2014,
+    "Psychol Med"
+   ],
+   [
+    2013,
+    "Expert Rev Neurother"
+   ],
+   [
+    2012,
+    "Psychiatry Res"
+   ],
+   [
+    2012,
+    "Biol Psychol"
+   ]
+  ]
+ },
+ "10.1097/wnr.0000000000000210": {
+  "pmid": "25003950",
+  "pmcid": "PMC4371777",
+  "cited_by": 14,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2025,
+    "Neuroimage Clin"
+   ],
+   [
+    2023,
+    "Brain Sci"
+   ],
+   [
+    2022,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2022,
+    "Psychiatr Genet"
+   ],
+   [
+    2021,
+    "Front Genet"
+   ],
+   [
+    2021,
+    "Biol Psychol"
+   ],
+   [
+    2020,
+    "Neurosci Conscious"
+   ],
+   [
+    2019,
+    "Nurs Clin North Am"
+   ],
+   [
+    2019,
+    "Proc Natl Acad Sci U S A"
+   ],
+   [
+    2016,
+    "Neurosci Biobehav Rev"
+   ],
+   [
+    2016,
+    "Biol Psychiatry Cogn Neurosci Neuroimaging"
+   ],
+   [
+    2016,
+    "Neuroimage"
+   ],
+   [
+    2015,
+    "J Child Adolesc Psychopharmacol"
+   ],
+   [
+    2015,
+    "Eur Psychiatry"
+   ]
+  ]
+ },
+ "10.1007/s00213-014-3592-4": {
+  "pmid": "24800897",
+  "pmcid": "PMC6720110",
+  "cited_by": 14,
+  "is_open_access": false,
+  "in_epmc": true,
+  "citations": [
+   [
+    2023,
+    "Anaesthesia"
+   ],
+   [
+    2023,
+    "J Pediatr Nurs"
+   ],
+   [
+    2022,
+    "Drug Des Devel Ther"
+   ],
+   [
+    2022,
+    "Brain Imaging Behav"
+   ],
+   [
+    2021,
+    "Curr Addict Rep"
+   ],
+   [
+    2020,
+    "Drug Saf"
+   ],
+   [
+    2020,
+    "Br J Anaesth"
+   ],
+   [
+    2019,
+    "Front Behav Neurosci"
+   ],
+   [
+    2019,
+    "Br J Anaesth"
+   ],
+   [
+    2018,
+    "Front Neurosci"
+   ],
+   [
+    2019,
+    "Eur Neuropsychopharmacol"
+   ],
+   [
+    2019,
+    "Neuropsychopharmacology"
+   ],
+   [
+    2018,
+    "Br J Pharmacol"
+   ],
+   [
+    2015,
+    "Behav Pharmacol"
+   ]
+  ]
+ },
+ "10.1037/a0029025": {
+  "pmid": "22732055",
+  "pmcid": null,
+  "cited_by": 13,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2024,
+    "Sci Rep"
+   ],
+   [
+    2021,
+    "Arch Sex Behav"
+   ],
+   [
+    2019,
+    "Drug Alcohol Depend"
+   ],
+   [
+    2020,
+    "Addict Biol"
+   ],
+   [
+    2018,
+    "Anxiety Stress Coping"
+   ],
+   [
+    2019,
+    "Addict Behav"
+   ],
+   [
+    2019,
+    "Clin Psychol Rev"
+   ],
+   [
+    2018,
+    "PLoS One"
+   ],
+   [
+    2017,
+    "Addict Behav Rep"
+   ],
+   [
+    2015,
+    "J Behav Ther Exp Psychiatry"
+   ],
+   [
+    2015,
+    "J Behav Ther Exp Psychiatry"
+   ],
+   [
+    2015,
+    "Addict Behav"
+   ],
+   [
+    2014,
+    "Alcohol Clin Exp Res"
+   ]
+  ]
+ },
+ "10.1080/17470910801903530": {
+  "pmid": "18633832",
+  "pmcid": null,
+  "cited_by": 12,
+  "is_open_access": false,
+  "in_epmc": false,
+  "citations": [
+   [
+    2024,
+    "Open Med (Wars)"
+   ],
+   [
+    2024,
+    "Brain Imaging Behav"
+   ],
+   [
+    2015,
+    "Eur J Psychol"
+   ],
+   [
+    2015,
+    "Int J Psychophysiol"
+   ],
+   [
+    2014,
+    "Nat Rev Neurosci"
+   ],
+   [
+    2013,
+    "Front Neurosci"
+   ],
+   [
+    2013,
+    "Sci Rep"
+   ],
+   [
+    2011,
+    "Neuroscientist"
+   ],
+   [
+    2011,
+    "Ann N Y Acad Sci"
+   ],
+   [
+    2011,
+    "Neuroimage"
+   ],
+   [
+    2011,
+    "Neurosci Res"
+   ],
+   [
+    2009,
+    "Brain"
+   ]
+  ]
+ }
+}

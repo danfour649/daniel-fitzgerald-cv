@@ -1,0 +1,599 @@
+{
+ "_note": "Hand-maintained CV content. Publications are generated from data/publications.seed.json + data/raw/.",
+ "profile": {
+  "name": "Daniel A. Fitzgerald",
+  "given": "Daniel",
+  "family": "Fitzgerald",
+  "initials": "DA",
+  "headline": "Affective neuroscience & neuroimaging researcher, 2001–2016 · now a senior data engineer",
+  "location": "Fredericton, New Brunswick, Canada",
+  "email": "danfour@gmail.com",
+  "orcid": "0009-0005-2320-1248",
+  "openalex": "A5046152635",
+  "pubmed_query": "Fitzgerald DA[au] AND (Phan KL[au] OR Tendolkar I[au] OR Posse S[au] OR Klumpp H[au] OR Becker ES[au])",
+  "languages": [
+   "English",
+   "French"
+  ]
+ },
+ "links": [
+  {
+   "label": "ORCID",
+   "id": "0009-0005-2320-1248",
+   "url": "https://orcid.org/0009-0005-2320-1248",
+   "kind": "orcid"
+  },
+  {
+   "label": "Google Scholar",
+   "url": "https://scholar.google.ca/citations?user=zl0ceKAAAAAJ",
+   "kind": "scholar"
+  },
+  {
+   "label": "Web of Science",
+   "id": "RQU-8144-2026",
+   "url": "https://www.webofscience.com/wos/author/record/RQU-8144-2026",
+   "kind": "wos"
+  },
+  {
+   "label": "Scopus",
+   "id": "7202364377",
+   "url": "https://www.scopus.com/authid/detail.uri?authorId=7202364377",
+   "kind": "scopus"
+  },
+  {
+   "label": "OpenAlex",
+   "id": "A5046152635",
+   "url": "https://openalex.org/authors/A5046152635",
+   "kind": "openalex"
+  },
+  {
+   "label": "Semantic Scholar",
+   "url": "https://www.semanticscholar.org/author/15515970",
+   "kind": "s2"
+  },
+  {
+   "label": "ResearchGate",
+   "url": "https://www.researchgate.net/profile/Daniel-Fitzgerald-9",
+   "kind": "researchgate"
+  },
+  {
+   "label": "Academia.edu",
+   "url": "https://newbrunswick.academia.edu/DanielFitzgerald",
+   "kind": "academia"
+  },
+  {
+   "label": "Research.com",
+   "url": "https://research.com/u/daniel-a-fitzgerald",
+   "kind": "researchcom"
+  },
+  {
+   "label": "GitHub",
+   "id": "danfour649",
+   "url": "https://github.com/danfour649",
+   "kind": "github"
+  }
+ ],
+ "ventures": [
+  {
+   "label": "NB Tech News",
+   "url": "https://nbtechnews.ca"
+  },
+  {
+   "label": "Crustacean Software",
+   "url": "https://crustaceansoftware.ca"
+  },
+  {
+   "label": "A&O Enterprises",
+   "url": "https://aoenterprises.ca"
+  }
+ ],
+ "reported_metrics": [
+  {
+   "source": "Google Scholar",
+   "citations": 7207,
+   "h_index": 39,
+   "url": "https://scholar.google.ca/citations?user=zl0ceKAAAAAJ",
+   "note": "as reported on the profile; includes non-journal items"
+  }
+ ],
+ "education": [
+  {
+   "start": "2015",
+   "end": "2019",
+   "degree": "Bachelor of Computer Science",
+   "org": "University of New Brunswick",
+   "city": "Fredericton, NB"
+  },
+  {
+   "start": "2004-12",
+   "end": "2006-03",
+   "degree": "Graham School of General Studies",
+   "org": "University of Chicago",
+   "city": "Chicago, IL"
+  },
+  {
+   "start": "1997-09",
+   "end": "2001-07",
+   "degree": "Bachelor of Science (Biology)",
+   "org": "University of New Brunswick",
+   "city": "Fredericton, NB"
+  }
+ ],
+ "positions": [
+  {
+   "start": "2017",
+   "end": null,
+   "title": "Software developer → senior data engineer",
+   "org": "Industry (Accreon Inc. from 2017)",
+   "city": "Fredericton, NB",
+   "lat": 45.9636,
+   "lon": -66.6431,
+   "track": "industry",
+   "text": "Software development and data engineering, including healthcare-testing software, Oracle/SQL data systems, and online-learning and apprenticeship-management platforms."
+  },
+  {
+   "start": "2012-02",
+   "end": "2015",
+   "title": "Research Specialist in Health Sciences",
+   "org": "University of Illinois at Chicago",
+   "city": "Chicago, IL",
+   "lat": 41.8708,
+   "lon": -87.6505,
+   "track": "research",
+   "text": "Designed and ran the technical resources and training for behavioural and brain-based research in anxious patients and healthy controls in Dr. K. Luan Phan’s laboratory, using EEG, fMRI, conditioned fear and psychophysiology. Initiated collaborations across UIC Psychiatry and Psychology and abroad."
+  },
+  {
+   "start": "2011-11",
+   "end": "2012-02",
+   "title": "Lecturer in Clinical Psychology",
+   "org": "Radboud University Nijmegen",
+   "city": "Nijmegen, Netherlands",
+   "lat": 51.8126,
+   "lon": 5.8372,
+   "track": "research",
+   "text": "Supervised master’s and bachelor’s theses (study design, analysis, presentation and writing); collaborated on ongoing EEG and behavioural studies and wrote up earlier studies for publication."
+  },
+  {
+   "start": "2006-11",
+   "end": "2011-11",
+   "title": "Junior Researcher, Behavioural Science Institute",
+   "org": "Radboud University Nijmegen",
+   "city": "Nijmegen, Netherlands",
+   "lat": 51.8126,
+   "lon": 5.8372,
+   "track": "research",
+   "text": "Behavioural and functional MRI studies of how induced mood and depression shape memory, interpretation and face processing."
+  },
+  {
+   "start": "2004-08",
+   "end": "2006-10",
+   "title": "Senior Research Coordinator",
+   "org": "University of Chicago",
+   "city": "Chicago, IL",
+   "lat": 41.7886,
+   "lon": -87.5987,
+   "track": "research",
+   "text": "Coordinated Dr. K. Luan Phan’s research programme: imaging, behavioural and pharmacological studies of social anxiety and intermittent explosive disorder."
+  },
+  {
+   "start": "2001-07",
+   "end": "2004-07",
+   "title": "Research Assistant",
+   "org": "Wayne State University",
+   "city": "Detroit, MI",
+   "lat": 42.3591,
+   "lon": -83.0665,
+   "track": "research",
+   "text": "Functional MRI (including real-time fMRI at 4 Tesla), volumetric MRI and MR spectroscopy studies of paediatric obsessive-compulsive disorder, social anxiety disorder, mood induction and driver distraction."
+  }
+ ],
+ "workshops": [
+  {
+   "date": "2011-08",
+   "title": "Implicit behavioural measures: from theory to practice",
+   "org": "Maranatha Christian University",
+   "city": "Bandung, Indonesia",
+   "days": "August 8–12, 2011"
+  }
+ ],
+ "skills": {
+  "Neuroimaging": [
+   "Functional MRI (block, event-related, real-time)",
+   "Multi-echo EPI at 4 Tesla",
+   "1H-MR spectroscopy",
+   "Diffusion & volumetric MRI",
+   "Resting-state connectivity"
+  ],
+  "Psychophysiology": [
+   "EEG / ERP",
+   "Conditioned fear",
+   "Psychophysical experimentation"
+  ],
+  "Paradigms": [
+   "Emotion regulation & reappraisal",
+   "Facial affect processing",
+   "Mood induction",
+   "Pharmaco-fMRI",
+   "Treatment-response prediction (CBT, SSRI)"
+  ],
+  "Data & software": [
+   "SPSS",
+   "MATLAB",
+   "SigmaPlot",
+   "Python",
+   "R",
+   "SQL / Oracle",
+   "Java & JavaScript"
+  ]
+ },
+ "conferences": [
+  {
+   "authors": "Fitzgerald, D. A., Wardle, M. C., Sripada, C. S., & Luan Phan, K",
+   "month": "November",
+   "year": 2013,
+   "title": "Aberrant neural processing of reputation during an economic exchange game in generalized social anxiety disorder",
+   "kind": "Poster",
+   "meeting": "43rd annual meeting of the Society for Neuroscience",
+   "location": "San Diego, CA, USA",
+   "society": "SfN",
+   "first_author": true
+  },
+  {
+   "authors": "Fitzgerald, D.A., Rinck, M., Arnold, J., Tendolkar, I., Eling, P.A.T.M., Speckens, A.E.M., Becker, E. S",
+   "month": "June",
+   "year": 2010,
+   "title": "Biased interpretation and memory for depression-relevant ambiguous scenarios in depression",
+   "kind": "Poster",
+   "meeting": "6th World Congress of Behavioral and Cognitive Therapies",
+   "location": "Boston, MA, USA",
+   "society": "WCBCT",
+   "first_author": true
+  },
+  {
+   "authors": "Arnold, J.F., Fitzgerald, D.A., Rijpkema, M., Rinck, M., Becker, E., Eling P.A.T.M., Fernandez G., Speckens, A., Tendolkar, I",
+   "month": "May",
+   "year": 2009,
+   "title": "Over-Activation of the Amygdala During Memory Formation for Emotional Words in Patients Recovered From Depression",
+   "kind": "Poster",
+   "meeting": "64th annual meeting of the Society of Biological Psychiatry",
+   "location": "Vancouver, BC, Canada",
+   "society": "SOBP",
+   "first_author": false
+  },
+  {
+   "authors": "Fitzgerald, D., Arnold, J.F., Becker, E.S., Speckens, A.E.M., Rinck, M., Tendolkar, I",
+   "month": "April",
+   "year": 2009,
+   "title": "How mood challenges emotional memory formation: an FMRI investigation",
+   "kind": "Talk",
+   "meeting": "37 annual Netherlands association for psychiatry",
+   "location": "Groningen, Netherlands",
+   "society": "NVvP",
+   "first_author": true
+  },
+  {
+   "authors": "Arnold, J.F., Fitzgerald, D., Rinck, M., Becker, E.S., Speckens, A.E.M., Tendolkar, I",
+   "month": "April",
+   "year": 2009,
+   "title": "Even a perceptual implicit memory task is not immune against emotional enhancement",
+   "kind": "Talk",
+   "meeting": "37 annual Netherlands association for psychiatry",
+   "location": "Groningen, Netherlands",
+   "society": "NVvP",
+   "first_author": false
+  },
+  {
+   "authors": "Vissers, C.Th.W.M., Virgillito, D., Fitzgerald, D., Speckens, A.E.M., Tendolkar, I., van Oostrom, I., & Chwilla, D.J",
+   "month": "March",
+   "year": 2009,
+   "title": "Mood affects syntactic processing: evidence from P600",
+   "kind": "Poster",
+   "meeting": "16th Annual Cognitive Neuroscience Society Meeting",
+   "location": "San Francisco, CA, USA",
+   "society": "CNS",
+   "first_author": false
+  },
+  {
+   "authors": "Chwilla, D.J., Vissers, C., Virgillito, D., Fitzgerald, D., Speckens, A.E.M., & Tendolkar, I",
+   "month": "March",
+   "year": 2009,
+   "title": "Mood affects semantic processing: Evidence from N400",
+   "kind": "Poster",
+   "meeting": "16th annual Cognitive Neuroscience Society meeting",
+   "location": "San Francisco, CA, USA",
+   "society": "CNS",
+   "first_author": false
+  },
+  {
+   "authors": "Fitzgerald, D.A., Arnold, J. F., Becker, E., Speckens, A., Rinck, M., Rijpkema, M., Fernandez, G., Tendolkar, I",
+   "month": "November",
+   "year": 2008,
+   "title": "How mood challenges emotional memory formation: an fMRI investigation",
+   "kind": "Poster",
+   "meeting": "38th annual meeting of the Society for Neuroscience",
+   "location": "Washington, DC, USA",
+   "society": "SfN",
+   "first_author": true
+  },
+  {
+   "authors": "Fitzgerald, D.A",
+   "month": "July",
+   "year": 2008,
+   "title": "Interpretation and memory for ambiguous scenarios in depression",
+   "kind": "Presentation",
+   "meeting": "36th annual British Association for Behavioural and Cognitive Psychotherapies conference",
+   "location": "Edinburgh, UK",
+   "society": "BABCP",
+   "first_author": true
+  },
+  {
+   "authors": "Monteleone, G., Phan, K.L., Fitzgerald, D.A., Irick, J.S., Hawkley, L.C., Cacioppo, J.T",
+   "month": "October",
+   "year": 2006,
+   "title": "Can lying be diagnosed using fMRI?",
+   "kind": "Poster",
+   "meeting": "46th annual meeting of the Society for Psychophysiological Research",
+   "location": "Vancouver, BC, Canada",
+   "society": "SPR",
+   "first_author": false
+  },
+  {
+   "authors": "McCloskey, M.S., Coccaro, E.F., Fitzgerald, D.A., Angstadt, M., Berman, M.E., Lee, R, & Phan, K.L",
+   "month": "June",
+   "year": 2006,
+   "title": "Neural activation to emotionally negative pictures among patients with Intermittent Explosive Disorder: An fMRI Study",
+   "kind": "Poster",
+   "meeting": "12th Annual meeting for the Organization for Human Brain Mapping",
+   "location": "Florence, Italy",
+   "society": "OHBM",
+   "first_author": false
+  },
+  {
+   "authors": "Coccaro, E.F., Peng, H., Arfanakis, K., Fitzgerald, D.A., Phan, K.L",
+   "month": "May",
+   "year": 2006,
+   "title": "DTI Studies in Intermittent Explosive Disorder",
+   "kind": "Poster",
+   "meeting": "61st annual convention for the Society of Biological Psychiatry",
+   "location": "Toronto, ON, Canada",
+   "society": "SOBP",
+   "first_author": false
+  },
+  {
+   "authors": "Peng, H., Arfanakis, K., Fitzgerald, D.A., Phan, K.L., Coccaro, E.L",
+   "month": "May",
+   "year": 2006,
+   "title": "Diffusion Tensor MRI in Intermittent Explosive Disorder",
+   "kind": "Poster",
+   "meeting": "14th scientific meeting for the International Society for Magnetic Resonance in Medicine",
+   "location": "Seattle, WA, USA",
+   "society": "ISMRM",
+   "first_author": false
+  },
+  {
+   "authors": "Lee, R., Phan, K.L., Angstadt, M., Fitzgerald, D.A., Klock, A., McCloskey, M.S., Coccaro, E.F",
+   "month": "December",
+   "year": 2005,
+   "title": "Effects of Childhood Trauma and Acute Lorazepam on Fear-Related Cortico-Limbic Brain Reactivity: A Pilot Pharmacological fMRI Study",
+   "kind": "Poster",
+   "meeting": "44th annual meeting of the American College of Neuropsychopharmacology",
+   "location": "Waikoloa, HI, USA",
+   "society": "ACNP",
+   "first_author": false
+  },
+  {
+   "authors": "Phan, K.L., Angstadt, M., Fitzgerald, D.A., Nathan, P.J., Lee, R., Coccaro, E.F",
+   "month": "December",
+   "year": 2005,
+   "title": "Region and Emotion Specific Effects of Lorazepam on Neural Responses to Facial Displays of Affect",
+   "kind": "Poster",
+   "meeting": "44th annual meeting of the American College of Neuropsychopharmacology",
+   "location": "Waikoloa, HI, USA",
+   "society": "ACNP",
+   "first_author": false
+  },
+  {
+   "authors": "Coccaro, E.F., McCloskey, M.S., Fitzgerald, D.A., Phan, K.L",
+   "month": "December",
+   "year": 2005,
+   "title": "Cortico-Limbic Responses to Harsh Faces in Patients with Impulsive Aggression: An fMRI Study",
+   "kind": "Poster",
+   "meeting": "44th annual meeting of the American College of Neuropsychopharmacology",
+   "location": "Waikoloa, HI, USA",
+   "society": "ACNP",
+   "first_author": false
+  },
+  {
+   "authors": "Phan, K.L., Fitzgerald, D.A., Gao, K., Moore, G.J., Tancer, M.E., Posse, S",
+   "month": "December",
+   "year": 2004,
+   "title": "Real-time fMRI of cortico-limbic activity during emotional processing",
+   "kind": "Poster",
+   "meeting": "43rd annual meeting of the American College of Neuropsychopharmacology",
+   "location": "San Juan, Puerto Rico",
+   "society": "ACNP",
+   "first_author": false
+  },
+  {
+   "authors": "Behen, M.E., Solomon, K., Phan, K.L., Makki, M., Fitzgerald, D.A., Muzik, O., Juhasz, C., Jagadeesan, B.D., Chugani, D.C., Chugani, H.T",
+   "month": "October",
+   "year": 2004,
+   "title": "Brain activation during emotional face recognition in children with early social deprivation",
+   "kind": "Poster",
+   "meeting": "129th Annual Meeting of the American Neurological Association",
+   "location": "Toronto, ON, Canada",
+   "society": "ANA",
+   "first_author": false
+  },
+  {
+   "authors": "Johanson, C., Fitzgerald, D.A., Kilbey, M., Posse, S., Phan, K.L., Greenwald, M",
+   "month": "June",
+   "year": 2004,
+   "title": "Brain activation patterns related to nicotine craving using fMRI",
+   "kind": "Poster",
+   "meeting": "66th annual meeting of the College on problems of drug dependence",
+   "location": "San Juan, Puerto Rico",
+   "society": "CPDD",
+   "first_author": false
+  },
+  {
+   "authors": "Fitzgerald, D.A., Posse, S., Nathan, P.J., Moore, G.J., Tancer, M.E., Phan, K.L",
+   "month": "June",
+   "year": 2004,
+   "title": "Neural Substrates of Self-Induced Disgust via Emotional Recall and Imagery",
+   "kind": "Poster",
+   "meeting": "10th annual Human Brain Mapping conference",
+   "location": "Budapest, Hungary",
+   "society": "OHBM",
+   "first_author": true
+  },
+  {
+   "authors": "Ziemlewicz, T.J., Fitzgerald, D.A., Green, C., Magalhaes, A., Phan, K.L",
+   "month": "June",
+   "year": 2004,
+   "title": "Detecting the Neural Substrates of Intentional Deception with Trial-related fMRI",
+   "kind": "Poster",
+   "meeting": "10th annual Human Brain Mapping conference",
+   "location": "Budapest, Hungary",
+   "society": "OHBM",
+   "first_author": false
+  },
+  {
+   "authors": "Chiang, Y.R., Hsieh, L., Graydon, F.X., Young, R., Green, C., Fitzgerald, D.A., Macmillan, S., Ash, L., Posse, S",
+   "month": "April",
+   "year": 2004,
+   "title": "Neural Correlates of Event Detection and Distraction during a Driving Task using Event Related fMRI",
+   "kind": "Poster",
+   "meeting": "11th Annual Cognitive Neuroscience Society Meeting",
+   "location": "San Francisco, CA, USA",
+   "society": "CNS",
+   "first_author": false
+  },
+  {
+   "authors": "Phan, K.L., Fitzgerald, D.A., Posse, S., Uhde, T., Moore, G.J., Tancer, M.E., Nathan, P.J",
+   "month": "April",
+   "year": 2004,
+   "title": "Neural Substrates of Cognitive Regulation of Negative Emotion",
+   "kind": "Poster",
+   "meeting": "59th annual meeting of the Society of Biological Psychiatry",
+   "location": "New York, NY, USA",
+   "society": "SOBP",
+   "first_author": false
+  },
+  {
+   "authors": "Graydon, F.X., Young, R.A., Fitzgerald, D.A., Hsieh, L., Macmillan, S., Green, C., Posse, S",
+   "month": "November",
+   "year": 2003,
+   "title": "Neural Correlates of Event Detection and Responding During a Limited Form of Simulated Driving Using Real-Time fMRI",
+   "kind": "Poster",
+   "meeting": "33rd annual meeting of the Society for Neuroscience",
+   "location": "New Orleans, LA, USA",
+   "society": "SfN",
+   "first_author": false
+  },
+  {
+   "authors": "Fitzgerald, D.A., Posse, S",
+   "month": "June",
+   "year": 2003,
+   "title": "Comparison of fMRI Sensitivity between Single and Multi-Echo EPI as a Function of Voxel Size, Readout Bandwidth and Repetition Time",
+   "kind": "Poster",
+   "meeting": "9th annual Human Brain Mapping conference",
+   "location": "New York, NY, USA",
+   "society": "OHBM",
+   "first_author": true
+  },
+  {
+   "authors": "Posse, S., Fitzgerald, D.A., Jacintha, M.A., Tancer, M.E., Moore, G.J., Schneider, F",
+   "month": "June",
+   "year": 2003,
+   "title": "Amygdala Activation during Self-Induced Sadness in Single Trials at 4 Tesla",
+   "kind": "Poster",
+   "meeting": "9th annual Human Brain Mapping conference",
+   "location": "New York, NY, USA",
+   "society": "OHBM",
+   "first_author": false
+  },
+  {
+   "authors": "Posse, S., Fitzgerald, D.A",
+   "month": "June",
+   "year": 2003,
+   "title": "BOLD Contrast fMRI Sensitivity at 1.5 and 4 Tesla using Multi-Echo EPI",
+   "kind": "Poster",
+   "meeting": "9th annual Human Brain Mapping conference",
+   "location": "New York, NY, USA",
+   "society": "OHBM",
+   "first_author": false
+  },
+  {
+   "authors": "Posse, S., Fitzgerald, D.A., Habel, U., Rosenberg, D.R., Moore, G.J., Schneider, F",
+   "month": "November",
+   "year": 2002,
+   "title": "Real-time Functional Magnetic Resonance Imaging of Amygdala-Hippocampus Activation during Self-Induced Sadness",
+   "kind": "Poster",
+   "meeting": "32nd annual Society for Neuroscience meeting",
+   "location": "Orlando, FL, USA",
+   "society": "SfN",
+   "first_author": false
+  },
+  {
+   "authors": "Jacintha, M.A., Dager, S., Tancer, M.E., Fitzgerald, D.A., Friedman, S., Shaw, D., Posse, S",
+   "month": "June",
+   "year": 2002,
+   "title": "Caffeine Challenge after Withdrawal decreases fMRI Contrast in Visual, Motor, Auditory, Parietal and Frontal Cortex",
+   "kind": "Poster",
+   "meeting": "8th annual Human Brain Mapping meeting",
+   "location": "Sendai, Japan",
+   "society": "OHBM",
+   "first_author": false
+  },
+  {
+   "authors": "Fitzgerald, D.A., Posse, S., Lorch, E., Rosenberg, D.R",
+   "month": "June",
+   "year": 2002,
+   "title": "Real-time fMRI of Symptom Provocation in Children with Obsessive Compulsive Disorder",
+   "kind": "Poster",
+   "meeting": "8th annual Human Brain Mapping meeting",
+   "location": "Sendai, Japan",
+   "society": "OHBM",
+   "first_author": true
+  },
+  {
+   "authors": "Posse, S., Fitzgerald, D.A., Habel, U., Rosenberg, D.R., Moore, G.J., Schneider, F",
+   "month": "June",
+   "year": 2002,
+   "title": "Real-time fMRI of Single Trial Amygdala Activation during Sad Mood Induction with Biofeedback",
+   "kind": "Poster",
+   "meeting": "8th annual Human Brain Mapping meeting",
+   "location": "Sendai, Japan",
+   "society": "OHBM",
+   "first_author": false
+  },
+  {
+   "authors": "Posse, S., Fitzgerald, D.A., Habel, U., Rosenberg, D.R., Moore, G.J., Schneider, F",
+   "month": "May",
+   "year": 2002,
+   "title": "Real-time fMRI of Single Trial Amygdala Activation during Sad Mood Induction with Feedback",
+   "kind": "Poster",
+   "meeting": "10th annual International Society for Magnetic Resonance in Medicine meeting",
+   "location": "Honolulu, HI, USA",
+   "society": "ISMRM",
+   "first_author": false
+  }
+ ],
+ "downloads": [
+  {
+   "label": "Academic CV — long form",
+   "file": "files/Daniel-Fitzgerald-Academic-CV-long-form.pdf",
+   "kind": "PDF"
+  },
+  {
+   "label": "CV — March 2019",
+   "file": "files/Daniel-Fitzgerald-CV-2019.pdf",
+   "kind": "PDF"
+  }
+ ],
+ "personal": {
+  "born": "1979-06-04, Fredericton, New Brunswick",
+  "nationality": "Canadian"
+ }
+}
