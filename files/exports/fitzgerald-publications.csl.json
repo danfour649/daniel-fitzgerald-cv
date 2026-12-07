@@ -1,0 +1,1872 @@
+[
+ {
+  "id": "Posse2003real",
+  "type": "article-journal",
+  "title": "Real-time fMRI of temporolimbic regions detects amygdala activation during single-trial self-induced sadness",
+  "author": [
+   {
+    "family": "Posse",
+    "given": "Stefan"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel"
+   },
+   {
+    "family": "Gao",
+    "given": "Kunxiu"
+   },
+   {
+    "family": "Habel",
+    "given": "Ute"
+   },
+   {
+    "family": "Rosenberg",
+    "given": "David"
+   },
+   {
+    "family": "Moore",
+    "given": "Gregory J."
+   },
+   {
+    "family": "Schneider",
+    "given": "Frank"
+   }
+  ],
+  "container-title": "NeuroImage",
+  "container-title-short": "Neuroimage",
+  "issued": {
+   "date-parts": [
+    [
+     2003
+    ]
+   ]
+  },
+  "DOI": "10.1016/s1053-8119(03)00004-1",
+  "PMID": "12667853",
+  "volume": "18",
+  "issue": "3",
+  "page": "760–768"
+ },
+ {
+  "id": "Fitzgerald2004neural",
+  "type": "article-journal",
+  "title": "Neural correlates of internally-generated disgust via autobiographical recall: a functional magnetic resonance imaging investigation",
+  "author": [
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Posse",
+    "given": "Stefan"
+   },
+   {
+    "family": "Moore",
+    "given": "Gregory J."
+   },
+   {
+    "family": "Tancer",
+    "given": "Manuel E."
+   },
+   {
+    "family": "Nathan",
+    "given": "Pradeep J."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Neuroscience Letters",
+  "container-title-short": "Neurosci Lett",
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.neulet.2004.08.007",
+  "PMID": "15488301",
+  "volume": "370",
+  "issue": "2-3",
+  "page": "91–96"
+ },
+ {
+  "id": "Phan2004real",
+  "type": "article-journal",
+  "title": "Real-time fMRI of cortico-limbic brain activity during emotional processing",
+  "author": [
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Gao",
+    "given": "Kunxiu"
+   },
+   {
+    "family": "Moore",
+    "given": "Gregory J."
+   },
+   {
+    "family": "Tancer",
+    "given": "Manuel E."
+   },
+   {
+    "family": "Posse",
+    "given": "Stefan"
+   }
+  ],
+  "container-title": "Neuroreport",
+  "container-title-short": "Neuroreport",
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "DOI": "10.1097/00001756-200403010-00029",
+  "PMID": "15094517",
+  "volume": "15",
+  "issue": "3",
+  "page": "527–532"
+ },
+ {
+  "id": "Phan2005anterior",
+  "type": "article-journal",
+  "title": "Anterior cingulate neurochemistry in social anxiety disorder: 1H-MRS at 4 Tesla",
+  "author": [
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Cortese",
+    "given": "Bernadette M."
+   },
+   {
+    "family": "Seraji-Bozorgzad",
+    "given": "Navid"
+   },
+   {
+    "family": "Tancer",
+    "given": "Manuel E."
+   },
+   {
+    "family": "Moore",
+    "given": "Gregory J."
+   }
+  ],
+  "container-title": "Neuroreport",
+  "container-title-short": "Neuroreport",
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "DOI": "10.1097/00001756-200502080-00024",
+  "PMID": "15671874",
+  "volume": "16",
+  "issue": "2",
+  "page": "183–186"
+ },
+ {
+  "id": "Phan2005neural",
+  "type": "article-journal",
+  "title": "Neural substrates for voluntary suppression of negative affect: a functional magnetic resonance imaging study",
+  "author": [
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Nathan",
+    "given": "Pradeep J."
+   },
+   {
+    "family": "Moore",
+    "given": "Gregory J."
+   },
+   {
+    "family": "Uhde",
+    "given": "Thomas W."
+   },
+   {
+    "family": "Tancer",
+    "given": "Manuel E."
+   }
+  ],
+  "container-title": "Biological Psychiatry",
+  "container-title-short": "Biol Psychiatry",
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.biopsych.2004.10.030",
+  "PMID": "15691521",
+  "volume": "57",
+  "issue": "3",
+  "page": "210–219"
+ },
+ {
+  "id": "Phan2005neural",
+  "type": "article-journal",
+  "title": "Neural correlates of telling lies: a functional magnetic resonance imaging study at 4 Tesla",
+  "author": [
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   },
+   {
+    "family": "Magalhaes",
+    "given": "Alvaro"
+   },
+   {
+    "family": "Ziemlewicz",
+    "given": "Timothy J."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Green",
+    "given": "Christopher"
+   },
+   {
+    "family": "Smith",
+    "given": "Wilbur"
+   }
+  ],
+  "container-title": "Academic Radiology",
+  "container-title-short": "Acad Radiol",
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.acra.2004.11.023",
+  "PMID": "15721593",
+  "volume": "12",
+  "issue": "2",
+  "page": "164–172"
+ },
+ {
+  "id": "Fitzgerald2006beyond",
+  "type": "article-journal",
+  "title": "Beyond threat: amygdala reactivity across multiple expressions of facial affect",
+  "author": [
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Angstadt",
+    "given": "Mike"
+   },
+   {
+    "family": "Jelsone",
+    "given": "Laura M."
+   },
+   {
+    "family": "Nathan",
+    "given": "Pradeep J."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "NeuroImage",
+  "container-title-short": "Neuroimage",
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.neuroimage.2005.11.003",
+  "PMID": "16368249",
+  "volume": "30",
+  "issue": "4",
+  "page": "1441–1448"
+ },
+ {
+  "id": "Phan2006association",
+  "type": "article-journal",
+  "title": "Association between amygdala hyperactivity to harsh faces and severity of social anxiety in generalized social phobia",
+  "author": [
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Nathan",
+    "given": "Pradeep J."
+   },
+   {
+    "family": "Tancer",
+    "given": "Manuel E."
+   }
+  ],
+  "container-title": "Biological Psychiatry",
+  "container-title-short": "Biol Psychiatry",
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.biopsych.2005.08.012",
+  "PMID": "16256956",
+  "volume": "59",
+  "issue": "5",
+  "page": "424–429"
+ },
+ {
+  "id": "Coccaro2007amygdala",
+  "type": "article-journal",
+  "title": "Amygdala and orbitofrontal reactivity to social threat in individuals with impulsive aggression",
+  "author": [
+   {
+    "family": "Coccaro",
+    "given": "Emil F."
+   },
+   {
+    "family": "McCloskey",
+    "given": "Michael S."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Biological Psychiatry",
+  "container-title-short": "Biol Psychiatry",
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.biopsych.2006.08.024",
+  "PMID": "17210136",
+  "volume": "62",
+  "issue": "2",
+  "page": "168–178"
+ },
+ {
+  "id": "Yoon2007amygdala",
+  "type": "article-journal",
+  "title": "Amygdala reactivity to emotional faces at high and low intensity in generalized social phobia: a 4-Tesla functional MRI study",
+  "author": [
+   {
+    "family": "Yoon",
+    "given": "K. Lira"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Angstadt",
+    "given": "Mike"
+   },
+   {
+    "family": "McCarron",
+    "given": "Rosemary A."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Psychiatry Research Neuroimaging",
+  "container-title-short": "Psychiatry Res",
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.pscychresns.2006.05.004",
+  "PMID": "17097275",
+  "volume": "154",
+  "issue": "1",
+  "page": "93–98"
+ },
+ {
+  "id": "Monteleone2009detection",
+  "type": "article-journal",
+  "title": "Detection of deception using fMRI: better than chance, but well below perfection",
+  "author": [
+   {
+    "family": "Monteleone",
+    "given": "George T."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   },
+   {
+    "family": "Nusbaum",
+    "given": "Howard C."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel"
+   },
+   {
+    "family": "Irick",
+    "given": "John-Stockton"
+   },
+   {
+    "family": "Fienberg",
+    "given": "Stephen E."
+   },
+   {
+    "family": "Cacioppo",
+    "given": "John T."
+   }
+  ],
+  "container-title": "Social Neuroscience",
+  "container-title-short": "Soc Neurosci",
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "DOI": "10.1080/17470910801903530",
+  "PMID": "18633832",
+  "volume": "4",
+  "issue": "6",
+  "page": "528–538"
+ },
+ {
+  "id": "Vissers2010influence",
+  "type": "article-journal",
+  "title": "The influence of mood on the processing of syntactic anomalies: evidence from P600",
+  "author": [
+   {
+    "family": "Vissers",
+    "given": "Constance Th. W. M."
+   },
+   {
+    "family": "Virgillito",
+    "given": "Daniele"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Speckens",
+    "given": "Anne E. M."
+   },
+   {
+    "family": "Tendolkar",
+    "given": "Indira"
+   },
+   {
+    "family": "van Oostrom",
+    "given": "Iris"
+   },
+   {
+    "family": "Chwilla",
+    "given": "Dorothee J."
+   }
+  ],
+  "container-title": "Neuropsychologia",
+  "container-title-short": "Neuropsychologia",
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.neuropsychologia.2010.08.001",
+  "PMID": "20696180",
+  "volume": "48",
+  "issue": "12",
+  "page": "3521–3531"
+ },
+ {
+  "id": "Arnold2011rose",
+  "type": "article-journal",
+  "title": "Rose or black-coloured glasses? Altered neural processing of positive events during memory formation is a trait marker of depression",
+  "author": [
+   {
+    "family": "Arnold",
+    "given": "Jennifer F."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Fernández",
+    "given": "Guillen"
+   },
+   {
+    "family": "Rijpkema",
+    "given": "Mark"
+   },
+   {
+    "family": "Rinck",
+    "given": "Mike"
+   },
+   {
+    "family": "Eling",
+    "given": "Paul A. T. M."
+   },
+   {
+    "family": "Becker",
+    "given": "Eni S."
+   },
+   {
+    "family": "Speckens",
+    "given": "Anne"
+   },
+   {
+    "family": "Tendolkar",
+    "given": "Indira"
+   }
+  ],
+  "container-title": "Journal of Affective Disorders",
+  "container-title-short": "J Affect Disord",
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jad.2010.12.011",
+  "PMID": "21256599",
+  "volume": "131",
+  "issue": "1-3",
+  "page": "214–223"
+ },
+ {
+  "id": "Fitzgerald2011mood",
+  "type": "article-journal",
+  "title": "How mood challenges emotional memory formation: an fMRI investigation",
+  "author": [
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Arnold",
+    "given": "Jennifer F."
+   },
+   {
+    "family": "Becker",
+    "given": "Eni S."
+   },
+   {
+    "family": "Speckens",
+    "given": "Anne E. M."
+   },
+   {
+    "family": "Rinck",
+    "given": "Mike"
+   },
+   {
+    "family": "Rijpkema",
+    "given": "Mark"
+   },
+   {
+    "family": "Fernández",
+    "given": "Guillén"
+   },
+   {
+    "family": "Tendolkar",
+    "given": "Indira"
+   }
+  ],
+  "container-title": "NeuroImage",
+  "container-title-short": "Neuroimage",
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.neuroimage.2011.02.061",
+  "PMID": "21371560",
+  "volume": "56",
+  "issue": "3",
+  "page": "1783–1790"
+ },
+ {
+  "id": "Arnold2012fronto",
+  "type": "article-journal",
+  "title": "Fronto-limbic microstructure and structural connectivity in remission from major depression",
+  "author": [
+   {
+    "family": "Arnold",
+    "given": "Jennifer Fee"
+   },
+   {
+    "family": "Zwiers",
+    "given": "Marcel P."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "van Eijndhoven",
+    "given": "Philip"
+   },
+   {
+    "family": "Becker",
+    "given": "Eni S."
+   },
+   {
+    "family": "Rinck",
+    "given": "Mike"
+   },
+   {
+    "family": "Fernández",
+    "given": "Guillén"
+   },
+   {
+    "family": "Speckens",
+    "given": "Anne E. M."
+   },
+   {
+    "family": "Tendolkar",
+    "given": "Indira"
+   }
+  ],
+  "container-title": "Psychiatry Research Neuroimaging",
+  "container-title-short": "Psychiatry Res",
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.pscychresns.2012.07.010",
+  "PMID": "23010567",
+  "volume": "204",
+  "issue": "1",
+  "page": "40–48"
+ },
+ {
+  "id": "Woud2012getting",
+  "type": "article-journal",
+  "title": "'Getting into the spirit': alcohol-related interpretation bias in heavy-drinking students",
+  "author": [
+   {
+    "family": "Woud",
+    "given": "Marcella L."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Wiers",
+    "given": "Reinout W."
+   },
+   {
+    "family": "Rinck",
+    "given": "Mike"
+   },
+   {
+    "family": "Becker",
+    "given": "Eni S."
+   }
+  ],
+  "container-title": "Psychology of Addictive Behaviors",
+  "container-title-short": "Psychol Addict Behav",
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "DOI": "10.1037/a0029025",
+  "PMID": "22732055",
+  "volume": "26",
+  "issue": "3",
+  "page": "627–632"
+ },
+ {
+  "id": "Gorka2013alcohol",
+  "type": "article-journal",
+  "title": "Alcohol attenuates amygdala-frontal connectivity during processing social signals in heavy social drinkers: a preliminary pharmaco-fMRI study",
+  "author": [
+   {
+    "family": "Gorka",
+    "given": "Stephanie M."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "King",
+    "given": "Andrea C."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Psychopharmacology",
+  "container-title-short": "Psychopharmacology (Berl)",
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "DOI": "10.1007/s00213-013-3090-0",
+  "PMID": "23584670",
+  "PMCID": "PMC3740023",
+  "volume": "229",
+  "issue": "1",
+  "page": "141–154"
+ },
+ {
+  "id": "Klumpp2013anterior",
+  "type": "article-journal",
+  "title": "Anterior cingulate cortex and insula response during indirect and direct processing of emotional faces in generalized social anxiety disorder",
+  "author": [
+   {
+    "family": "Klumpp",
+    "given": "Heide"
+   },
+   {
+    "family": "Post",
+    "given": "David"
+   },
+   {
+    "family": "Angstadt",
+    "given": "Mike"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Biology of Mood & Anxiety Disorders",
+  "container-title-short": "Biol Mood Anxiety Disord",
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "DOI": "10.1186/2045-5380-3-7",
+  "PMID": "23547713",
+  "PMCID": "PMC3632493",
+  "volume": "3",
+  "issue": "1",
+  "page": "7"
+ },
+ {
+  "id": "Klumpp2013neural",
+  "type": "article-journal",
+  "title": "Neural predictors and mechanisms of cognitive behavioral therapy on threat processing in social anxiety disorder",
+  "author": [
+   {
+    "family": "Klumpp",
+    "given": "Heide"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Progress in Neuro-Psychopharmacology and Biological Psychiatry",
+  "container-title-short": "Prog Neuropsychopharmacol Biol Psychiatry",
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.pnpbp.2013.05.004",
+  "PMID": "23665375",
+  "PMCID": "PMC3951971",
+  "volume": "45",
+  "page": "83–91"
+ },
+ {
+  "id": "Wardle2013caudate",
+  "type": "article-journal",
+  "title": "The caudate signals bad reputation during trust decisions",
+  "author": [
+   {
+    "family": "Wardle",
+    "given": "Margaret C."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Angstadt",
+    "given": "Michael"
+   },
+   {
+    "family": "Sripada",
+    "given": "Chandra S."
+   },
+   {
+    "family": "McCabe",
+    "given": "Kevin"
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "PLoS ONE",
+  "container-title-short": "PLoS One",
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "DOI": "10.1371/journal.pone.0068884",
+  "PMID": "23922638",
+  "PMCID": "PMC3688684",
+  "volume": "8",
+  "issue": "6",
+  "page": "e68884"
+ },
+ {
+  "id": "Dodhia2014modulation",
+  "type": "article-journal",
+  "title": "Modulation of resting-state amygdala-frontal functional connectivity by oxytocin in generalized social anxiety disorder",
+  "author": [
+   {
+    "family": "Dodhia",
+    "given": "Sonam"
+   },
+   {
+    "family": "Hosanagar",
+    "given": "Avinash"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Labuschagne",
+    "given": "Izelle"
+   },
+   {
+    "family": "Wood",
+    "given": "Amanda G."
+   },
+   {
+    "family": "Nathan",
+    "given": "Pradeep J."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Neuropsychopharmacology",
+  "container-title-short": "Neuropsychopharmacology",
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1038/npp.2014.53",
+  "PMID": "24594871",
+  "PMCID": "PMC4104324",
+  "volume": "39",
+  "issue": "9",
+  "page": "2061–2069"
+ },
+ {
+  "id": "Gorka2014cannabinoid",
+  "type": "article-journal",
+  "title": "Cannabinoid modulation of amygdala subregion functional connectivity to social signals of threat",
+  "author": [
+   {
+    "family": "Gorka",
+    "given": "Stephanie M."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "de Wit",
+    "given": "Harriet"
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "The International Journal of Neuropsychopharmacology",
+  "container-title-short": "Int J Neuropsychopharmacol",
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1093/ijnp/pyu104",
+  "PMID": "25548107",
+  "PMCID": "PMC4360235",
+  "volume": "18",
+  "issue": "3",
+  "page": "pyu104"
+ },
+ {
+  "id": "Gorka2014neural",
+  "type": "article-journal",
+  "title": "Neural response to reward anticipation in those with depression with and without panic disorder",
+  "author": [
+   {
+    "family": "Gorka",
+    "given": "Stephanie M."
+   },
+   {
+    "family": "Huggins",
+    "given": "Ashley A."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Nelson",
+    "given": "Brady D."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   },
+   {
+    "family": "Shankman",
+    "given": "Stewart A."
+   }
+  ],
+  "container-title": "Journal of Affective Disorders",
+  "container-title-short": "J Affect Disord",
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jad.2014.04.019",
+  "PMID": "24856553",
+  "PMCID": "PMC4043996",
+  "volume": "164",
+  "page": "50–56"
+ },
+ {
+  "id": "Gorka2014opioid",
+  "type": "article-journal",
+  "title": "Opioid modulation of resting-state anterior cingulate cortex functional connectivity",
+  "author": [
+   {
+    "family": "Gorka",
+    "given": "Stephanie M."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "de Wit",
+    "given": "Harriet"
+   },
+   {
+    "family": "Angstadt",
+    "given": "Mike"
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Journal of Psychopharmacology",
+  "container-title-short": "J Psychopharmacol",
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1177/0269881114548436",
+  "PMID": "25237122",
+  "PMCID": "PMC5613932",
+  "volume": "28",
+  "issue": "12",
+  "page": "1115–1124"
+ },
+ {
+  "id": "Hamm2014aberrant",
+  "type": "article-journal",
+  "title": "Aberrant amygdala functional connectivity at rest in pediatric anxiety disorders",
+  "author": [
+   {
+    "family": "Hamm",
+    "given": "Lisa L."
+   },
+   {
+    "family": "Jacobs",
+    "given": "Rachel H."
+   },
+   {
+    "family": "Johnson",
+    "given": "Meghan W."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Kate D."
+   },
+   {
+    "family": "Langenecker",
+    "given": "Scott A."
+   },
+   {
+    "family": "Monk",
+    "given": "Christopher S."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Biology of Mood & Anxiety Disorders",
+  "container-title-short": "Biol Mood Anxiety Disord",
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1186/s13587-014-0015-4",
+  "PMID": "25530842",
+  "PMCID": "PMC4272798",
+  "volume": "4",
+  "issue": "1",
+  "page": "15"
+ },
+ {
+  "id": "Klumpp2014neural",
+  "type": "article-journal",
+  "title": "Neural response during attentional control and emotion processing predicts improvement after cognitive behavioral therapy in generalized social anxiety disorder",
+  "author": [
+   {
+    "family": "Klumpp",
+    "given": "H."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "D. A."
+   },
+   {
+    "family": "Angstadt",
+    "given": "M."
+   },
+   {
+    "family": "Post",
+    "given": "D."
+   },
+   {
+    "family": "Phan",
+    "given": "K. L."
+   }
+  ],
+  "container-title": "Psychological Medicine",
+  "container-title-short": "Psychol Med",
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1017/s0033291714000567",
+  "PMID": "25066308",
+  "PMCID": "PMC4376309",
+  "volume": "44",
+  "issue": "14",
+  "page": "3109–3121"
+ },
+ {
+  "id": "Klumpp2014resting",
+  "type": "article-journal",
+  "title": "Resting state amygdala-prefrontal connectivity predicts symptom change after cognitive behavioral therapy in generalized social anxiety disorder",
+  "author": [
+   {
+    "family": "Klumpp",
+    "given": "Heide"
+   },
+   {
+    "family": "Keutmann",
+    "given": "Michael K."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Shankman",
+    "given": "Stewart A."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Biology of Mood & Anxiety Disorders",
+  "container-title-short": "Biol Mood Anxiety Disord",
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1186/s13587-014-0014-5",
+  "PMID": "25540682",
+  "PMCID": "PMC4276016",
+  "volume": "4",
+  "issue": "1",
+  "page": "14"
+ },
+ {
+  "id": "Klumpp2014serotonin",
+  "type": "article-journal",
+  "title": "Serotonin transporter gene alters insula activity to threat in social anxiety disorder",
+  "author": [
+   {
+    "family": "Klumpp",
+    "given": "Heide"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Cook",
+    "given": "Edwin"
+   },
+   {
+    "family": "Shankman",
+    "given": "Stewart A."
+   },
+   {
+    "family": "Angstadt",
+    "given": "Mike"
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Neuroreport",
+  "container-title-short": "Neuroreport",
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1097/wnr.0000000000000210",
+  "PMID": "25003950",
+  "PMCID": "PMC4371777",
+  "volume": "25",
+  "issue": "12",
+  "page": "926–931"
+ },
+ {
+  "id": "Meyer2014crack",
+  "type": "article-journal",
+  "title": "Crack cocaine use impairs anterior cingulate and prefrontal cortex function in women with HIV infection",
+  "author": [
+   {
+    "family": "Meyer",
+    "given": "Vanessa J."
+   },
+   {
+    "family": "Little",
+    "given": "Deborah M."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Sundermann",
+    "given": "Erin E."
+   },
+   {
+    "family": "Rubin",
+    "given": "Leah H."
+   },
+   {
+    "family": "Martin",
+    "given": "Eileen M."
+   },
+   {
+    "family": "Weber",
+    "given": "Kathleen M."
+   },
+   {
+    "family": "Cohen",
+    "given": "Mardge H."
+   },
+   {
+    "family": "Maki",
+    "given": "Pauline M."
+   }
+  ],
+  "container-title": "Journal of NeuroVirology",
+  "container-title-short": "J Neurovirol",
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1007/s13365-014-0250-x",
+  "PMID": "24760360",
+  "PMCID": "PMC4090256",
+  "volume": "20",
+  "issue": "4",
+  "page": "352–361"
+ },
+ {
+  "id": "Shankman2014anterior",
+  "type": "article-journal",
+  "title": "Anterior insula responds to temporally unpredictable aversiveness: an fMRI study",
+  "author": [
+   {
+    "family": "Shankman",
+    "given": "Stewart A."
+   },
+   {
+    "family": "Gorka",
+    "given": "Stephanie M."
+   },
+   {
+    "family": "Nelson",
+    "given": "Brady D."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   },
+   {
+    "family": "O'Daly",
+    "given": "Owen"
+   }
+  ],
+  "container-title": "Neuroreport",
+  "container-title-short": "Neuroreport",
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1097/wnr.0000000000000144",
+  "PMID": "24614364",
+  "PMCID": "PMC4008635",
+  "volume": "25",
+  "issue": "8",
+  "page": "596–600"
+ },
+ {
+  "id": "Wardle2014effects",
+  "type": "article-journal",
+  "title": "Effects of oxycodone on brain responses to emotional images",
+  "author": [
+   {
+    "family": "Wardle",
+    "given": "Margaret C."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Angstadt",
+    "given": "Michael"
+   },
+   {
+    "family": "Rabinak",
+    "given": "Christine A."
+   },
+   {
+    "family": "de Wit",
+    "given": "Harriet"
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Psychopharmacology",
+  "container-title-short": "Psychopharmacology (Berl)",
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1007/s00213-014-3592-4",
+  "PMID": "24800897",
+  "PMCID": "PMC6720110",
+  "volume": "231",
+  "issue": "22",
+  "page": "4403–4415"
+ },
+ {
+  "id": "Wheaton2014perceptual",
+  "type": "article-journal",
+  "title": "Perceptual load modulates anterior cingulate cortex response to threat distractors in generalized social anxiety disorder",
+  "author": [
+   {
+    "family": "Wheaton",
+    "given": "Michael G."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   },
+   {
+    "family": "Klumpp",
+    "given": "Heide"
+   }
+  ],
+  "container-title": "Biological Psychology",
+  "container-title-short": "Biol Psychol",
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.biopsycho.2014.06.004",
+  "PMID": "24978315",
+  "PMCID": "PMC4361061",
+  "volume": "101",
+  "page": "13–17"
+ },
+ {
+  "id": "Gorka2015oxytocin",
+  "type": "article-journal",
+  "title": "Oxytocin modulation of amygdala functional connectivity to fearful faces in generalized social anxiety disorder",
+  "author": [
+   {
+    "family": "Gorka",
+    "given": "Stephanie M."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Labuschagne",
+    "given": "Izelle"
+   },
+   {
+    "family": "Hosanagar",
+    "given": "Avinash"
+   },
+   {
+    "family": "Wood",
+    "given": "Amanda G."
+   },
+   {
+    "family": "Nathan",
+    "given": "Pradeep J."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Neuropsychopharmacology",
+  "container-title-short": "Neuropsychopharmacology",
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "DOI": "10.1038/npp.2014.168",
+  "PMID": "24998619",
+  "PMCID": "PMC4443941",
+  "volume": "40",
+  "issue": "2",
+  "page": "278–286"
+ },
+ {
+  "id": "MacNamara2015neural",
+  "type": "article-journal",
+  "title": "Neural correlates of individual differences in fear learning",
+  "author": [
+   {
+    "family": "MacNamara",
+    "given": "Annmarie"
+   },
+   {
+    "family": "Rabinak",
+    "given": "Christine A."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Zhou",
+    "given": "Xiaohong Joe"
+   },
+   {
+    "family": "Shankman",
+    "given": "Stewart A."
+   },
+   {
+    "family": "Milad",
+    "given": "Mohammed R."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Behavioural Brain Research",
+  "container-title-short": "Behav Brain Res",
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.bbr.2015.03.035",
+  "PMID": "25819422",
+  "PMCID": "PMC4424059",
+  "volume": "287",
+  "page": "34–41"
+ },
+ {
+  "id": "Nelson2015prefrontal",
+  "type": "article-journal",
+  "title": "Prefrontal engagement by cognitive reappraisal of negative faces",
+  "author": [
+   {
+    "family": "Nelson",
+    "given": "Brady D."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Klumpp",
+    "given": "Heide"
+   },
+   {
+    "family": "Shankman",
+    "given": "Stewart A."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Behavioural Brain Research",
+  "container-title-short": "Behav Brain Res",
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.bbr.2014.11.034",
+  "PMID": "25433095",
+  "PMCID": "PMC4277917",
+  "volume": "279",
+  "page": "218–225"
+ },
+ {
+  "id": "Strawn2015neurostructural",
+  "type": "article-journal",
+  "title": "Neurostructural abnormalities in pediatric anxiety disorders",
+  "author": [
+   {
+    "family": "Strawn",
+    "given": "Jeffrey R."
+   },
+   {
+    "family": "Hamm",
+    "given": "Lisa"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Kate D."
+   },
+   {
+    "family": "Monk",
+    "given": "Christopher S."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Journal of Anxiety Disorders",
+  "container-title-short": "J Anxiety Disord",
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.janxdis.2015.03.004",
+  "PMID": "25890287",
+  "PMCID": "PMC4439332",
+  "volume": "32",
+  "page": "81–88"
+ },
+ {
+  "id": "Coccaro2016frontolimbic",
+  "type": "article-journal",
+  "title": "Frontolimbic Morphometric Abnormalities in Intermittent Explosive Disorder and Aggression",
+  "author": [
+   {
+    "family": "Coccaro",
+    "given": "Emil F."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Lee",
+    "given": "Royce"
+   },
+   {
+    "family": "McCloskey",
+    "given": "Michael"
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Biological Psychiatry Cognitive Neuroscience and Neuroimaging",
+  "container-title-short": "Biol Psychiatry Cogn Neurosci Neuroimaging",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.bpsc.2015.09.006",
+  "PMID": "29560894",
+  "volume": "1",
+  "issue": "1",
+  "page": "32–38"
+ },
+ {
+  "id": "DiGangi2016reduced",
+  "type": "article-journal",
+  "title": "Reduced default mode network connectivity following combat trauma",
+  "author": [
+   {
+    "family": "DiGangi",
+    "given": "Julia A."
+   },
+   {
+    "family": "Tadayyon",
+    "given": "Armin"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Rabinak",
+    "given": "Christine A."
+   },
+   {
+    "family": "Kennedy",
+    "given": "Amy"
+   },
+   {
+    "family": "Klumpp",
+    "given": "Heide"
+   },
+   {
+    "family": "Rauch",
+    "given": "Sheila A. M."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Neuroscience Letters",
+  "container-title-short": "Neurosci Lett",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.neulet.2016.01.010",
+  "PMID": "26797653",
+  "PMCID": "PMC4810776",
+  "volume": "615",
+  "page": "37–43"
+ },
+ {
+  "id": "Klumpp2016prefrontal",
+  "type": "article-journal",
+  "title": "Prefrontal control and predictors of cognitive behavioral therapy response in social anxiety disorder",
+  "author": [
+   {
+    "family": "Klumpp",
+    "given": "Heide"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Piejko",
+    "given": "Katherine"
+   },
+   {
+    "family": "Roberts",
+    "given": "Julia"
+   },
+   {
+    "family": "Kennedy",
+    "given": "Amy E."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Social Cognitive and Affective Neuroscience",
+  "container-title-short": "Soc Cogn Affect Neurosci",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "DOI": "10.1093/scan/nsv146",
+  "PMID": "26634281",
+  "PMCID": "PMC4814792",
+  "volume": "11",
+  "issue": "4",
+  "page": "630–640"
+ },
+ {
+  "id": "MacNamara2016emotion",
+  "type": "article-journal",
+  "title": "Emotion Regulatory Brain Function and SSRI Treatment in PTSD: Neural Correlates and Predictors of Change",
+  "author": [
+   {
+    "family": "MacNamara",
+    "given": "Annmarie"
+   },
+   {
+    "family": "Rabinak",
+    "given": "Christine A."
+   },
+   {
+    "family": "Kennedy",
+    "given": "Amy E."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Liberzon",
+    "given": "Israel"
+   },
+   {
+    "family": "Stein",
+    "given": "Murray B."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Neuropsychopharmacology",
+  "container-title-short": "Neuropsychopharmacology",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "DOI": "10.1038/npp.2015.190",
+  "PMID": "26111649",
+  "PMCID": "PMC5130136",
+  "volume": "41",
+  "issue": "2",
+  "page": "611–618"
+ },
+ {
+  "id": "Wu2016related",
+  "type": "article-journal",
+  "title": "Age-related changes in amygdala-frontal connectivity during emotional face processing from childhood into young adulthood",
+  "author": [
+   {
+    "family": "Wu",
+    "given": "Minjie"
+   },
+   {
+    "family": "Kujawa",
+    "given": "Autumn"
+   },
+   {
+    "family": "Lu",
+    "given": "Lisa H."
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Klumpp",
+    "given": "Heide"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Kate D."
+   },
+   {
+    "family": "Monk",
+    "given": "Christopher S."
+   },
+   {
+    "family": "Phan",
+    "given": "K. Luan"
+   }
+  ],
+  "container-title": "Human Brain Mapping",
+  "container-title-short": "Hum Brain Mapp",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "DOI": "10.1002/hbm.23129",
+  "PMID": "26931629",
+  "PMCID": "PMC4837047",
+  "volume": "37",
+  "issue": "5",
+  "page": "1684–1695"
+ }
+]
