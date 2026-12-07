@@ -649,7 +649,16 @@ html:not(.js) .js-only, .js .no-js-only { display: none !important; }
   .pub-authors, .pub-venue { font-size: 9.5pt; margin: 0; }
   .pub[hidden] { display: block !important; }
   .talks-card.collapsed .talk-year { display: grid !important; }
+  .grid-2, .grid-3, .grid-talks { grid-template-columns: minmax(0, 1fr) !important; gap: 10pt !important; }
+  #talks-more, .talks-side, #tl-h, .timeline, figure:has(> .timeline), .link-grid a > svg, .link-grid a > .ico { display: none !important; }
+  .link-grid { grid-template-columns: repeat(2, 1fr); gap: 2pt 14pt; }
+  .link-grid a { border: 0; padding: 0; font-size: 9.5pt; }
+  .talk-year li, .positions > li { break-inside: avoid; }
+  .talk-year > h3 { break-after: avoid; }
   a { color: #000; text-decoration: none; }
   .position { break-inside: avoid; }
   .site-footer { margin-top: 18pt; padding: 0; border: 0; font-size: 8.5pt; }
 }
+
+/* without JavaScript the network stage only carries a note pointing to the table */
+html:not(.js) .network-stage { min-height: 0; }

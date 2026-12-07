@@ -373,7 +373,7 @@ def network(metrics, coauthors, second, chapters) -> str:
       </aside>
     </div>
     <div class="grid grid-2" style="margin-top:16px">
-      <figure class="card reveal span-2" aria-labelledby="swim-h">
+      <figure class="card reveal span-2 js-only" aria-labelledby="swim-h">
         <header>
           <div><h3 id="swim-h">Collaboration timeline</h3><p class="sub">The 16 most frequent co-authors: one dot per year with a shared article, sized by the number of articles.</p></div>
           <ul class="legend">{''.join(f'<li><span class="key dot c-{c["id"]}"></span>{esc(c["short"])}</li>' for c in chapters)}</ul>
@@ -721,7 +721,7 @@ def more(cv, metrics) -> str:
       </div>
       <div class="card reveal"><h3 style="margin-bottom:12px">Profiles &amp; identifiers</h3><ul class="link-grid">{links}</ul>
         <h3 style="margin:18px 0 12px">Ventures</h3><ul class="link-grid">{ventures}</ul></div>
-      <div class="card reveal"><h3 style="margin-bottom:12px">Downloads</h3><ul class="dl-list">{dls}</ul></div>
+      <div class="card reveal print-hide"><h3 style="margin-bottom:12px">Downloads</h3><ul class="dl-list">{dls}</ul></div>
     </div>
   </div>
 </section>"""
@@ -765,7 +765,7 @@ def dialogs() -> str:
   <iframe id="pdf-frame" title="Article PDF"></iframe>
 </dialog>
 <dialog id="palette" aria-label="Search the profile">
-  <div class="palette-input">{ICONS['search']}<input id="palette-q" type="text" placeholder="Search articles, co-authors, sections, actions…" role="combobox" aria-expanded="true" aria-controls="palette-results" aria-autocomplete="list" autocomplete="off"></div>
+  <div class="palette-input">{ICONS['search']}<input id="palette-q" type="text" aria-label="Search this profile" placeholder="Search articles, co-authors, sections, actions…" role="combobox" aria-expanded="true" aria-controls="palette-results" aria-autocomplete="list" autocomplete="off"></div>
   <ul class="palette-results" id="palette-results" role="listbox"></ul>
   <div class="palette-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
 </dialog>
