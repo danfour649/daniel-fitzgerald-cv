@@ -40,6 +40,7 @@ assets/data/profile.js     generated data used by the scripts
 assets/img/og-card.png     generated link-preview image
 files/exports/             generated BibTeX, RIS and CSL-JSON of all articles
 files/papers/              author copies of the articles (PDF)
+files/Daniel-Fitzgerald-Academic-CV-long-form.pdf  generated — printed from the page
 data/publications.seed.json  the DOIs that make up the publication record
 data/cv.json               hand-maintained CV content (positions, talks, links…)
 data/raw/                  snapshot of the fetched scholarly data
@@ -50,7 +51,7 @@ scripts/                   fetch, build and render scripts
 
 Python 3.10+. The build uses only the standard library; the fetcher also
 needs `requests` (`pip install requests`). Node with Playwright is needed only
-for the link-preview image.
+for the link-preview image and the CV PDF.
 
 ```sh
 # 1. refresh the scholarly data snapshot (PubMed, OpenAlex, Europe PMC,
@@ -60,14 +61,16 @@ python3 scripts/fetch_data.py --refresh
 # 2. rebuild index.html, assets/data/profile.js and the citation exports
 python3 scripts/build.py
 
-# 3. optional: regenerate the 1200×630 link-preview image
+# 3. regenerate the 1200×630 link-preview image and the long-form CV PDF
+#    (the PDF is the page's print layout, publications newest first)
 node scripts/og_card.js
+node scripts/cv_pdf.js
 ```
 
 - **Add an article:** append its DOI (and PDF path, if any) to
-  `data/publications.seed.json`, then run steps 1–2.
+  `data/publications.seed.json`, then run steps 1–3.
 - **Edit CV content** (positions, talks, skills, links): edit `data/cv.json`,
-  then run step 2.
+  then run steps 2–3.
 
 ## Notes on the numbers
 

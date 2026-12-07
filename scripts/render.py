@@ -72,15 +72,16 @@ def head(cv, metrics, pubs, meta) -> str:
       <rect width='64' height='64' rx='14' fill='url(%23g)'/><text x='32' y='42' font-family='Georgia,serif'
       font-size='26' font-weight='700' text-anchor='middle' fill='white'>DF</text></svg>""")).replace('"', "%22")
 
+    site = p.get("site_url", "")
+    canonical = (f'\n<meta property="og:url" content="{esc(site)}">\n<link rel="canonical" href="{esc(site)}">') if site else ""
     same_as = [l["url"] for l in cv["links"]]
     graph = [{
         "@type": "Person", "@id": "#person", "name": p["name"], "givenName": p["given"], "familyName": p["family"],
-        "jobTitle": "Senior data engineer", "description": p["headline"],
+        "jobTitle": "Senior data engineer", "description": p["headline"], **({"url": site} if site else {}),
         "address": {"@type": "PostalAddress", "addressLocality": "Fredericton", "addressRegion": "NB", "addressCountry": "CA"},
         "identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": p["orcid"]},
         "sameAs": same_as,
-        "alumniOf": [{"@type": "CollegeOrUniversity", "name": n} for n in
-                     ("University of New Brunswick", "Radboud University Nijmegen", "University of Chicago")],
+        "alumniOf": [{"@type": "CollegeOrUniversity", "name": n} for n in dict.fromkeys(e["org"] for e in cv["education"])],
         "knowsAbout": ["Affective neuroscience", "Functional MRI", "Social anxiety disorder", "Emotion regulation",
                        "Amygdala", "Data engineering"],
     }]
@@ -112,7 +113,9 @@ def head(cv, metrics, pubs, meta) -> str:
 <meta property="og:type" content="profile">
 <meta property="og:title" content="{esc(p['name'])} — Research profile">
 <meta property="og:description" content="{esc(desc)}">
-<meta property="og:image" content="assets/img/og-card.png">
+<meta property="og:image" content="{esc(site)}assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">{canonical}
 <meta property="profile:first_name" content="{esc(p['given'])}">
 <meta property="profile:last_name" content="{esc(p['family'])}">
 <meta name="twitter:card" content="summary_large_image">

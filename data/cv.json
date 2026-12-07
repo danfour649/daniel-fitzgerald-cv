@@ -8,6 +8,7 @@
   "headline": "Affective neuroscience & neuroimaging researcher, 2001–2016 · now a senior data engineer",
   "location": "Fredericton, New Brunswick, Canada",
   "email": "danfour@gmail.com",
+  "site_url": "https://daniel-fitzgerald-cv.vercel.app/",
   "orcid": "0009-0005-2320-1248",
   "openalex": "A5046152635",
   "pubmed_query": "Fitzgerald DA[au] AND (Phan KL[au] OR Tendolkar I[au] OR Posse S[au] OR Klumpp H[au] OR Becker ES[au])",
@@ -584,11 +585,6 @@
   {
    "label": "Academic CV — long form",
    "file": "files/Daniel-Fitzgerald-Academic-CV-long-form.pdf",
-   "kind": "PDF"
-  },
-  {
-   "label": "CV — March 2019",
-   "file": "files/Daniel-Fitzgerald-CV-2019.pdf",
    "kind": "PDF"
   }
  ],
