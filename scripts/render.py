@@ -275,7 +275,7 @@ def impact(metrics, chapters) -> str:
     <div class="grid">
       <figure class="card reveal" aria-labelledby="cites-h">
         <header>
-          <div><h3 id="cites-h">Citations per year</h3><p class="sub">Europe PMC citing articles, stacked by the chapter of the cited paper. {THIS_PARTIAL(metrics)}</p></div>
+          <div><h3 id="cites-h">Citations per year</h3><p class="sub">Europe PMC citing articles, stacked by the chapter of the cited paper. {partial_note(metrics)}</p></div>
           <div class="segmented js-only" role="group" aria-label="Citation chart mode">
             <button type="button" data-mode="year" aria-pressed="true">Per year</button>
             <button type="button" data-mode="cumulative" aria-pressed="false">Cumulative</button>
@@ -309,7 +309,7 @@ def impact(metrics, chapters) -> str:
 </section>"""
 
 
-def THIS_PARTIAL(metrics) -> str:
+def partial_note(metrics) -> str:
     return f"{metrics['partial_year']} is a partial year."
 
 
@@ -580,7 +580,7 @@ def publications(pubs, metrics, tags, chapters, coauthors) -> str:
       </select>
     </form>
     <div class="year-hist js-only" id="year-hist" aria-label="Articles per year — select a year to filter"></div>
-    <div class="result-bar js-only"><span id="pub-count" aria-live="polite">Showing all {metrics['articles']} articles</span><div class="active-filters" id="active-filters"></div></div>
+    <div class="result-bar js-only"><span id="pub-count" aria-live="polite">Showing all {metrics['articles']} articles</span><div class="active-filters" id="active-filters"></div><label class="toggle"><input type="checkbox" id="pub-tldr"> One-line summaries</label></div>
     <ol class="pub-list" id="pub-list">
 {items}
     </ol>
@@ -626,7 +626,7 @@ def career(cv, metrics) -> str:
       <header><div><h3 id="tl-h">Timeline</h3><p class="sub">Positions and education, with each published article marked in its year.</p></div></header>
       <div class="chart timeline" id="chart-career" role="img" aria-label="Career timeline"></div>
     </figure>
-    <div class="grid grid-2">
+    <div class="grid grid-2" style="align-items:start">
       <div class="card reveal"><h3 style="margin-bottom:18px">Positions</h3><ol class="positions">{pos}</ol></div>
       <div class="card reveal">
         <h3 style="margin-bottom:18px">Education</h3><ol class="positions">{edu}</ol>
@@ -677,9 +677,10 @@ def presentations(cv) -> str:
         <p class="lede">{kinds['Poster']} posters, {kinds['Talk'] + kinds['Presentation']} oral presentations; {first} as first author.</p>
       </div>
     </div>
-    <div class="grid" style="grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:start" id="talks-grid">
-      <div class="card reveal"><ol class="talks">{years}</ol></div>
-      <figure class="card reveal" style="position:sticky;top:calc(var(--header-h) + 16px)">
+    <div class="grid grid-talks" id="talks-grid">
+      <div class="card reveal talks-card collapsed" id="talks-card"><ol class="talks">{years}</ol>
+        <button class="btn small js-only" type="button" id="talks-more" aria-expanded="false" aria-controls="talks-card">Show all {len(conf)} presentations</button></div>
+      <figure class="card reveal talks-side">
         <header><div><h3>By society</h3><p class="sub">Meetings where the work was presented.</p></div></header>
         <ul class="barlist" style="--name-w:60%">{soc_list}</ul>
       </figure>
@@ -689,6 +690,15 @@ def presentations(cv) -> str:
 
 
 # --------------------------------------------------------------------- more
+def born_text(s: str) -> str:
+    """'1979-06-04, Fredericton, New Brunswick' -> '4 June 1979, Fredericton, New Brunswick'."""
+    m = re.match(r"(\d{4})-(\d{2})-(\d{2})(.*)", s)
+    if not m:
+        return s
+    months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    return f"{int(m[3])} {months[int(m[2]) - 1]} {m[1]}{m[4]}"
+
+
 def more(cv, metrics) -> str:
     skills = "".join(f'<div class="skill-group"><h3>{esc(g)}</h3><ul>' + "".join(f"<li>{esc(s)}</li>" for s in items) + "</ul></div>"
                      for g, items in cv["skills"].items())
@@ -705,9 +715,9 @@ def more(cv, metrics) -> str:
 <section class="section" id="more" aria-labelledby="more-h">
   <div class="wrap">
     <div class="section-head reveal"><div><p class="eyebrow">Skills, links &amp; downloads</p><h2 id="more-h">Everything else</h2></div></div>
-    <div class="grid grid-3">
+    <div class="grid grid-3" style="align-items:start">
       <div class="card reveal" style="display:grid;gap:18px;align-content:start">{skills}
-        <div class="skill-group"><h3>Personal</h3><p style="font-size:14px;margin:0">Born {esc(per['born'])} · {esc(per['nationality'])} · {esc(" & ".join(cv['profile']['languages']))}</p></div>
+        <div class="skill-group"><h3>Personal</h3><p style="font-size:14px;margin:0">Born {esc(born_text(per['born']))} · {esc(per['nationality'])} · {esc(" & ".join(cv['profile']['languages']))}</p></div>
       </div>
       <div class="card reveal"><h3 style="margin-bottom:12px">Profiles &amp; identifiers</h3><ul class="link-grid">{links}</ul>
         <h3 style="margin:18px 0 12px">Ventures</h3><ul class="link-grid">{ventures}</ul></div>

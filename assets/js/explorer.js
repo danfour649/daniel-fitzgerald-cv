@@ -141,6 +141,11 @@
   ctl.oa.addEventListener('change', () => { state.oa = ctl.oa.checked; apply({ animate: true }); });
   ctl.sort.addEventListener('change', () => { state.sort = ctl.sort.value; apply({ animate: true }); });
   $('pub-clear').addEventListener('click', () => reset(true));
+  // TL;DR summaries: compact list by default, preference remembered
+  const tldr = $('pub-tldr');
+  const setTldr = (on) => { list.classList.toggle('show-tldr', on); tldr.checked = on; try { localStorage.setItem('tldr', on ? '1' : '0'); } catch (e) { /* ignore */ } };
+  try { setTldr(localStorage.getItem('tldr') === '1'); } catch (e) { setTldr(false); }
+  tldr.addEventListener('change', () => setTldr(tldr.checked));
 
   hist = CV.charts && CV.charts.yearHist($('year-hist'), () => state.year, (y) => { state.year = y; apply({ animate: true }); });
 

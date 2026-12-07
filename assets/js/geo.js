@@ -12,11 +12,11 @@
   // approximate; deep/lateral structures are projected onto the midline.
   const REGIONS = {
     'Prefrontal cortex': { x: 96, y: 128, lx: -2, ly: -30, a: 'middle' },
-    'Orbitofrontal cortex': { x: 112, y: 228, lx: -6, ly: 34, a: 'middle' },
+    'Orbitofrontal cortex': { x: 112, y: 228, lx: -4, ly: 36, a: 'middle' },
     'Anterior cingulate': { x: 182, y: 142, lx: 0, ly: -27, a: 'middle' },
     'Striatum': { x: 236, y: 170, lx: 0, ly: -18, a: 'middle' },
     'Insula': { x: 236, y: 210, lx: 18, ly: 4, a: 'start' },
-    'Amygdala': { x: 192, y: 250, lx: -26, ly: 26, a: 'end' },
+    'Amygdala': { x: 192, y: 250, lx: 0, ly: 46, a: 'middle' },
     'Hippocampus': { x: 250, y: 252, lx: 14, ly: 22, a: 'start' },
     'Thalamus': { x: 288, y: 188, lx: 14, ly: 4, a: 'start' },
     'Default mode network': { x: 372, y: 140, lx: 0, ly: -18, a: 'middle', label: 'Posterior cingulate / DMN' },
@@ -71,19 +71,22 @@
   function map() {
     const el = document.getElementById('chart-map');
     if (!el) return;
-    const W = D.map.w, H = D.map.h;
+    const W = D.map.w, H = D.map.h, ASPECT = 2.5;
     const figure = el.closest('figure');
     // region presets computed from the data
     const bbox = (pts, pad) => {
       const xs = pts.map((p) => p.x), ys = pts.map((p) => p.y);
       let x0 = Math.min(...xs) - pad, x1 = Math.max(...xs) + pad, y0 = Math.min(...ys) - pad, y1 = Math.max(...ys) + pad;
-      const aspect = W / H, w = x1 - x0, hgt = y1 - y0;
+      const aspect = ASPECT, w = x1 - x0, hgt = y1 - y0;
       if (w / hgt > aspect) { const nh = w / aspect; y0 -= (nh - hgt) / 2; y1 = y0 + nh; } else { const nw = hgt * aspect; x0 -= (nw - w) / 2; x1 = x0 + nw; }
       return [x0, y0, x1 - x0, y1 - y0];
     };
     const na = D.places.filter((p) => p.country === 'US' || p.country === 'CA').concat(D.career_path.filter((p) => /NB|IL|MI/.test(p.city)));
     const eu = D.places.filter((p) => ['NL', 'GB', 'DE', 'IT', 'FR', 'BE', 'CH'].includes(p.country));
-    const PRESETS = { world: [0, 0, W, H], na: bbox(na, 26), eu: bbox(eu, 30) };
+    // "World" is cropped to the inhabited band around the data (no polar caps)
+    const all = D.places.concat(D.career_path), wh = W / ASPECT;
+    const cy = (Math.min(...all.map((p) => p.y)) + Math.max(...all.map((p) => p.y))) / 2;
+    const PRESETS = { world: [0, Math.max(0, Math.min(H - wh, cy - wh / 2)), W, wh], na: bbox(na, 26), eu: bbox(eu, 30) };
     const header = figure.querySelector('header');
     const ctl = CV.h('div', { class: 'segmented', role: 'group', 'aria-label': 'Map region' },
       ...[['world', 'World'], ['na', 'North America'], ['eu', 'Europe']].map(([k, l]) => CV.h('button', { type: 'button', 'data-view': k, 'aria-pressed': String(k === 'world') }, l)));

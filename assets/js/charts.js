@@ -160,8 +160,9 @@
         text(s, m.l - 6, y(t) + 4, String(t), { 'text-anchor': 'end' });
       });
       svg('line', { x1: m.l, x2: W - m.r, y1: y(1), y2: y(1), style: 'stroke:var(--ink-2)', 'stroke-width': 1.5 }, s);
-      text(s, W - m.r, y(1) + 14, 'World average = 1', { 'text-anchor': 'end' });
-      for (let yr = y0; yr <= y1; yr += yr === y0 ? 2 - (y0 % 2) : 2) if (yr % 2 === 0 || yr === y0) text(s, x(yr), H - m.b + 16, String(yr).slice(2) === String(yr).slice(2) ? '’' + String(yr).slice(2) : yr, { 'text-anchor': 'middle' });
+      // early articles all sit above the line, so the reference label goes below it on the left
+      text(s, m.l + 4, y(1) + 14, 'World average = 1', { 'text-anchor': 'start' });
+      for (let yr = y0 + (y0 % 2); yr <= y1; yr += 2) text(s, x(yr), H - m.b + 16, '’' + String(yr).slice(2), { 'text-anchor': 'middle' });
       const byYear = {};
       pubs.forEach((p) => (byYear[p.year] = byYear[p.year] || []).push(p));
       const step = Math.min(7, (x(1) - x(0)) / 3);
@@ -276,12 +277,16 @@
     const [y, mo] = s.split('-').map(Number);
     return mo ? y + (mo - 1) / 12 : y + (isEnd ? 0.5 : 0.5);
   }
+  const SHORT_ORG = {
+    'University of Illinois at Chicago': 'UIC', 'Radboud University Nijmegen': 'Radboud', 'University of Chicago': 'UChicago',
+    'Wayne State University': 'Wayne State', 'University of New Brunswick': 'UNB',
+  };
   charts.career = function (el) {
     const colour = { 'University of Illinois at Chicago': 'uic', 'Radboud University Nijmegen': 'radboud', 'University of Chicago': 'early', 'Wayne State University': 'early' };
     CV.responsive(el, (W) => {
       const m = { t: 8, r: 12, b: 26, l: W > 560 ? 92 : 12 }, trackH = 30, gap = 10;
       const tracks = [['Research', D.positions.filter((p) => p.track === 'research')], ['Industry', D.positions.filter((p) => p.track === 'industry')], ['Education', D.education]];
-      const pubsH = 46;
+      const pubsH = 58;
       const H = m.t + pubsH + gap + tracks.length * (trackH + gap) + m.b;
       const s = frame(el, W, H);
       const x0 = 1997, x1 = PARTIAL + 1;
@@ -293,17 +298,18 @@
         svg('line', { x1: Math.round(x(yr)) + 0.5, x2: Math.round(x(yr)) + 0.5, y1: m.t, y2: H - m.b }, grid);
         text(s, x(yr), H - m.b + 16, String(yr), { 'text-anchor': 'middle' });
       }
-      // articles per year as stacked dots
+      // each article is one small block, stacked in its year and coloured by chapter
       const per = {};
-      D.pubs.forEach((p) => (per[p.year] = (per[p.year] || 0) + 1));
-      const maxPer = Math.max(...Object.values(per));
-      const dotR = Math.min(2.6, (pubsH - 6) / maxPer / 2.3);
+      D.pubs.slice().sort((a, b) => a.chapter.localeCompare(b.chapter)).forEach((p) => (per[p.year] = per[p.year] || []).push(p));
+      const maxPer = Math.max(...Object.values(per).map((a) => a.length));
+      const pitch = Math.min(6, (pubsH - 4) / maxPer), blockH = pitch - 1.5, blockW = Math.min(16, (x(2001) - x(2000)) * 0.55);
       if (m.l > 20) text(s, 0, m.t + pubsH / 2 + 4, 'Articles', { class: 'track-label' });
-      Object.entries(per).forEach(([yr, n]) => {
-        const g = svg('g', { tabindex: 0, 'aria-label': `${yr}: ${n} articles` }, s);
-        for (let i = 0; i < n; i++) svg('circle', { class: 'pubdot', cx: x(+yr + 0.5), cy: m.t + pubsH - dotR - i * dotR * 2.3, r: dotR }, g);
+      Object.entries(per).forEach(([yr, list]) => {
+        const g = svg('g', { tabindex: 0, role: 'button', 'aria-label': `${yr}: ${list.length} article${list.length > 1 ? 's' : ''}. Filter publications.` }, s);
+        const cx = x(+yr + 0.5);
+        list.forEach((p, i) => svg('rect', { x: cx - blockW / 2, y: m.t + pubsH - (i + 1) * pitch, width: blockW, height: blockH, rx: 1, style: `fill:${CV.chapterVar(p.chapter)}` }, g));
         svg('rect', { class: 'hit', x: x(+yr), y: m.t, width: x(+yr + 1) - x(+yr), height: pubsH }, g);
-        CV.hover(g, (t) => { CV.tip.title(t, yr); t.appendChild(CV.h('div', { class: 'tt-big' }, `${n} article${n > 1 ? 's' : ''}`)); },
+        CV.hover(g, (t) => { CV.tip.title(t, yr); t.appendChild(CV.h('div', { class: 'tt-big' }, `${list.length} article${list.length > 1 ? 's' : ''}`)); t.appendChild(CV.h('div', { class: 'tt-title', style: { marginTop: '4px' } }, 'Click to filter')); },
           () => CV.emit('filter', { year: +yr }));
       });
       tracks.forEach(([label, items], ti) => {
@@ -316,8 +322,8 @@
           const ch = colour[it.org];
           const g = svg('g', { tabindex: 0, 'aria-label': `${it.title || it.degree}, ${it.org}` }, s);
           svg('rect', { class: 'bar ' + cls, x: a, y: ty, width: w, height: trackH, rx: 6, style: ch && !cls ? `fill:${CV.chapterVar(ch)}` : null }, g);
-          const lbl = label === 'Education' ? it.org.replace('University of ', 'U. ').replace(' University', '') : it.org.replace('University of Illinois at Chicago', 'UIC').replace('University of ', 'U. ').replace('Industry (Accreon Inc. from 2017)', 'Industry').replace(' University Nijmegen', '').replace(' University', '');
-          if (lbl.length * 6.4 + 14 < w) text(g, a + 8, ty + trackH / 2 + 4, lbl, { class: 'bar-label' + (cls === 'edu' ? ' dark' : '') });
+          const lbl = SHORT_ORG[it.org] || (cls === 'industry' ? 'Industry' : it.org);
+          if (lbl.length * 6.4 + 12 < w) text(g, a + 8, ty + trackH / 2 + 4, lbl, { class: 'bar-label' + (cls === 'edu' ? ' dark' : '') });
           CV.hover(g, (t) => {
             CV.tip.title(t, `${it.start.slice(0, 4)} – ${it.end ? it.end.slice(0, 4) : 'present'}`);
             t.appendChild(CV.h('div', { class: 'tt-big' }, it.title || it.degree));

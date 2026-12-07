@@ -78,6 +78,14 @@
   });
   $('print-btn') && $('print-btn').addEventListener('click', () => print());
 
+  const talksMore = $('talks-more');
+  talksMore && talksMore.addEventListener('click', () => {
+    const card = $('talks-card'), open = card.classList.toggle('collapsed') === false;
+    talksMore.setAttribute('aria-expanded', String(open));
+    talksMore.textContent = open ? 'Show fewer' : `Show all ${D.conferences.length} presentations`;
+    if (!open) card.scrollIntoView({ block: 'nearest' });
+  });
+
   /* ---------------------------------------------------------------- charts */
   const C = CV.charts;
   C.heroSpark('epmc');
@@ -133,8 +141,13 @@
     const toks = fold(input.value.trim()).split(/\s+/).filter(Boolean);
     let pool;
     if (!toks.length) pool = entries.filter((e) => e.group === 'Sections' || e.group === 'Actions').concat(entries.filter((e) => e.group === 'Publications').slice(0, 5));
-    else pool = entries.map((e) => [e, score(e, toks)]).filter(([, s]) => s > 0).sort((a, b) => b[1] - a[1]).slice(0, 40).map(([e]) => e);
-    const order = ['Sections', 'Actions', 'Publications', 'Co-authors', 'Themes'];
+    else {
+      // best matches first, then a few per group so people and themes are not buried under articles
+      const cap = { Sections: 4, Actions: 4, 'Co-authors': 6, Themes: 5, Publications: 25 }, used = {};
+      pool = entries.map((e) => [e, score(e, toks)]).filter(([, s]) => s > 0).sort((a, b) => b[1] - a[1])
+        .filter(([e]) => (used[e.group] = (used[e.group] || 0) + 1) <= cap[e.group]).map(([e]) => e);
+    }
+    const order = ['Sections', 'Actions', 'Co-authors', 'Themes', 'Publications'];
     pool.sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group));
     shown = pool; active = 0;
     CV.clear(results);
