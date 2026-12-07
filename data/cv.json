@@ -105,13 +105,6 @@
    "city": "Fredericton, NB"
   },
   {
-   "start": "2006-11",
-   "end": "2011-11",
-   "degree": "PhD candidate, Behavioural Science Institute",
-   "org": "Radboud University Nijmegen",
-   "city": "Nijmegen, Netherlands"
-  },
-  {
    "start": "2004-12",
    "end": "2006-03",
    "degree": "Graham School of General Studies",
@@ -158,18 +151,18 @@
    "lat": 51.8126,
    "lon": 5.8372,
    "track": "research",
-   "text": "Supervised master’s and bachelor’s theses (study design, analysis, presentation and writing); collaborated on ongoing EEG and behavioural studies and wrote up PhD-era data for publication."
+   "text": "Supervised master’s and bachelor’s theses (study design, analysis, presentation and writing); collaborated on ongoing EEG and behavioural studies and wrote up earlier studies for publication."
   },
   {
    "start": "2006-11",
    "end": "2011-11",
-   "title": "PhD Candidate, Behavioural Sciences",
+   "title": "Junior Researcher, Behavioural Science Institute",
    "org": "Radboud University Nijmegen",
    "city": "Nijmegen, Netherlands",
    "lat": 51.8126,
    "lon": 5.8372,
    "track": "research",
-   "text": "Behavioural and functional MRI studies of how induced mood and depression shape memory, interpretation and face processing, at the Behavioural Science Institute."
+   "text": "Behavioural and functional MRI studies of how induced mood and depression shape memory, interpretation and face processing."
   },
   {
    "start": "2004-08",
