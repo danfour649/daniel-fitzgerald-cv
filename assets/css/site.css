@@ -621,6 +621,9 @@ html:not(.js) .js-only, .js .no-js-only { display: none !important; }
 @media print {
   @page { margin: 16mm 14mm; }
   .reveal { animation: none !important; }
+  /* conventional CV order on paper: profile, career, publications, presentations, the rest */
+  main { display: flex; flex-direction: column; }
+  #overview { order: 1; } #career { order: 2; } #publications { order: 3; } #presentations { order: 4; } #more { order: 5; }
   :root { --page: #fff; --surface: #fff; --ink: #000; --ink-2: #333; --border: #ccc; --line: #ddd; }
   body { font: 10.5pt/1.45 var(--font-serif); background: #fff; }
   .site-header, .skip, .filters, .year-hist, .result-bar, .cta-row, .profile-card .segmented, .hero-spark,
@@ -655,6 +658,8 @@ html:not(.js) .js-only, .js .no-js-only { display: none !important; }
   .link-grid a { border: 0; padding: 0; font-size: 9.5pt; }
   .talk-year li, .positions > li { break-inside: avoid; }
   .talk-year > h3 { break-after: avoid; }
+  h2, h3, .section-head { break-after: avoid; }
+  .tile .info { display: none !important; }
   a { color: #000; text-decoration: none; }
   .position { break-inside: avoid; }
   .site-footer { margin-top: 18pt; padding: 0; border: 0; font-size: 8.5pt; }
