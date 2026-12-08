@@ -159,9 +159,33 @@ def header(cv) -> str:
 
 
 # --------------------------------------------------------------------- hero
+# Citation sources for the "At a glance" switcher, in button order; the first is the default.
+def citation_sources(metrics) -> list[dict]:
+    n = metrics["articles"]
+    return [
+        {"key": "scholar", "label": "Google Scholar", "name": "Google Scholar", "scope": "all indexed items",
+         "note": f"As reported on the Google Scholar profile, which also counts items beyond these {n} journal articles. "
+                 f"The other indexes count only these articles."},
+        {"key": "openalex", "label": "OpenAlex", "name": "OpenAlex", "scope": f"across {n} articles",
+         "note": "OpenAlex indexes journals, books, preprints and conference papers, so counts run higher than Europe PMC."},
+        {"key": "s2", "label": "Semantic Scholar", "name": "Semantic Scholar", "scope": f"across {n} articles",
+         "note": f"Semantic Scholar also flags “highly influential” citations: {fmt(metrics['influential'])} across these articles."},
+        {"key": "epmc", "label": "Europe PMC", "name": "Europe PMC", "scope": f"across {n} articles",
+         "note": "Europe PMC counts citations from PubMed-indexed literature — the most conservative of the four."},
+    ]
+
+
 def hero(cv, metrics, pubs, coauthors) -> str:
     p = cv["profile"]
     src = metrics["sources"]["epmc"]
+    sources = citation_sources(metrics)
+    default = sources[0]
+    dsrc = metrics["sources"][default["key"]]
+    seg = "".join(
+        f'<button type="button" data-src="{s["key"]}" data-name="{esc(s["name"])}" data-scope="{esc(s["scope"])}" '
+        f'data-note="{esc(s["note"])}" aria-pressed="{str(s is default).lower()}">{esc(s["label"])}</button>'
+        for s in sources)
+    h_sub = "Google Scholar profile" if default["key"] == "scholar" else f"m-quotient {metrics['m_quotient']}"
     top = max(pubs, key=lambda x: x["cites"]["epmc"])
     phan = next((c for c in coauthors if c["k"] == "phan_k"), None)
     top_rank = (" — in the top 1% of its field by normalised citations (OpenAlex)" if top["top1"] else
@@ -183,7 +207,7 @@ def hero(cv, metrics, pubs, coauthors) -> str:
         for l in cv["links"])
     dls = cv["downloads"]
     tiles = [
-        ("h", "h-index", src["h"], f"m-quotient {metrics['m_quotient']}", "h papers with at least h citations each. m-quotient = h ÷ years since first article."),
+        ("h", "h-index", dsrc["h"], h_sub, "h papers with at least h citations each. m-quotient = h ÷ years since first article."),
         ("articles", "Articles", metrics["articles"], f"{metrics['span'][0]}–{metrics['span'][1]}", "Peer-reviewed journal articles indexed in PubMed."),
         ("coauthors", "Co-authors", metrics["coauthors"], f"{metrics['institutions']} institutions · {metrics['countries']} countries", "Distinct co-authors across all articles."),
         ("top1", "Top-1% papers", metrics["top1"], f"{metrics['top10']} in the top 10%", "Articles in the top 1% of their field, year and type by normalised citations (OpenAlex)."),
@@ -224,23 +248,18 @@ def hero(cv, metrics, pubs, coauthors) -> str:
     <section class="profile-card" aria-labelledby="pc-title">
       <header>
         <h2 id="pc-title">At a glance</h2>
-        <div class="segmented js-only" role="group" aria-label="Citation source">
-          <button type="button" data-src="epmc" aria-pressed="true">Europe PMC</button>
-          <button type="button" data-src="openalex" aria-pressed="false">OpenAlex</button>
-          <button type="button" data-src="s2" aria-pressed="false">Semantic Scholar</button>
-          <button type="button" data-src="scholar" aria-pressed="false">Scholar</button>
-        </div>
+        <div class="segmented js-only" role="group" aria-label="Citation source">{seg}</div>
       </header>
       <div class="hero-figure">
         <div>
           <div class="label">Citations</div>
-          <div class="value" data-m="citations">{fmt(src['citations'])}</div>
-          <div class="sub" data-m="citations-sub">Europe PMC · across {metrics['articles']} articles</div>
+          <div class="value" data-m="citations">{fmt(dsrc['citations'])}</div>
+          <div class="sub" data-m="citations-sub">{esc(default['name'])} · {esc(default['scope'])}</div>
         </div>
         <svg class="hero-spark" id="hero-spark" role="img" aria-label="Citations per year"></svg>
       </div>
       <div class="tiles">{tile_html}</div>
-      <p class="card-note" data-m="note">Counts differ by index: Europe PMC counts citations from PubMed-indexed literature; OpenAlex and Semantic Scholar index more broadly.</p>
+      <p class="card-note" data-m="note">{esc(default['note'])}</p>
     </section>
   </div>
 </section>"""

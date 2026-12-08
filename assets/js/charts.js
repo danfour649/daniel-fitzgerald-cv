@@ -30,8 +30,7 @@
     if (!el) return;
     const series = source === 'openalex' ? M.oa_by_year : source === 'epmc' ? M.citations_by_year : null;
     CV.clear(el);
-    if (!series) { el.style.visibility = 'hidden'; return; }
-    el.style.visibility = '';
+    if (!series) { sourceBars(el, source); return; }
     const data = series.filter((r) => r.year < PARTIAL);
     const W = el.clientWidth || 220, H = el.clientHeight || 64, pad = 5;
     el.setAttribute('viewBox', `0 0 ${W} ${H}`);
@@ -47,6 +46,38 @@
     const peak = data.reduce((a, b) => (b.total > a.total ? b : a));
     el.setAttribute('aria-label', `Citations per year ${data[0].year}–${data[data.length - 1].year}; peak ${peak.total} in ${peak.year}; ${data[data.length - 1].total} in ${data[data.length - 1].year}.`);
   };
+
+  // Sources without per-year counts (Google Scholar, Semantic Scholar): compare
+  // the four indexes instead, current one highlighted; each row switches source.
+  const SOURCE_ORDER = [['scholar', 'Google Scholar'], ['openalex', 'OpenAlex'], ['s2', 'Semantic Scholar'], ['epmc', 'Europe PMC']];
+  function sourceBars(el, current) {
+    const W = el.clientWidth || 220, H = el.clientHeight || 64;
+    el.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    const rows = SOURCE_ORDER.map(([k, name]) => ({ k, name, n: M.sources[k].citations }));
+    const max = Math.max(...rows.map((r) => r.n));
+    const rowH = H / rows.length, barH = Math.min(7, rowH - 9);
+    // labels first, so the bars start just after the widest name at any width
+    const groups = rows.map((r, i) => {
+      const y0 = i * rowH, on = r.k === current;
+      const g = svg('g', { class: 'src-row', role: 'button', tabindex: on ? -1 : 0, 'aria-label': `${r.name}: ${CV.fmt(r.n)} citations` }, el);
+      svg('rect', { class: 'hit', x: 0, y: y0, width: W, height: rowH }, g);
+      const t = text(g, 0, y0 + rowH / 2 + 3.5, r.name, { class: on ? 'label-strong' : '', style: 'font-size:10.5px' });
+      return { r, g, t, y0, on };
+    });
+    let widest = 0;
+    groups.forEach(({ t }) => { try { widest = Math.max(widest, t.getComputedTextLength()); } catch (e) { widest = 84; } });
+    const labelW = Math.min(Math.ceil(widest) + 8, W * 0.62);
+    groups.forEach(({ r, g, y0, on }) => {
+      const bw = Math.max(3, ((W - labelW) * r.n) / max);
+      const by = y0 + (rowH - barH) / 2, rr = Math.min(3, barH / 2, bw);
+      // horizontal bar, rounded at the data end only
+      svg('path', { d: `M${labelW},${by}H${labelW + bw - rr}Q${labelW + bw},${by} ${labelW + bw},${by + rr}V${by + barH - rr}Q${labelW + bw},${by + barH} ${labelW + bw - rr},${by + barH}H${labelW}Z`,
+        style: on ? 'fill:var(--accent)' : 'fill:var(--ink-3);opacity:.45' }, g);
+      if (!on) g.addEventListener('click', () => CV.emit('source', r.k));
+      g.addEventListener('keydown', (e) => { if (!on && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); CV.emit('source', r.k); } });
+    });
+    el.setAttribute('aria-label', 'Citations by index: ' + rows.map((r) => `${r.name} ${CV.fmt(r.n)}`).join(', ') + '.');
+  }
 
   /* ------------------------------------------------------- citations/year */
   charts.citations = function (el) {
