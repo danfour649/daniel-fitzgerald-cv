@@ -42,21 +42,18 @@
   sections.forEach((s) => io.observe(s));
 
   /* ------------------------------------------------- metric source switch */
-  const SRC = {
-    epmc: { name: 'Europe PMC', note: 'Europe PMC counts citations from PubMed-indexed literature — the most conservative of the four.' },
-    openalex: { name: 'OpenAlex', note: 'OpenAlex indexes journals, books, preprints and conference papers, so counts run higher than Europe PMC.' },
-    s2: { name: 'Semantic Scholar', note: 'Semantic Scholar also flags “highly influential” citations: ' + CV.fmt(M.influential) + ' across these articles.' },
-    scholar: { name: 'Google Scholar', note: 'As reported on the Google Scholar profile, which also counts items beyond these 41 journal articles. Per-year data not available.' },
-  };
   const card = document.querySelector('.profile-card');
   const setM = (k, v) => card.querySelectorAll(`[data-m="${k}"]`).forEach((el) => (el.textContent = v));
+  // names, scopes and notes live on the buttons (rendered by scripts/render.py)
+  const srcBtn = (key) => card.querySelector(`[data-src="${key}"]`);
+  const currentSource = () => card.querySelector('[data-src][aria-pressed="true"]').dataset.src;
   function showSource(key) {
-    const s = M.sources[key];
+    const s = M.sources[key], b = srcBtn(key);
     setM('citations', CV.fmt(s.citations));
-    setM('citations-sub', `${SRC[key].name} · ${key === 'scholar' ? 'all indexed items' : 'across ' + M.articles + ' articles'}`);
+    setM('citations-sub', `${b.dataset.name} · ${b.dataset.scope}`);
     setM('h', String(s.h));
     setM('h-sub', key === 'scholar' ? 'Google Scholar profile' : `m-quotient ${(s.h / (M.partial_year - M.span[0] + 1)).toFixed(2)}`);
-    setM('note', SRC[key].note);
+    setM('note', b.dataset.note);
     card.querySelectorAll('[data-src]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.src === key)));
     CV.charts.heroSpark(key);
   }
@@ -88,8 +85,9 @@
 
   /* ---------------------------------------------------------------- charts */
   const C = CV.charts;
-  C.heroSpark('epmc');
-  addEventListener('resize', () => C.heroSpark(card.querySelector('[data-src][aria-pressed="true"]').dataset.src));
+  C.heroSpark(currentSource());
+  addEventListener('resize', () => C.heroSpark(currentSource()));
+  CV.on('source', showSource);
   C.citations($('chart-citations'));
   C.hindex($('chart-hindex'));
   C.fwci($('chart-fwci'));
