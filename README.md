@@ -29,6 +29,10 @@ that produces a conventional CV.
 
 ```
 index.html                 generated — do not edit by hand
+papers/<year>-<title>/     generated — one page per article, with Google Scholar citation_* tags
+sitemap.xml, robots.txt    generated — for search engines
+llms.txt                   generated — plain-text summary for AI assistants
+vercel.json                hosting: trailing-slash URLs for the article pages
 assets/css/site.css        design system, components, dark mode, print
 assets/js/core.js          shared helpers (SVG, scales, tooltips, events)
 assets/js/charts.js        impact, h-index, FWCI, timeline, career charts
@@ -58,7 +62,8 @@ for the link-preview image and the CV PDF.
 #    Semantic Scholar); cached in .cache/, --refresh ignores the cache
 python3 scripts/fetch_data.py --refresh
 
-# 2. rebuild index.html, assets/data/profile.js and the citation exports
+# 2. rebuild index.html, the article pages, sitemap/robots/llms.txt,
+#    assets/data/profile.js and the citation exports
 python3 scripts/build.py
 
 # 3. regenerate the 1200×630 link-preview image and the long-form CV PDF
@@ -71,6 +76,19 @@ node scripts/cv_pdf.js
   `data/publications.seed.json`, then run steps 1–3.
 - **Edit CV content** (positions, talks, skills, links): edit `data/cv.json`,
   then run steps 2–3.
+
+## Search engines
+
+- The page title, description and structured data (schema.org `ProfilePage`,
+  `Person` with `alternateName`, `WebSite`) lead with the names people search
+  for and the city. The aliases live in `profile.aka` in `data/cv.json`.
+- Each article has its own page under `papers/`, with the Highwire Press
+  `citation_*` tags Google Scholar reads (including `citation_pdf_url` where an
+  author PDF exists), `ScholarlyArticle` and `BreadcrumbList` data, and the
+  abstract. Publication titles on the main page link to these pages.
+- `sitemap.xml` lists the main page and every article page; `robots.txt` points
+  to it. After a deploy, submit the sitemap in Google Search Console and Bing
+  Webmaster Tools.
 
 ## Notes on the numbers
 
