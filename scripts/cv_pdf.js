@@ -13,6 +13,15 @@ const out = path.join(root, 'files', 'Daniel-Fitzgerald-Academic-CV-long-form.pd
   await page.goto('file://' + path.join(root, 'index.html') + '?sort=newest');
   await page.waitForFunction(() => document.body.classList.contains('ready'));
   const name = await page.evaluate(() => window.PROFILE.profile.name);
+  // relative links (article pages, PDFs) would print as file:// paths: point them at the live site instead
+  await page.evaluate(() => {
+    const site = window.PROFILE.profile.site_url;
+    if (!site) return;
+    document.querySelectorAll('a[href]').forEach((a) => {
+      const h = a.getAttribute('href');
+      if (!/^([a-z]+:|#)/i.test(h)) a.setAttribute('href', new URL(h, site).href);
+    });
+  });
   await page.emulateMedia({ media: 'print' });
   await page.pdf({
     path: out,

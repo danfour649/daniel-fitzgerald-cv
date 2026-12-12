@@ -18,8 +18,11 @@ import json
 import math
 import pathlib
 import re
+import shutil
 import statistics
 import unicodedata
+
+import render  # sibling module: page templates
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -663,8 +666,53 @@ def export_csl(pubs) -> list:
 
 
 # ------------------------------------------------------------------ main
+def assign_slugs(pubs) -> None:
+    """papers/<year>-<title words>/ — readable, stable, and at most ~72 characters."""
+    used = set()
+    for p in pubs:
+        out = str(p["year"])
+        for w in render.slug(p["title"]).split("-"):
+            if len(out) + 1 + len(w) > 72:
+                break
+            out += "-" + w
+        if out in used:
+            out += "-" + p["pmid"]
+        used.add(out)
+        p["slug"] = out
+
+
+def sitemap_xml(site, pubs) -> str:
+    when = META["fetched"]
+    urls = [site] + [site + render.paper_path(p) for p in sorted(pubs, key=lambda p: (-p["year"], p["slug"]))]
+    body = "".join(f"  <url><loc>{html.escape(u)}</loc><lastmod>{when}</lastmod></url>\n" for u in urls)
+    return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}</urlset>\n'
+
+
+def llms_txt(site, pubs, metrics) -> str:
+    """A plain-text summary for AI assistants and answer engines (llmstxt.org)."""
+    prof = CV["profile"]
+    aka = prof.get("aka") or []
+    sch = metrics["sources"]["scholar"]
+    lines = [f"# {prof['name']}" + (f" ({aka[0]})" if aka else ""), "",
+             f"> {prof['headline']}. Based in {prof['location']}. {metrics['articles']} peer-reviewed articles "
+             f"({metrics['span'][0]}–{metrics['span'][1]}); {sch['citations']:,} citations and h-index {sch['h']} on Google Scholar.", "",
+             f"Also known as: {', '.join(aka)}." if aka else "", "",
+             f"- [Research profile and academic CV]({site}): interactive co-author network, citation analytics, full publication list",
+             f"- [Academic CV (PDF)]({site}{CV['downloads'][0]['file']})",
+             f"- [All publications (BibTeX)]({site}files/exports/fitzgerald-publications.bib)", "",
+             "## Profiles", ""]
+    lines += [f"- [{l['label']}]({l['url']})" + (f": {l['id']}" if l.get("id") else "") for l in CV["links"]]
+    if CV.get("ventures"):
+        lines += ["", "## Ventures", ""] + [f"- [{v['label']}]({v['url']})" for v in CV["ventures"]]
+    lines += ["", "## Publications", ""]
+    for p in sorted(pubs, key=lambda p: (-p["year"], p["slug"])):
+        lines.append(f"- [{p['title']}]({site}{render.paper_path(p)}): {p['cite']['vancouver']}")
+    return "\n".join(lines).replace("\n\n\n", "\n\n") + "\n"
+
+
 def main():
     pubs = build_pubs()
+    assign_slugs(pubs)
     coauthors = build_coauthors(pubs)
     edges = build_edges(pubs)
     second, n_second = build_second_degree(coauthors)
@@ -706,10 +754,21 @@ def main():
     (exports / "fitzgerald-publications.csl.json").write_text(
         json.dumps(export_csl(pubs), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    import render  # noqa: E402  (sibling module)
     page = render.render_page(pubs=pubs, coauthors=coauthors, second=second, metrics=metrics, tags=tags,
                               places=places, countries=countries, cv=CV, chapters=CHAPTERS, meta=META)
     (ROOT / "index.html").write_text(page, encoding="utf-8")
+
+    # one page per article (Google Scholar citation_* tags), plus the files crawlers look for
+    shutil.rmtree(ROOT / "papers", ignore_errors=True)
+    articles = render.paper_pages(pubs=pubs, cv=CV, chapters=CHAPTERS, coauthors=coauthors, meta=META)
+    for rel, doc in articles.items():
+        (ROOT / rel).parent.mkdir(parents=True, exist_ok=True)
+        (ROOT / rel).write_text(doc, encoding="utf-8")
+    site = CV["profile"].get("site_url", "")
+    if site:
+        (ROOT / "sitemap.xml").write_text(sitemap_xml(site, pubs), encoding="utf-8")
+        (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site}sitemap.xml\n", encoding="utf-8")
+        (ROOT / "llms.txt").write_text(llms_txt(site, pubs, metrics), encoding="utf-8")
 
     print(f"built: {len(pubs)} pubs, {len(coauthors)} co-authors, {len(edges)} co-author links, "
           f"{len(second)} second-degree shown of {n_second}, {len(places)} cities in {len(countries)} countries; "

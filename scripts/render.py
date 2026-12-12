@@ -56,78 +56,125 @@ ID_ICON = {  # small identity marks for profile links (text-only, no third-party
 def id_icon(kind: str) -> str:
     color, text = ID_ICON.get(kind, ("#888", "•"))
     fs = "8px" if len(text) > 1 else "9.5px"
-    return f'<span class="ico" style="background:{color};font-size:{fs}" aria-hidden="true">{esc(text)}</span>'
+    return f'<span class="ico ico-{esc(kind)}" style="background:{color};font-size:{fs}" aria-hidden="true">{esc(text)}</span>'
 
 
 # --------------------------------------------------------------------- head
-def head(cv, metrics, pubs, meta) -> str:
-    p = cv["profile"]
-    src = metrics["sources"]["epmc"]
-    desc = (f"{p['name']} — {p['headline']}. {metrics['articles']} peer-reviewed articles "
-            f"({metrics['span'][0]}–{metrics['span'][1]}), {fmt(src['citations'])} citations, h-index {src['h']} "
-            f"(Europe PMC). Interactive co-author network, citation analytics and full publication list.")
-    favicon = ("data:image/svg+xml," + re.sub(r"\s+", " ", """<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'>
-      <defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%231757ac'/>
-      <stop offset='.6' stop-color='%23338ced'/><stop offset='1' stop-color='%2300b894'/></linearGradient></defs>
-      <rect width='64' height='64' rx='14' fill='url(%23g)'/><text x='32' y='42' font-family='Georgia,serif'
-      font-size='26' font-weight='700' text-anchor='middle' fill='white'>DF</text></svg>""")).replace('"', "%22")
+FAVICON = ("data:image/svg+xml," + re.sub(r"\s+", " ", """<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'>
+  <defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%231757ac'/>
+  <stop offset='.6' stop-color='%23338ced'/><stop offset='1' stop-color='%2300b894'/></linearGradient></defs>
+  <rect width='64' height='64' rx='14' fill='url(%23g)'/><text x='32' y='42' font-family='Georgia,serif'
+  font-size='26' font-weight='700' text-anchor='middle' fill='white'>DF</text></svg>""")).replace('"', "%22")
+THEME_BOOT = """<script>
+  (function () {
+    var d = document.documentElement; d.classList.add('js');
+    try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') d.dataset.theme = t; } catch (e) {}
+  })();
+</script>"""
 
-    site = p.get("site_url", "")
-    canonical = (f'\n<meta property="og:url" content="{esc(site)}">\n<link rel="canonical" href="{esc(site)}">') if site else ""
-    same_as = [l["url"] for l in cv["links"]]
-    graph = [{
-        "@type": "Person", "@id": "#person", "name": p["name"], "givenName": p["given"], "familyName": p["family"],
-        "jobTitle": "Senior data engineer", "description": p["headline"], **({"url": site} if site else {}),
+
+def paper_path(p) -> str:
+    """Site-relative path of an article's own page (trailing slash: served as papers/<slug>/index.html)."""
+    return f"papers/{p['slug']}/"
+
+
+def names(p) -> tuple[str, str]:
+    """('Daniel Fitzgerald', 'Dan Fitz'): the plain name people search for, and the first alias."""
+    aka = p.get("aka") or []
+    return f"{p['given']} {p['family']}", (aka[0] if aka else "")
+
+
+def person_ld(cv, site) -> dict:
+    p = cv["profile"]
+    return {
+        "@type": "Person", "@id": f"{site}#person", "name": p["name"], "alternateName": p.get("aka", []),
+        "givenName": p["given"], "familyName": p["family"],
+        "jobTitle": "Senior data engineer", "description": p["headline"], **({"url": site, "mainEntityOfPage": site} if site else {}),
         "address": {"@type": "PostalAddress", "addressLocality": "Fredericton", "addressRegion": "NB", "addressCountry": "CA"},
+        "homeLocation": {"@type": "Place", "name": p["location"]},
         "identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": p["orcid"]},
-        "sameAs": same_as,
+        "sameAs": [l["url"] for l in cv["links"]],
         "alumniOf": [{"@type": "CollegeOrUniversity", "name": n} for n in dict.fromkeys(e["org"] for e in cv["education"])],
         "knowsAbout": ["Affective neuroscience", "Functional MRI", "Social anxiety disorder", "Emotion regulation",
                        "Amygdala", "Data engineering"],
-    }]
-    for pub in pubs:
-        graph.append({
-            "@type": "ScholarlyArticle", "@id": f"https://doi.org/{pub['doi']}", "headline": pub["title"][:110],
-            "name": pub["title"], "datePublished": str(pub["year"]),
-            "author": [{"@type": "Person", "name": a["n"]} if not a.get("me") else {"@id": "#person"}
-                       for a in pub["authors"]],
-            "isPartOf": {"@type": "Periodical", "name": pub["journal"]},
-            "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": pub["doi"]},
-                           {"@type": "PropertyValue", "propertyID": "PMID", "value": pub["pmid"]}],
-            "sameAs": f"https://pubmed.ncbi.nlm.nih.gov/{pub['pmid']}/",
-        })
-    ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":"))
-    ld = ld.replace("</", "<\\/")
+    }
+
+
+def article_ld(pub, site, with_abstract=False) -> dict:
+    d = {
+        "@type": "ScholarlyArticle", "@id": f"https://doi.org/{pub['doi']}", "headline": pub["title"][:110],
+        "name": pub["title"], "datePublished": pub.get("date") or str(pub["year"]),
+        **({"url": site + paper_path(pub)} if site and pub.get("slug") else {}),
+        "author": [{"@type": "Person", "name": a["n"]} if not a.get("me") else {"@id": f"{site}#person"}
+                   for a in pub["authors"]],
+        "isPartOf": {"@type": "Periodical", "name": pub["journal"]},
+        "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": pub["doi"]},
+                       {"@type": "PropertyValue", "propertyID": "PMID", "value": pub["pmid"]}],
+        "sameAs": [f"https://doi.org/{pub['doi']}", f"https://pubmed.ncbi.nlm.nih.gov/{pub['pmid']}/"],
+    }
+    if with_abstract and pub.get("abstract"):
+        d["abstract"] = " ".join(((a["label"].title() + ": ") if a["label"] else "") + a["text"] for a in pub["abstract"])
+    if with_abstract and pub.get("mesh"):
+        d["keywords"] = [m["t"] for m in pub["mesh"]]
+    if pub.get("oa", {}).get("is_oa"):
+        d["isAccessibleForFree"] = True
+    return d
+
+
+def json_ld(graph) -> str:
+    return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False,
+                      separators=(",", ":")).replace("</", "<\\/")
+
+
+def head(cv, metrics, pubs, meta) -> str:
+    p = cv["profile"]
+    site = p.get("site_url", "")
+    plain, nick = names(p)
+    scholar = metrics["sources"]["scholar"]
+    # lead with the names people search for (and the city), as mvtfredericton.ca does with its alias
+    title = f"{plain} ({nick}) — Research CV · Fredericton, NB" if nick else f"{p['name']} — Research CV"
+    desc = (f"{p['name']}{f' ({nick})' if nick else ''}, Fredericton, New Brunswick: affective neuroscience & fMRI "
+            f"researcher ({metrics['articles']} articles, {fmt(scholar['citations'])} Google Scholar citations), "
+            f"now a senior data engineer. Publications, co-author network and citation analytics.")
+    canonical = (f'\n<meta property="og:url" content="{esc(site)}">\n<link rel="canonical" href="{esc(site)}">') if site else ""
+    graph = [
+        {"@type": "WebSite", "@id": f"{site}#website", "url": site, "name": plain,
+         "alternateName": [x for x in (p["name"], nick) if x], "inLanguage": "en-CA", "publisher": {"@id": f"{site}#person"}},
+        {"@type": "ProfilePage", "@id": f"{site}#profile-page", "url": site, "name": title, "inLanguage": "en-CA",
+         "isPartOf": {"@id": f"{site}#website"}, "mainEntity": {"@id": f"{site}#person"},
+         "dateModified": metrics.get("generated") or meta["fetched"]},
+        person_ld(cv, site),
+    ] + [article_ld(pub, site) for pub in pubs]
 
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{esc(p['name'])} — Research profile &amp; academic CV</title>
+<title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="author" content="{esc(p['name'])}">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="{esc(p['name'])} — Research profile">
+<meta property="og:site_name" content="{esc(plain)}">
+<meta property="og:locale" content="en_CA">
+<meta property="og:title" content="{esc(p['name'])}{esc(f' ({nick})' if nick else '')} — Research profile">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{esc(site)}assets/img/og-card.png">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">{canonical}
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{esc(p['name'])} — research profile summary card">{canonical}
 <meta property="profile:first_name" content="{esc(p['given'])}">
 <meta property="profile:last_name" content="{esc(p['family'])}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{favicon}">
+<link rel="icon" href="{FAVICON}">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
 <link rel="stylesheet" href="assets/css/site.css?v={ASSET_VERSION}">
-<script>
-  (function () {{
-    var d = document.documentElement; d.classList.add('js');
-    try {{ var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') d.dataset.theme = t; }} catch (e) {{}}
-  }})();
-</script>
-<script type="application/ld+json">{ld}</script>
+{THEME_BOOT}
+<script type="application/ld+json">{json_ld(graph)}</script>
 </head>"""
 
 
@@ -191,7 +238,7 @@ def hero(cv, metrics, pubs, coauthors) -> str:
     top_rank = (" — in the top 1% of its field by normalised citations (OpenAlex)" if top["top1"] else
                 " — in the top 10% of its field (OpenAlex)" if top["top10"] else "")
     bio = (
-        f"Daniel A. Fitzgerald spent fifteen years in human affective neuroscience, running and analysing functional MRI, "
+        f"{esc(p['name'])}{f' ({esc(names(p)[1])})' if names(p)[1] else ''} spent fifteen years in human affective neuroscience, running and analysing functional MRI, "
         f"MR spectroscopy, EEG and psychophysiology studies of how the brain generates and regulates emotion, and how "
         f"those circuits differ in social anxiety, depression, PTSD and impulsive aggression. He worked at Wayne State "
         f"University, the University of Chicago, Radboud University Nijmegen and the University of Illinois at Chicago"
@@ -205,6 +252,9 @@ def hero(cv, metrics, pubs, coauthors) -> str:
         f'<li><a class="chip" href="{esc(l["url"])}" rel="me noopener">{id_icon(l["kind"])}{esc(l["label"])}'
         f'{(" <small>" + esc(l["id"]) + "</small>") if l.get("id") and l["kind"] in ("wos", "scopus") else ""}</a></li>'
         for l in cv["links"])
+    gh = next((l for l in cv["links"] if l["kind"] == "github"), None)
+    github_badge = (f'<a class="orcid-badge" href="{esc(gh["url"])}" rel="me">{id_icon("github")}'
+                    f'<span>github.com/{esc(gh.get("id") or gh["url"].rstrip("/").rsplit("/", 1)[-1])}</span></a>') if gh else ""
     dls = cv["downloads"]
     tiles = [
         ("h", "h-index", dsrc["h"], h_sub, "h papers with at least h citations each. m-quotient = h ÷ years since first article."),
@@ -229,6 +279,7 @@ def hero(cv, metrics, pubs, coauthors) -> str:
         <span>{ICONS['pin']}{esc(p['location'])}</span>
         <a href="mailto:{esc(p['email'])}">{ICONS['mail']}{esc(p['email'])}</a>
         <a class="orcid-badge" href="https://orcid.org/{esc(p['orcid'])}" rel="me">{id_icon('orcid')}<span>orcid.org/{esc(p['orcid'])}</span></a>
+        {github_badge}
       </div>
       <p class="bio">{bio}</p>
       <ul class="id-chips" aria-label="Researcher identifiers and profiles">{chips}</ul>
@@ -480,6 +531,25 @@ def research(tags, metrics) -> str:
 
 
 # ------------------------------------------------------------- publications
+def pub_badges(p, ch) -> list[str]:
+    badges = []
+    if p["role"] == "first":
+        badges.append('<span class="badge accent">First author</span>')
+    if p["top1"]:
+        badges.append(f'<span class="badge good" title="Top 1% of its field by normalised citations (OpenAlex)">{ICONS["award"]}Top 1% of field</span>')
+    elif p["top10"]:
+        badges.append(f'<span class="badge good" title="Top 10% of its field by normalised citations (OpenAlex)">{ICONS["award"]}Top 10% of field</span>')
+    if p["oa"]["is_oa"]:
+        badges.append(f'<span class="badge" title="Open access ({esc(p["oa"]["status"])})">{ICONS["unlock"]}Open access</span>')
+    if p["pdf"]:
+        badges.append(f'<span class="badge">{ICONS["file"]}Author PDF</span>')
+    for t in p["pubtypes"]:
+        if t in ("Randomized Controlled Trial", "Clinical Trial", "Controlled Clinical Trial"):
+            badges.append(f'<span class="badge">{esc("RCT" if t.startswith("Randomized") else t)}</span>')
+    badges.append(f'<span class="badge" title="Daniel’s affiliation on this article">{esc(p["institution"] or ch["short"])}</span>')
+    return badges
+
+
 def pub_item(p, chapters, co_by_k) -> str:
     ch = {c["id"]: c for c in chapters}[p["chapter"]]
     authors = []
@@ -502,27 +572,13 @@ def pub_item(p, chapters, co_by_k) -> str:
     if p["pmcid"]:
         venue += f' · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/{esc(p["pmcid"])}/">{esc(p["pmcid"])}</a>'
 
-    badges = []
-    if p["role"] == "first":
-        badges.append('<span class="badge accent">First author</span>')
-    if p["top1"]:
-        badges.append(f'<span class="badge good" title="Top 1% of its field by normalised citations (OpenAlex)">{ICONS["award"]}Top 1% of field</span>')
-    elif p["top10"]:
-        badges.append(f'<span class="badge good" title="Top 10% of its field by normalised citations (OpenAlex)">{ICONS["award"]}Top 10% of field</span>')
-    if p["oa"]["is_oa"]:
-        badges.append(f'<span class="badge" title="Open access ({esc(p["oa"]["status"])})">{ICONS["unlock"]}Open access</span>')
-    if p["pdf"]:
-        badges.append(f'<span class="badge">{ICONS["file"]}Author PDF</span>')
-    for t in p["pubtypes"]:
-        if t in ("Randomized Controlled Trial", "Clinical Trial", "Controlled Clinical Trial"):
-            badges.append(f'<span class="badge">{esc("RCT" if t.startswith("Randomized") else t)}</span>')
-    badges.append(f'<span class="badge" title="Daniel’s affiliation on this article">{esc(p["institution"] or ch["short"])}</span>')
+    badges = pub_badges(p, ch)
 
     abstract = "".join(
         f'<p>{("<b>" + esc(a["label"].title()) + "</b> ") if a["label"] else ""}{esc(a["text"])}</p>' for a in p.get("abstract", []))
     mesh = "".join(f'<li class="{"major" if m["major"] else ""}">{esc(m["t"])}</li>' for m in p["mesh"])
     gs = "https://scholar.google.com/scholar?q=" + html.escape(re.sub(r"\s+", "+", p["title"]), quote=True)
-    links = [f'<a href="https://doi.org/{esc(p["doi"])}">DOI</a>', f'<a href="https://pubmed.ncbi.nlm.nih.gov/{p["pmid"]}/">PubMed</a>']
+    links = [f'<a href="{paper_path(p)}">Article page</a>', f'<a href="https://doi.org/{esc(p["doi"])}">DOI</a>', f'<a href="https://pubmed.ncbi.nlm.nih.gov/{p["pmid"]}/">PubMed</a>']
     if p["pmcid"]:
         links.append(f'<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/{esc(p["pmcid"])}/">PubMed Central</a>')
     links += [f'<a href="https://europepmc.org/article/MED/{p["pmid"]}">Europe PMC</a>',
@@ -541,7 +597,7 @@ def pub_item(p, chapters, co_by_k) -> str:
     return f"""<li class="pub" id="pmid-{p['pmid']}" data-id="{p['pmid']}" data-year="{p['year']}" data-date="{esc(p['date'] or '')}" data-role="{p['role']}" data-chapter="{p['chapter']}" data-cites="{p['cites']['epmc']}" data-fwci="{p['fwci'] or 0}" data-pdf="{1 if p['pdf'] else 0}" data-oa="{1 if p['oa']['is_oa'] else 0}" data-tags="{esc(tag_slugs)}" data-authors="{esc(' '.join(a.get('k', 'me') for a in p['authors']))}">
   <div class="pub-year">{p['year']}<br><span class="chapter-dot c-{p['chapter']}" title="{esc(ch['label'])}"></span></div>
   <div class="pub-main">
-    <h3 class="pub-title"><a href="https://doi.org/{esc(p['doi'])}">{esc(p['title'])}</a></h3>
+    <h3 class="pub-title"><a href="{paper_path(p)}">{esc(p['title'])}</a></h3>
     <p class="pub-authors">{", ".join(authors)}</p>
     <p class="pub-venue">{venue}</p>
     <div class="badges">{"".join(badges)}</div>
@@ -749,7 +805,17 @@ def more(cv, metrics) -> str:
 </section>"""
 
 
-def footer(meta, metrics) -> str:
+def signoff(cv, home) -> str:
+    p = cv["profile"]
+    _, nick = names(p)
+    gh = next((l for l in cv["links"] if l["kind"] == "github"), None)
+    bits = [f'<a href="{home}">{esc(p["name"])}{esc(f" ({nick})" if nick else "")}</a>', esc(p["location"])]
+    if gh:
+        bits.append(f'<a href="{esc(gh["url"])}" rel="me">GitHub: {esc(gh.get("id") or gh["url"])}</a>')
+    return '<p class="signoff">' + " · ".join(bits) + "</p>"
+
+
+def footer(meta, metrics, cv) -> str:
     return f"""
 </main>
 <footer class="site-footer">
@@ -764,6 +830,7 @@ def footer(meta, metrics) -> str:
       <p><b>h-index</b>: h articles with ≥ h citations each. <b>FWCI</b>: citations relative to the world average for the same field, year and type (OpenAlex). <b>Second-degree</b>: researchers who have published with one of Daniel’s co-authors but not with Daniel; split author records merged by name. <b>Themes</b>: rule-based tags from MeSH, keywords and abstracts.</p>
     </div>
   </div>
+  <div class="wrap">{signoff(cv, "#overview")}</div>
 </footer>"""
 
 
@@ -819,6 +886,208 @@ def render_page(*, pubs, coauthors, second, metrics, tags, places, countries, cv
         career(cv, metrics),
         presentations(cv),
         more(cv, metrics),
-        footer(meta, metrics),
+        footer(meta, metrics, cv),
         dialogs(),
     ])
+
+
+# ------------------------------------------------------------ article pages
+# One static page per article at papers/<slug>/ with the Highwire Press citation_* tags Google Scholar reads,
+# ScholarlyArticle + BreadcrumbList structured data, the abstract, and links back into the profile.
+def _fore_full(fore: str) -> str:
+    return " ".join(w + "." if len(w) == 1 else w for w in fore.split())
+
+
+def _short_authors(p) -> str:
+    au = p["authors"]
+    last = lambda a: a.get("last") or a["n"].split()[0]  # noqa: E731
+    if len(au) == 1:
+        return last(au[0])
+    if len(au) == 2:
+        return f"{last(au[0])} & {last(au[1])}"
+    return f"{last(au[0])} et al."
+
+
+def _clip(text: str, n: int) -> str:
+    text = re.sub(r"\s+", " ", text).strip()
+    return text if len(text) <= n else text[:n].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
+def _related(p, pubs, k=4) -> list:
+    mine = {t for dim in p["tags"].values() for t in dim}
+    def score(q):
+        theirs = {t for dim in q["tags"].values() for t in dim}
+        return (len(mine & theirs) + (1 if q["chapter"] == p["chapter"] else 0), q["cites"]["epmc"])
+    return sorted((q for q in pubs if q is not p), key=score, reverse=True)[:k]
+
+
+def paper_page(p, *, pubs, cv, chapters, coauthors, meta, prev=None, nxt=None) -> str:
+    prof = cv["profile"]
+    site = prof.get("site_url", "")
+    _, nick = names(prof)
+    home = "../../"
+    url = site + paper_path(p) if site else ""
+    ch = {c["id"]: c for c in chapters}[p["chapter"]]
+    co_by_k = {c["k"]: c for c in coauthors}
+    who = _short_authors(p)
+    page_title = f"{p['title']} — {who} ({p['year']}), {p['journal']}"
+    abstract_text = " ".join(a["text"] for a in p.get("abstract", []))
+    desc = _clip(f"{who} ({p['year']}), {p['journal']}. {p['tldr'] or abstract_text}", 300)
+
+    # Highwire Press tags (Google Scholar inclusion guidelines)
+    first, _, last = (p["pages"] or "").partition("–")
+    hw = [("citation_title", p["title"])]
+    hw += [("citation_author", f"{a['last']}, {_fore_full(a['fore'])}" if a.get("last") and a.get("fore") else a["n"])
+           for a in p["authors"]]
+    hw += [("citation_publication_date", (p.get("date") or str(p["year"])).replace("-", "/")),
+           ("citation_journal_title", p["journal"]), ("citation_journal_abbrev", p["journal_iso"]),
+           ("citation_volume", p["volume"]), ("citation_issue", p["issue"]),
+           ("citation_firstpage", first), ("citation_lastpage", last),
+           ("citation_doi", p["doi"]), ("citation_pmid", p["pmid"]),
+           ("citation_abstract_html_url", url), ("citation_language", "en")]
+    if p["pdf"]:
+        hw.append(("citation_pdf_url", (site or home) + p["pdf"]))
+    highwire = "\n".join(f'<meta name="{k}" content="{esc(v)}">' for k, v in hw if v)
+
+    art = article_ld(p, site, with_abstract=True)
+    art["mainEntityOfPage"] = url
+    if p["pdf"]:
+        art["encoding"] = {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": site + p["pdf"]}
+    graph = [art,
+             {"@type": "Person", "@id": f"{site}#person", "name": prof["name"], "alternateName": prof.get("aka", []),
+              "url": site, "sameAs": [l["url"] for l in cv["links"]]},
+             {"@type": "BreadcrumbList", "itemListElement": [
+                 {"@type": "ListItem", "position": 1, "name": prof["name"], "item": site},
+                 {"@type": "ListItem", "position": 2, "name": "Publications", "item": f"{site}#publications"},
+                 {"@type": "ListItem", "position": 3, "name": p["title"], "item": url}]}]
+
+    authors = []
+    for a in p["authors"]:
+        if a.get("me"):
+            authors.append(f'<a class="me" href="{home}">{esc(a["n"])}</a>')
+        elif a.get("k") in co_by_k:
+            authors.append(f'<a href="{home}?author={esc(a["k"])}" title="All articles with {esc(co_by_k[a["k"]]["name"])}">{esc(a["n"])}</a>')
+        else:
+            authors.append(esc(a["n"]))
+    vol = ""
+    if p["volume"]:
+        vol = esc(p["volume"]) + (f"({esc(p['issue'])})" if p["issue"] else "") + (f":{esc(p['pages'])}" if p["pages"] else "")
+    venue = f"<em>{esc(p['journal'])}</em>" + (f" {vol}" if vol else "") + f" · {p['year']}"
+
+    actions = []
+    if p["pdf"]:
+        actions.append(f'<a class="btn primary" href="{home}{esc(p["pdf"])}">{ICONS["file"]}Author PDF</a>')
+    actions.append(f'<a class="btn" href="https://doi.org/{esc(p["doi"])}">{ICONS["link"]}Publisher (DOI)</a>')
+    actions.append(f'<a class="btn" href="https://pubmed.ncbi.nlm.nih.gov/{p["pmid"]}/">PubMed</a>')
+    if p["pmcid"]:
+        actions.append(f'<a class="btn" href="https://www.ncbi.nlm.nih.gov/pmc/articles/{esc(p["pmcid"])}/">PubMed Central</a>')
+
+    stats = [("Citations · Europe PMC", fmt(p["cites"]["epmc"])), ("Citations · OpenAlex", fmt(p["cites"]["openalex"])),
+             ("Citations · Semantic Scholar", fmt(p["cites"]["s2"]))]
+    if p["fwci"] is not None:
+        stats.append(("Field-weighted impact", f"{p['fwci']:.1f}" + (f" · {p['percentile']:.0f}th pct" if p["percentile"] is not None else "")))
+    stats_html = "".join(f"<div><dt>{esc(k)}</dt><dd>{v}</dd></div>" for k, v in stats)
+
+    abstract = "".join(f'<p>{("<b>" + esc(a["label"].title()) + "</b> ") if a["label"] else ""}{esc(a["text"])}</p>'
+                       for a in p.get("abstract", []))
+    mesh = "".join(f'<li class="{"major" if m["major"] else ""}">{esc(m["t"])}</li>' for m in p["mesh"])
+    gs = "https://scholar.google.com/scholar?q=" + html.escape(re.sub(r"\s+", "+", p["title"]), quote=True)
+    more_links = [f'<a href="https://europepmc.org/article/MED/{p["pmid"]}">Europe PMC</a>',
+                  f'<a href="https://openalex.org/works/{esc(p["openalex"])}">OpenAlex</a>']
+    if p["s2"]:
+        more_links.append(f'<a href="https://www.semanticscholar.org/paper/{esc(p["s2"])}">Semantic Scholar</a>')
+    more_links.append(f'<a href="{gs}">Google Scholar</a>')
+    if p["oa"]["url"]:
+        more_links.append(f'<a href="{esc(p["oa"]["url"])}">Free full text</a>')
+
+    related = "".join(f'<li><a href="{home}{paper_path(q)}">{esc(q["title"])}<small>{esc(_short_authors(q))} · '
+                      f'<em>{esc(q["journal"])}</em> · {q["year"]}</small></a></li>' for q in _related(p, pubs))
+    pn = []
+    if prev:
+        pn.append(f'<a href="{home}{paper_path(prev)}" rel="prev">← {prev["year"]}: {esc(_clip(prev["title"], 60))}</a>')
+    if nxt:
+        pn.append(f'<a href="{home}{paper_path(nxt)}" rel="next">{nxt["year"]}: {esc(_clip(nxt["title"], 60))} →</a>')
+    tldr = f'<p class="tldr"><b>TL;DR</b>{esc(p["tldr"])}</p>' if p["tldr"] else ""
+    grants = f'<h2>Funding</h2><p class="small-note">{esc(", ".join(p["grants"]))}</p>' if p["grants"] else ""
+    canonical = f'<link rel="canonical" href="{esc(url)}">\n<meta property="og:url" content="{esc(url)}">\n' if url else ""
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{esc(page_title)}</title>
+<meta name="description" content="{esc(desc)}">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+{canonical}<meta property="og:type" content="article">
+<meta property="og:site_name" content="{esc(prof['given'] + ' ' + prof['family'])}">
+<meta property="og:title" content="{esc(p['title'])}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:image" content="{esc(site)}assets/img/og-card.png">
+<meta property="article:published_time" content="{esc(p.get('date') or str(p['year']))}">
+<meta name="twitter:card" content="summary">
+{highwire}
+<link rel="icon" href="{FAVICON}">
+<link rel="stylesheet" href="{home}assets/css/site.css?v={ASSET_VERSION}">
+{THEME_BOOT}
+<script type="application/ld+json">{json_ld(graph)}</script>
+</head>
+<body class="paper-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{home}"><span class="monogram" aria-hidden="true">DF</span><span class="brand-name">{esc(prof['name'])}</span></a>
+    <nav class="nav" aria-label="Profile"><a href="{home}#overview">Profile</a><a href="{home}#publications">Publications</a><a href="{home}#network">Co-authors</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap paper">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{home}">{esc(prof['name'])}</a><span aria-hidden="true">›</span><a href="{home}#publications">Publications</a><span aria-hidden="true">›</span><span aria-current="page">{p['year']} · {esc(p['journal_iso'] or p['journal'])}</span></nav>
+  <article class="paper-main">
+    <p class="eyebrow"><span class="chapter-dot c-{p['chapter']}" aria-hidden="true"></span>{esc(ch['label'])} · {p['year']}</p>
+    <h1>{esc(p['title'])}</h1>
+    <p class="pub-authors">{", ".join(authors)}</p>
+    <p class="pub-venue">{venue} · PMID {p['pmid']} · DOI {esc(p['doi'])}</p>
+    <div class="badges">{"".join(pub_badges(p, ch))}</div>
+    <div class="paper-actions">{"".join(actions)}</div>
+    <dl class="paper-stats">{stats_html}</dl>
+    {tldr}
+    <h2>Abstract</h2>
+    <div class="abstract">{abstract or '<p>No abstract is available for this article.</p>'}</div>
+    {('<h2>MeSH terms</h2><ul class="mesh" aria-label="MeSH terms (asterisk = major topic)">' + mesh + '</ul>') if mesh else ''}
+    {grants}
+    <h2>Cite</h2>
+    <p class="cite-apa">{esc(p['cite']['apa'])}</p>
+    <details class="cite-more"><summary>BibTeX</summary><pre>{esc(p['cite']['bibtex'])}</pre></details>
+    <details class="cite-more"><summary>Vancouver</summary><pre>{esc(p['cite']['vancouver'])}</pre></details>
+    <h2>Elsewhere</h2>
+    <div class="pub-links">{" ".join(more_links)}</div>
+    <nav class="paper-nav" aria-label="Older and newer articles">{"".join(pn)}</nav>
+  </article>
+  <aside class="paper-side">
+    <div class="card">
+      <h2>About the author</h2>
+      <p><a href="{home}">{esc(prof['name'])}</a>{esc(f' ({nick})' if nick else '')} — {esc(prof['headline'])}. {esc(prof['location'])}.</p>
+      <p><a class="btn small" href="{home}">Full research profile</a></p>
+    </div>
+    <div class="card">
+      <h2>Related articles</h2>
+      <ul class="related">{related}</ul>
+    </div>
+  </aside>
+</main>
+<footer class="site-footer"><div class="wrap">{signoff(cv, home)}</div></footer>
+</body>
+</html>
+"""
+
+
+def paper_pages(*, pubs, cv, chapters, coauthors, meta) -> dict[str, str]:
+    """{'papers/<slug>/index.html': html} for every article, linked oldest → newest."""
+    order = sorted(pubs, key=lambda q: (q.get("date") or str(q["year"]), q["pmid"]))
+    out = {}
+    for i, q in enumerate(order):
+        out[paper_path(q) + "index.html"] = paper_page(
+            q, pubs=pubs, cv=cv, chapters=chapters, coauthors=coauthors, meta=meta,
+            prev=order[i - 1] if i else None, nxt=order[i + 1] if i + 1 < len(order) else None)
+    return out
