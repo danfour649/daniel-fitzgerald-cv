@@ -175,6 +175,7 @@ def head(cv, metrics, pubs, meta) -> str:
 <link rel="stylesheet" href="assets/css/site.css?v={ASSET_VERSION}">
 {THEME_BOOT}
 <script type="application/ld+json">{json_ld(graph)}</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>"""
 
 
@@ -1032,6 +1033,7 @@ def paper_page(p, *, pubs, cv, chapters, coauthors, meta, prev=None, nxt=None) -
 <link rel="stylesheet" href="{home}assets/css/site.css?v={ASSET_VERSION}">
 {THEME_BOOT}
 <script type="application/ld+json">{json_ld(graph)}</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body class="paper-page">
 <a class="skip" href="#main">Skip to content</a>
